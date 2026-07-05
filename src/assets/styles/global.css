@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background: #fde68a;
+  color: #78350f;
+}
+
+.green-check {
+  accent-color: #059669;
+}
+
+input:focus {
+  outline: none;
+}
+
+button,
+a {
+  transition: all 0.18s ease;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d1d5db;
+}
+
+.toggle-knob {
+  transition: transform 0.22s cubic-bezier(.4, 0, .2, 1);
+}
+
+.hero-glow {
+  background: radial-gradient(
+    ellipse 600px 400px at 50% 0%,
+    rgba(251, 191, 36, 0.06) 0%,
+    transparent 70%
+  );
+}
+
+.badge-gradient {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+.badge-gradient-green {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+}
+
+.badge-gradient-gray {
+  background: linear-gradient(135deg, #6b7280 0%, #374151 100%);
+}
+
+.embed-badge-bg {
+  background: linear-gradient(160deg, #fde68a 0%, #fbbf24 35%, #f59e0b 100%);
+}
+
+.dataset-glow {
+  background: radial-gradient(
+    ellipse 600px 400px at 50% 0%,
+    rgba(16, 185, 129, 0.06) 0%,
+    transparent 70%
+  );
+}
+
+select {
+  cursor: pointer;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 180ms ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
