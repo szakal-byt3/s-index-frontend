@@ -184,7 +184,7 @@ watch(
               v-if="publicationTypeFilterActive"
               class="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[10px] font-semibold text-emerald-700"
             >
-              Unfiltered dataset S: {{ compactNumber(unfilteredScore) }}
+              Unfiltered dataset users: {{ compactNumber(unfilteredScore) }}
             </div>
           </div>
         </div>
