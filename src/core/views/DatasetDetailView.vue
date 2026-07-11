@@ -6,11 +6,13 @@ import { Calendar, Database, ExternalLink, FileText, Tag, UserRound, UsersRound 
 import { formatApiError, getDatasetDetail, type DatasetDetail } from '@/core/api/openalex';
 import SearchPageLayout from '@/core/layouts/SearchPageLayout.vue';
 import { compactNumber, displayDoi, doiHref } from '@/core/utils/openalexIds';
+import PublicationTypeFilter from '@/core/components/PublicationTypeFilter.vue';
 
 const route = useRoute();
 const loading = ref(true);
 const error = ref('');
 const dataset = ref<DatasetDetail | null>(null);
+const selectedPublicationTypes = ref<string[]>([]);
 
 const datasetId = computed(() => String(route.params.id || ''));
 const datasetDoiHref = computed(() => doiHref(dataset.value?.doi));
@@ -19,6 +21,7 @@ async function loadDataset() {
   loading.value = true;
   error.value = '';
   dataset.value = null;
+  selectedPublicationTypes.value = [];
 
   try {
     dataset.value = await getDatasetDetail(datasetId.value);
@@ -29,6 +32,52 @@ async function loadDataset() {
   }
 }
 
+const availablePublicationTypes = computed(() => {
+  const types = dataset.value?.enabled_researchers.flatMap((researcher) =>
+    researcher.source_works?.map((work) => work.type).filter(Boolean) ?? [],
+  ) ?? [];
+
+  return [...new Set(types)].sort() as string[];
+});
+
+const filteredEnabledResearchers = computed(() => {
+  const researchers = dataset.value?.enabled_researchers ?? [];
+
+  if (!selectedPublicationTypes.value.length) return [];
+
+  return researchers.filter((researcher) =>
+    researcher.source_works?.some((work) =>
+      work.type && selectedPublicationTypes.value.includes(work.type),
+    ),
+  );
+});
+
+const filteredScore = computed(() => filteredEnabledResearchers.value.length);
+const unfilteredScore = computed(() => dataset.value?.s_index ?? 0);
+
+const publicationTypeFilterActive = computed(() => {
+  const availableTypes = availablePublicationTypes.value;
+  if (!availableTypes.length) return false;
+  return (
+    selectedPublicationTypes.value.length !== availableTypes.length
+    || availableTypes.some((type) => !selectedPublicationTypes.value.includes(type))
+  );
+});
+
+function togglePublicationType(type: string) {
+  selectedPublicationTypes.value = selectedPublicationTypes.value.includes(type)
+    ? selectedPublicationTypes.value.filter((item) => item !== type)
+    : [...selectedPublicationTypes.value, type];
+}
+
+function selectAllPublicationTypes() {
+  selectedPublicationTypes.value = [...availablePublicationTypes.value];
+}
+
+function clearPublicationTypes() {
+  selectedPublicationTypes.value = [];
+}
+
 function sourceWorkLabel(sourceWorks?: { title?: string | null; id?: string }[]) {
   const first = sourceWorks?.[0];
   return first?.title || first?.id || 'No citing work title listed';
@@ -36,6 +85,19 @@ function sourceWorkLabel(sourceWorks?: { title?: string | null; id?: string }[])
 
 onMounted(loadDataset);
 watch(() => route.fullPath, loadDataset);
+watch(
+  availablePublicationTypes,
+  (types, previousTypes) => {
+    const previousAvailable = new Set(previousTypes ?? []);
+    const previousSelected = new Set(selectedPublicationTypes.value);
+
+    const stillAvailableSelected = types.filter((type) => previousSelected.has(type));
+    const newlyAvailableTypes = types.filter((type) => !previousAvailable.has(type));
+
+    selectedPublicationTypes.value = [...stillAvailableSelected, ...newlyAvailableTypes];
+  },
+  { immediate: true },
+);
 </script>
 
 <template>
@@ -95,9 +157,10 @@ watch(() => route.fullPath, loadDataset);
 
             <div v-if="dataset.authors?.length" class="pt-2 text-[12px] text-gray-500">
               Created by
-              <span v-for="(author, index) in dataset.authors"
-              :key="author.openalex_id ?? `${author.display_name ?? 
-              'unknown-author'}-${index}`">
+              <span
+                v-for="(author, index) in dataset.authors"
+                :key="author.openalex_id ?? `${author.display_name ?? 'unknown-author'}-${index}`"
+              >
                 <span v-if="(index as number) > 0">, </span>
                 <RouterLink
                   v-if="author.openalex_id"
@@ -111,22 +174,40 @@ watch(() => route.fullPath, loadDataset);
             </div>
           </div>
 
-          <div class="badge-gradient-green rounded-2xl px-7 py-5 text-center shadow-lg shadow-emerald-500/20">
-            <div class="text-[9px] font-bold uppercase tracking-[0.2em] text-white/60 mb-1">Dataset S</div>
-            <div class="text-5xl font-black text-white tracking-tight leading-none">{{ dataset.s_index }}</div>
-            <div class="text-[9px] text-white/50 mt-1 font-medium">unique users</div>
+          <div class="flex flex-col items-center gap-2">
+            <div class="badge-gradient-green rounded-2xl px-7 py-5 text-center shadow-lg shadow-emerald-500/20">
+              <div class="text-[9px] font-bold uppercase tracking-[0.2em] text-white/60 mb-1">Dataset S</div>
+              <div class="text-5xl font-black text-white tracking-tight leading-none">{{ filteredScore }}</div>
+              <div class="text-[9px] text-white/50 mt-1 font-medium">unique users</div>
+            </div>
+            <div
+              v-if="publicationTypeFilterActive"
+              class="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[10px] font-semibold text-emerald-700"
+            >
+              Unfiltered dataset S: {{ compactNumber(unfilteredScore) }}
+            </div>
           </div>
         </div>
       </section>
 
       <section class="bg-white rounded-xl border border-gray-200/80 overflow-hidden shadow-sm shadow-gray-100/30">
-        <div class="px-5 py-3 border-b border-gray-100 bg-emerald-50/20 flex items-center justify-between">
-          <h2 class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400">Researchers Who Used This Dataset</h2>
-          <span class="text-[10px] text-emerald-600 font-medium">{{ dataset.enabled_researchers.length }} unique</span>
+        <div class="px-5 py-3 border-b border-gray-100 bg-emerald-50/20">
+          <div class="flex items-center justify-between gap-3">
+            <h2 class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400">Researchers Who Used This Dataset</h2>
+            <span class="text-[10px] text-emerald-600 font-medium">{{ filteredScore }} unique</span>
+          </div>
+          <PublicationTypeFilter
+            accent="emerald"
+            :types="availablePublicationTypes"
+            :selected-types="selectedPublicationTypes"
+            @toggle="togglePublicationType"
+            @select-all="selectAllPublicationTypes"
+            @clear="clearPublicationTypes"
+          />
         </div>
 
-        <div v-if="dataset.enabled_researchers.length" class="divide-y divide-gray-100/70">
-          <div v-for="(researcher, index) in dataset.enabled_researchers" :key="researcher.openalex_id" class="px-5 py-3.5 hover:bg-emerald-50/20">
+        <div v-if="filteredEnabledResearchers.length" class="divide-y divide-gray-100/70">
+          <div v-for="(researcher, index) in filteredEnabledResearchers" :key="researcher.openalex_id" class="px-5 py-3.5 hover:bg-emerald-50/20">
             <div class="flex items-start gap-3">
               <div class="w-6 h-6 rounded bg-emerald-50 flex items-center justify-center shrink-0 mt-0.5">
                 <span class="text-[10px] font-bold text-emerald-600">{{ (index as number) + 1 }}</span>
@@ -153,7 +234,8 @@ watch(() => route.fullPath, loadDataset);
 
         <div v-else class="py-16 text-center">
           <UsersRound class="w-10 h-10 mx-auto text-gray-300" aria-hidden="true" />
-          <p class="mt-4 text-[13px] text-gray-400">No qualifying external researchers found for this dataset.</p>
+          <p class="mt-4 text-[13px] text-gray-400">No qualifying external researchers match the current publication type selection.</p>
+          <button class="mt-2 text-[13px] text-emerald-600 hover:underline font-medium" @click="selectAllPublicationTypes">Select all publication types</button>
         </div>
       </section>
 
