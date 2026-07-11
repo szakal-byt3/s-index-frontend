@@ -1,7 +1,3 @@
-<script setup>
-const emit = defineEmits(['navigate'])
-</script>
-
 <template>
   <div class="max-w-2xl mx-auto px-6 py-12">
     <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight mb-6">
@@ -77,12 +73,10 @@ const emit = defineEmits(['navigate'])
       <p>
         The S-index identifies "hidden stewards" — researchers who may have modest traditional metrics but whose
         datasets have enabled extensive downstream research. You can explore them on the
-        <button
+        <RouterLink
+          :to="{ name: 'leaderboard', query: { tab: 'stewards' } }"
           class="text-amber-600 hover:underline underline-offset-2 font-medium"
-          @click="emit('navigate', 'leaderboard', 'stewards')"
-        >
-          Leaderboard
-        </button>.
+        >Leaderboard</RouterLink>.
       </p>
 
       <h2 class="text-xl font-bold text-gray-900 pt-4">

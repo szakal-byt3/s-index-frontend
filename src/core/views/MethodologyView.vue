@@ -2,7 +2,6 @@
 import { ExternalLink } from '@lucide/vue';
 import MathBlock from '@/core/components/MathBlock.vue';
 
-const emit = defineEmits(['navigate']);
 </script>
 
 <template>

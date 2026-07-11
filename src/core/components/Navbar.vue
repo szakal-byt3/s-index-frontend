@@ -1,23 +1,18 @@
-<script setup>
+<script setup lang="ts">
 import { RouterLink } from 'vue-router';
 
-import SIndexIcon from '@/core/components/icons/SIndexIcon.vue';
 import GithubIcon from '@/core/components/icons/GithubIcon.vue';
+import SIndexIcon from '@/core/components/icons/SIndexIcon.vue';
 </script>
 
 <template>
   <nav class="z-50 bg-white/90 backdrop-blur-lg sticky top-0 border-b border-gray-200/70">
     <div class="max-w-5xl mx-auto px-6">
       <div class="flex justify-between items-center h-14">
-        <RouterLink
-          to="/"
-          class="flex items-center gap-2.5 hover:opacity-75"
-        >
+        <RouterLink to="/" class="flex items-center gap-2.5 hover:opacity-75">
           <SIndexIcon :size="26" />
 
-          <span class="text-[15px] font-bold tracking-tight text-gray-900">
-            S-Index
-          </span>
+          <span class="text-[15px] font-bold tracking-tight text-gray-900">S-Index</span>
         </RouterLink>
 
         <div class="flex items-center gap-7">
@@ -37,11 +32,7 @@ import GithubIcon from '@/core/components/icons/GithubIcon.vue';
             About
           </RouterLink>
 
-          <a
-            href="#"
-            class="text-[13px] font-medium text-gray-500 hover:text-amber-600"
-            title="Coming soon"
-          >
+          <a href="#" class="text-[13px] font-medium text-gray-500 hover:text-amber-600" title="Coming soon">
             Publication
           </a>
 
