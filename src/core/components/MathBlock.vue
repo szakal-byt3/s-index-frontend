@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import { computed } from 'vue';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
@@ -6,19 +6,19 @@ import 'katex/dist/katex.min.css';
 const props = defineProps({
   tex: {
     type: String,
-    required: true
+    required: true,
   },
   displayMode: {
     type: Boolean,
-    default: true
-  }
+    default: true,
+  },
 });
 
 const html = computed(() =>
   katex.renderToString(props.tex, {
     displayMode: props.displayMode,
-    throwOnError: false
-  })
+    throwOnError: false,
+  }),
 );
 </script>
 
@@ -29,8 +29,5 @@ const html = computed(() =>
     v-html="html"
   />
 
-  <span
-    v-else
-    v-html="html"
-  />
+  <span v-else v-html="html" />
 </template>

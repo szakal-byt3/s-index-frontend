@@ -3,7 +3,13 @@ import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { Database, SearchX, UserRound } from '@lucide/vue';
 
-import { formatApiError, searchAuthors, type AuthorSummary } from '@/core/api/openalex';
+import {
+  formatApiError,
+  isOpenAlexRateLimitError,
+  searchAuthors,
+  type AuthorSummary,
+} from '@/core/api/openalex';
+import ApiRateLimitNotice from '@/core/components/ApiRateLimitNotice.vue';
 import SearchPageLayout from '@/core/layouts/SearchPageLayout.vue';
 import {
   compactNumber,
@@ -16,6 +22,7 @@ const route = useRoute();
 const router = useRouter();
 const loading = ref(false);
 const error = ref('');
+const rateLimited = ref(false);
 const results = ref<AuthorSummary[]>([]);
 const totalCount = ref(0);
 
@@ -23,6 +30,7 @@ const query = computed(() => String(route.query.q || '').trim());
 
 async function runSearch() {
   error.value = '';
+  rateLimited.value = false;
   results.value = [];
   totalCount.value = 0;
 
@@ -54,6 +62,7 @@ async function runSearch() {
     results.value = response.results;
     totalCount.value = response.count;
   } catch (err) {
+    rateLimited.value = isOpenAlexRateLimitError(err);
     error.value = formatApiError(err, 'Search failed.');
   } finally {
     loading.value = false;
@@ -67,32 +76,58 @@ watch(query, runSearch);
 <template>
   <SearchPageLayout :search-query="query">
     <section class="mb-6">
-      <h1 class="text-2xl font-extrabold tracking-tight text-gray-900">Search results</h1>
+      <h1 class="text-xl font-extrabold tracking-tight text-gray-900 sm:text-2xl">
+        Search results
+      </h1>
       <p class="mt-1 text-[13px] text-gray-500">
         <span v-if="query">Showing possible OpenAlex author matches for “{{ query }}”.</span>
         <span v-else>Enter a name, ORCID, or OpenAlex author ID above.</span>
       </p>
     </section>
 
-    <div v-if="loading" class="bg-white rounded-xl border border-gray-200/80 p-10 text-center shadow-sm">
-      <div class="mx-auto h-8 w-8 border-2 border-amber-200 border-t-amber-500 rounded-full animate-spin" />
+    <div
+      v-if="loading"
+      class="bg-white rounded-xl border border-gray-200/80 p-10 text-center shadow-sm"
+    >
+      <div
+        class="mx-auto h-8 w-8 border-2 border-amber-200 border-t-amber-500 rounded-full animate-spin"
+      />
       <p class="mt-4 text-[13px] text-gray-500">Searching OpenAlex...</p>
     </div>
 
-    <div v-else-if="error" class="bg-red-50/80 border border-red-200 rounded-xl p-6 text-sm text-red-700">
+    <ApiRateLimitNotice v-else-if="rateLimited" />
+
+    <div
+      v-else-if="error"
+      class="bg-red-50/80 border border-red-200 rounded-xl p-6 text-sm text-red-700"
+    >
       {{ error }}
     </div>
 
-    <div v-else-if="query && results.length === 0" class="bg-white rounded-xl border border-gray-200/80 p-10 text-center shadow-sm">
+    <div
+      v-else-if="query && results.length === 0"
+      class="bg-white rounded-xl border border-gray-200/80 p-10 text-center shadow-sm"
+    >
       <SearchX class="w-10 h-10 mx-auto text-gray-300" aria-hidden="true" />
       <h2 class="mt-4 text-lg font-bold text-gray-900">No results found</h2>
-      <p class="mt-2 text-[13px] text-gray-500">Try a different name, ORCID, or OpenAlex author ID.</p>
+      <p class="mt-2 text-[13px] text-gray-500">
+        Try a different name, ORCID, or OpenAlex author ID.
+      </p>
     </div>
 
-    <div v-else-if="results.length" class="bg-white rounded-xl border border-gray-200/80 overflow-hidden shadow-sm shadow-gray-100/30">
-      <div class="px-5 py-3 border-b border-gray-100 bg-gray-50/30 flex justify-between items-center">
-        <h2 class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400">Possible matches</h2>
-        <span class="text-[10px] text-gray-400 font-medium">{{ compactNumber(totalCount) }} total in OpenAlex</span>
+    <div
+      v-else-if="results.length"
+      class="bg-white rounded-xl border border-gray-200/80 overflow-hidden shadow-sm shadow-gray-100/30"
+    >
+      <div
+        class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 bg-gray-50/30 px-4 py-3 sm:px-5"
+      >
+        <h2 class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400">
+          Possible matches
+        </h2>
+        <span class="text-[10px] text-gray-400 font-medium"
+          >{{ compactNumber(totalCount) }} total in OpenAlex</span
+        >
       </div>
 
       <div class="divide-y divide-gray-100/70">
@@ -100,19 +135,23 @@ watch(query, runSearch);
           v-for="author in results"
           :key="author.openalex_id"
           :to="{ name: 'author-openalex', params: { id: author.openalex_id } }"
-          class="block px-5 py-4 hover:bg-amber-50/20 text-left"
+          class="block px-4 py-4 hover:bg-amber-50/20 text-left sm:px-5"
         >
           <div class="flex items-start gap-4">
-            <div class="w-9 h-9 rounded-lg bg-amber-50 flex items-center justify-center shrink-0 mt-0.5">
+            <div
+              class="w-9 h-9 rounded-lg bg-amber-50 flex items-center justify-center shrink-0 mt-0.5"
+            >
               <UserRound class="w-4 h-4 text-amber-600" aria-hidden="true" />
             </div>
 
             <div class="flex-1 min-w-0">
               <div class="flex items-baseline gap-2 flex-wrap">
-                <h3 class="text-[14px] font-semibold text-gray-900">{{ author.display_name || author.longest_name }}</h3>
+                <h3 class="text-[14px] font-semibold text-gray-900">
+                  {{ author.display_name || author.longest_name }}
+                </h3>
                 <span class="text-[11px] text-gray-400 font-mono">{{ author.openalex_id }}</span>
               </div>
-              <p class="mt-0.5 text-[12px] text-gray-500">
+              <p class="mt-1 text-[12px] text-gray-500">
                 {{ author.institution?.display_name || 'No institution listed' }}
               </p>
               <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-gray-400">

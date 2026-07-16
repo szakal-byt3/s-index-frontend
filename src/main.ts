@@ -1,6 +1,7 @@
 import { createApp } from 'vue';
 import { createPinia } from 'pinia';
 
+import '@fontsource-variable/inter/index.css';
 import './assets/styles/global.css';
 
 import App from './App.vue';

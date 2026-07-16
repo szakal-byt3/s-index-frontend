@@ -1,11 +1,27 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
+}
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #e5e7eb transparent;
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family:
+    'Inter Variable',
+    'Inter',
+    system-ui,
+    -apple-system,
+    sans-serif;
+  min-width: 0;
+}
+
+.brand-wordmark {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 ::selection {
@@ -23,7 +39,9 @@ input:focus {
 
 button,
 a {
-  transition: all 0.18s ease;
+  transition-property: color, background-color, border-color, opacity, box-shadow, transform;
+  transition-duration: 0.18s;
+  transition-timing-function: ease;
 }
 
 ::-webkit-scrollbar {
@@ -44,7 +62,7 @@ a {
 }
 
 .toggle-knob {
-  transition: transform 0.22s cubic-bezier(.4, 0, .2, 1);
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .hero-glow {
@@ -55,12 +73,34 @@ a {
   );
 }
 
+.bg-grid-fade {
+  background-image:
+    linear-gradient(to right, rgb(17 24 39 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(17 24 39 / 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 25%, transparent 78%);
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 25%, transparent 78%);
+}
+
+.bg-grid-fade-center {
+  background-image:
+    linear-gradient(to right, rgb(17 24 39 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(17 24 39 / 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 90% at 50% 50%, black 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 90% at 50% 50%, black 20%, transparent 75%);
+}
+
 .badge-gradient {
-  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  background: linear-gradient(135deg, #f8ae17 0%, #e78a08 100%);
+}
+
+.badge-gradient:disabled {
+  background: #f3f4f6;
 }
 
 .badge-gradient-green {
-  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  background: linear-gradient(135deg, #22c68d 0%, #0aa775 100%);
 }
 
 .badge-gradient-gray {
@@ -91,4 +131,19 @@ select {
 .fade-enter-from,
 .fade-leave-to {
   opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }

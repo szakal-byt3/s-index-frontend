@@ -6,6 +6,7 @@ import DatasetDetailView from '@/core/views/DatasetDetailView.vue';
 import LandingView from '@/core/views/LandingView.vue';
 import LeaderboardView from '@/core/views/LeaderboardView.vue';
 import MethodologyView from '@/core/views/MethodologyView.vue';
+import ReleaseStatusView from '@/core/views/ReleaseStatusView.vue';
 import SearchResultsView from '@/core/views/SearchResultsView.vue';
 
 const router = createRouter({
@@ -51,6 +52,11 @@ const router = createRouter({
       path: '/methodology',
       name: 'methodology',
       component: MethodologyView,
+    },
+    {
+      path: '/source-and-preprint',
+      name: 'release-status',
+      component: ReleaseStatusView,
     },
   ],
 });
