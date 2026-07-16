@@ -8,6 +8,8 @@
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
     "build-only": "vite build",
+    "generate:leaderboards": "python3 scripts/generate_leaderboard_data.py",
+    "check:leaderboards": "python3 scripts/generate_leaderboard_data.py --check",
     "type-check": "vue-tsc --build",
     "lint": "run-s \"lint:*\"",
     "lint:oxlint": "oxlint . --fix",
