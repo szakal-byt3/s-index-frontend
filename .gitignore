@@ -38,5 +38,9 @@ __screenshots__/
 # Vite
 *.timestamp-*-*.mjs
 
+# Local browser test artifacts
+/.playwright-cli/
+/output/
+
 # Visual Studio Code
 .vscode/*
