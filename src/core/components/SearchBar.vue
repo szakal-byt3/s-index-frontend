@@ -3,6 +3,13 @@ import { ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { Search } from '@lucide/vue';
 
+import {
+  getSearchKind,
+  normalizeOpenAlexAuthorId,
+  normalizeOpenAlexWorkId,
+  normalizeOrcid,
+} from '@/core/utils/openalexIds';
+
 const props = withDefaults(
   defineProps<{
     initialQuery?: string;
@@ -32,8 +39,30 @@ async function submitSearch() {
   if (!trimmed || loading.value) return;
 
   loading.value = true;
-  await router.push({ name: 'search', query: { q: trimmed } });
-  loading.value = false;
+  try {
+    const kind = getSearchKind(trimmed);
+
+    if (kind === 'openalex-author') {
+      await router.push({
+        name: 'author-openalex',
+        params: { id: normalizeOpenAlexAuthorId(trimmed)! },
+      });
+    } else if (kind === 'openalex-work') {
+      await router.push({
+        name: 'dataset-detail',
+        params: { id: normalizeOpenAlexWorkId(trimmed)! },
+      });
+    } else if (kind === 'orcid') {
+      await router.push({
+        name: 'author-orcid',
+        params: { orcid: normalizeOrcid(trimmed)! },
+      });
+    } else {
+      await router.push({ name: 'search', query: { q: trimmed } });
+    }
+  } finally {
+    loading.value = false;
+  }
 }
 </script>
 

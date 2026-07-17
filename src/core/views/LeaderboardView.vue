@@ -58,31 +58,23 @@ const filteredFeaturedDatasets = computed(() => {
 
 const showDomainFilter = computed(() => {
   if (tab.value === 'researchers') return true;
-  if (tab.value === 'datasets') return featuredDatasets.length > 0;
+  if (tab.value === 'datasets') return true;
   return false;
 });
 
-const constructionCopy = computed(() => {
-  switch (tab.value) {
-    case 'risingSci':
-      return {
-        title: 'The Rising Scientists ranking is under construction',
-        description:
-          'This ranking requires historical snapshots before changes in researcher impact can be measured responsibly.',
-      };
-    case 'risingDs':
-      return {
+const constructionCopy = computed(() =>
+  tab.value === 'risingDs'
+    ? {
         title: 'The Rising Datasets ranking is under construction',
         description:
           'This ranking requires historical snapshots before changes in dataset use can be measured responsibly.',
-      };
-    default:
-      return {
-        title: 'Leaderboard under construction',
-        description: 'A verified static snapshot will appear here when it is ready.',
-      };
-  }
-});
+      }
+    : {
+        title: 'The Rising Scientists ranking is under construction',
+        description:
+          'This ranking requires historical snapshots before changes in researcher impact can be measured responsibly.',
+      },
+);
 
 function activeTabClass(id: TabId, accent: string) {
   if (tab.value !== id) return 'text-gray-400 hover:bg-gray-50 hover:text-gray-600';
@@ -122,9 +114,14 @@ watch(
         <Trophy class="h-3.5 w-3.5" aria-hidden="true" />
         Static demo leaderboards
       </div>
-      <h1 class="text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">
-        Leaderboards
-      </h1>
+      <h1 class="text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">Leaderboards</h1>
+      <!--
+        13,941 is correct and is NOT the snapshot's sourceRowCount (13,716) — do not "fix" it.
+        The pilot study covered 13,941 researchers; cleaning later excluded 225 of them, leaving
+        the 13,716 rows the rankings are generated from. The stewards below were found in the
+        original pilot, so the pilot's size is the honest number to cite here.
+        See top_researcher_audit.md in the repo root for the exclusion list.
+      -->
       <p
         v-if="tab === 'stewards'"
         class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
@@ -153,10 +150,7 @@ watch(
       </button>
     </div>
 
-    <div
-      v-if="showDomainFilter"
-      class="mb-5 flex justify-center"
-    >
+    <div v-if="showDomainFilter" class="mb-5 flex justify-center">
       <label class="sr-only" for="leaderboard-domain">Research domain</label>
       <select
         id="leaderboard-domain"
@@ -165,12 +159,12 @@ watch(
       >
         <option v-for="item in LEADERBOARD_DOMAINS" :key="item" :value="item">{{ item }}</option>
       </select>
-
     </div>
 
     <ResearcherLeaderboardList
       v-if="tab === 'researchers' || tab === 'stewards'"
       :entries="activeResearchers"
+      :ranked="tab !== 'stewards'"
     />
 
     <template v-else-if="tab === 'datasets'">
@@ -193,7 +187,7 @@ watch(
         </p>
       </section>
 
-      <section v-if="featuredDatasets.length > 0" class="mt-10">
+      <section class="mt-10">
         <p class="mb-4 text-center text-[10px] text-gray-400">Curated examples, not ranked</p>
 
         <div
@@ -218,6 +212,14 @@ watch(
               >
               <span class="mt-1.5 block text-[10px] text-gray-400">
                 {{ dataset.domain }}<span v-if="dataset.doi"> · {{ displayDoi(dataset.doi) }}</span>
+              </span>
+            </span>
+            <span class="shrink-0 text-right">
+              <span class="block text-[9px] font-bold uppercase tracking-[0.1em] text-gray-400"
+                >S-index</span
+              >
+              <span class="mt-0.5 block text-[16px] font-extrabold tabular-nums text-emerald-600">
+                {{ dataset.sIndex.toLocaleString() }}
               </span>
             </span>
             <ChevronRight
@@ -247,6 +249,5 @@ watch(
         {{ constructionCopy.description }}
       </p>
     </section>
-
   </SearchPageLayout>
 </template>

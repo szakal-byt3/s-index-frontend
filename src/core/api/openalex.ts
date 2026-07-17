@@ -163,7 +163,7 @@ function errorMessage(status: number, body: ApiErrorBody | string | null): strin
   return detail || `Request failed with status ${status}`;
 }
 
-async function request<T>(path: string): Promise<T> {
+async function request<T>(path: string, signal?: AbortSignal): Promise<T> {
   const url = `${API_BASE}${path}`;
   const id = requestId();
   const started = performance.now();
@@ -175,11 +175,13 @@ async function request<T>(path: string): Promise<T> {
   let response: Response;
   try {
     response = await fetch(url, {
+      signal,
       headers: {
         'X-Request-ID': id,
       },
     });
   } catch (error) {
+    if (signal?.aborted) throw error;
     console.error('[S-index API] network error', { requestId: id, url, error });
     throw new Error(
       'Could not reach the S-index backend. Check that the API server and Vite proxy are running.',
@@ -225,22 +227,23 @@ async function request<T>(path: string): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export function searchAuthors(query: string, perPage = 10) {
+export function searchAuthors(query: string, perPage = 10, signal?: AbortSignal) {
   return request<{ query: string; count: number; results: AuthorSummary[] }>(
     `/authors/search?q=${encodeURIComponent(query)}&per_page=${perPage}`,
+    signal,
   );
 }
 
-export function getAuthorByOpenAlexId(openalexId: string) {
-  return request<AuthorDetail>(`/authors/id/${encodeURIComponent(openalexId)}/detail`);
+export function getAuthorByOpenAlexId(openalexId: string, signal?: AbortSignal) {
+  return request<AuthorDetail>(`/authors/id/${encodeURIComponent(openalexId)}/detail`, signal);
 }
 
-export function getAuthorByOrcid(orcid: string) {
-  return request<AuthorDetail>(`/authors/orcid/${encodeURIComponent(orcid)}/detail`);
+export function getAuthorByOrcid(orcid: string, signal?: AbortSignal) {
+  return request<AuthorDetail>(`/authors/orcid/${encodeURIComponent(orcid)}/detail`, signal);
 }
 
-export function getDatasetDetail(workId: string) {
-  return request<DatasetDetail>(`/works/${encodeURIComponent(workId)}/dataset-detail`);
+export function getDatasetDetail(workId: string, signal?: AbortSignal) {
+  return request<DatasetDetail>(`/works/${encodeURIComponent(workId)}/dataset-detail`, signal);
 }
 
 export function getRandomAuthor() {

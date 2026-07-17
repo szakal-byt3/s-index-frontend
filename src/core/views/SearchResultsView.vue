@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { Database, SearchX, UserRound } from '@lucide/vue';
 
@@ -15,6 +15,7 @@ import {
   compactNumber,
   getSearchKind,
   normalizeOpenAlexAuthorId,
+  normalizeOpenAlexWorkId,
   normalizeOrcid,
 } from '@/core/utils/openalexIds';
 
@@ -25,20 +26,37 @@ const error = ref('');
 const rateLimited = ref(false);
 const results = ref<AuthorSummary[]>([]);
 const totalCount = ref(0);
+let searchGeneration = 0;
+let searchAbortController: AbortController | null = null;
 
 const query = computed(() => String(route.query.q || '').trim());
 
 async function runSearch() {
+  const generation = ++searchGeneration;
+  searchAbortController?.abort();
+  searchAbortController = null;
+
+  const currentQuery = query.value;
+  loading.value = false;
   error.value = '';
   rateLimited.value = false;
   results.value = [];
   totalCount.value = 0;
 
-  if (!query.value) return;
+  if (!currentQuery) return;
 
-  const kind = getSearchKind(query.value);
-  const authorId = normalizeOpenAlexAuthorId(query.value);
-  const orcid = normalizeOrcid(query.value);
+  const kind = getSearchKind(currentQuery);
+  const authorId = normalizeOpenAlexAuthorId(currentQuery);
+  const workId = normalizeOpenAlexWorkId(currentQuery);
+  const orcid = normalizeOrcid(currentQuery);
+
+  if (kind === 'openalex-work' && workId) {
+    await router.replace({
+      name: 'dataset-detail',
+      params: { id: workId },
+    });
+    return;
+  }
 
   if (kind === 'openalex-author' && authorId) {
     await router.replace({
@@ -57,19 +75,33 @@ async function runSearch() {
   }
 
   loading.value = true;
+  const controller = new AbortController();
+  searchAbortController = controller;
   try {
-    const response = await searchAuthors(query.value, 10);
+    const response = await searchAuthors(currentQuery, 10, controller.signal);
+    if (generation !== searchGeneration) return;
     results.value = response.results;
     totalCount.value = response.count;
   } catch (err) {
+    if (generation !== searchGeneration || controller.signal.aborted) return;
     rateLimited.value = isOpenAlexRateLimitError(err);
     error.value = formatApiError(err, 'Search failed.');
   } finally {
-    loading.value = false;
+    if (generation === searchGeneration) {
+      searchAbortController = null;
+      loading.value = false;
+    }
   }
 }
 
+function cancelPendingSearch() {
+  searchGeneration += 1;
+  searchAbortController?.abort();
+  searchAbortController = null;
+}
+
 onMounted(runSearch);
+onBeforeUnmount(cancelPendingSearch);
 watch(query, runSearch);
 </script>
 

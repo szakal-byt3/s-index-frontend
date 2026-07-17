@@ -1,15 +1,19 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
-import { Calendar, Database, ExternalLink, FileText, Share2, Tag, UsersRound } from '@lucide/vue';
+import { Calendar, Database, ExternalLink, FileText, Share2, Tag } from '@lucide/vue';
 
 import {
+  ApiError,
   formatApiError,
   getDatasetDetail,
   isOpenAlexRateLimitError,
   type DatasetDetail,
 } from '@/core/api/openalex';
 import ApiRateLimitNotice from '@/core/components/ApiRateLimitNotice.vue';
+import EnabledResearcherList from '@/core/components/EnabledResearcherList.vue';
+import PublicationTypeFilter from '@/core/components/PublicationTypeFilter.vue';
+import { usePublicationTypeFilter } from '@/core/composables/usePublicationTypeFilter';
 import { featuredDatasets, type FeaturedDataset } from '@/core/data/leaderboards';
 import {
   loadStaticDatasetSnapshot,
@@ -17,9 +21,6 @@ import {
 } from '@/core/data/staticDatasetSnapshots';
 import SearchPageLayout from '@/core/layouts/SearchPageLayout.vue';
 import { compactNumber, displayDoi, doiHref } from '@/core/utils/openalexIds';
-import PublicationTypeFilter from '@/core/components/PublicationTypeFilter.vue';
-
-const LIST_PAGE_SIZE = 100;
 
 const route = useRoute();
 const datasetId = computed(() => String(route.params.id || ''));
@@ -48,17 +49,18 @@ function snapshotToDataset(
 
 const loading = ref(true);
 const error = ref('');
+const errorNotFound = ref(false);
 const rateLimited = ref(false);
 const calculationIsSlow = ref(false);
 const dataset = ref<DatasetDetail | null>(null);
 const loadedStaticSnapshot = ref<StaticDatasetSnapshot | null>(null);
-const selectedPublicationTypes = ref<string[]>([]);
-const visibleCount = ref(LIST_PAGE_SIZE);
 
 const isStaticSnapshot = computed(() => Boolean(staticFeaturedDataset.value));
 const datasetDoiHref = computed(() => doiHref(dataset.value?.doi));
 
 let slowCalculationTimer: ReturnType<typeof setTimeout> | null = null;
+let loadGeneration = 0;
+let loadAbortController: AbortController | null = null;
 
 function clearSlowCalculationTimer() {
   if (slowCalculationTimer) clearTimeout(slowCalculationTimer);
@@ -66,126 +68,93 @@ function clearSlowCalculationTimer() {
 }
 
 async function loadDataset() {
+  const generation = ++loadGeneration;
+  loadAbortController?.abort();
+  loadAbortController = null;
+
   error.value = '';
+  errorNotFound.value = false;
   rateLimited.value = false;
   calculationIsSlow.value = false;
   clearSlowCalculationTimer();
   dataset.value = null;
   loadedStaticSnapshot.value = null;
-  selectedPublicationTypes.value = [];
-  visibleCount.value = LIST_PAGE_SIZE;
+  clearPublicationTypes();
   loading.value = true;
 
+  const requestedDatasetId = datasetId.value;
   const featured = staticFeaturedDataset.value;
   if (featured) {
     try {
       const snapshot = await loadStaticDatasetSnapshot(featured.openalexId);
+      if (generation !== loadGeneration) return;
       loadedStaticSnapshot.value = snapshot;
       dataset.value = snapshotToDataset(featured, snapshot);
     } catch {
+      if (generation !== loadGeneration) return;
       error.value = 'This precomputed dataset snapshot could not be loaded.';
     } finally {
-      loading.value = false;
+      if (generation === loadGeneration) loading.value = false;
     }
     return;
   }
 
+  const controller = new AbortController();
+  loadAbortController = controller;
   slowCalculationTimer = setTimeout(() => {
-    calculationIsSlow.value = true;
+    if (generation === loadGeneration) calculationIsSlow.value = true;
   }, 2000);
 
   try {
-    dataset.value = await getDatasetDetail(datasetId.value);
+    const data = await getDatasetDetail(requestedDatasetId, controller.signal);
+    if (generation !== loadGeneration) return;
+    dataset.value = data;
   } catch (err) {
+    if (generation !== loadGeneration || controller.signal.aborted) return;
     rateLimited.value = isOpenAlexRateLimitError(err);
+    errorNotFound.value = err instanceof ApiError && err.status === 404;
     error.value = formatApiError(err, 'Dataset not found');
   } finally {
-    clearSlowCalculationTimer();
-    loading.value = false;
+    if (generation === loadGeneration) {
+      clearSlowCalculationTimer();
+      loadAbortController = null;
+      loading.value = false;
+    }
   }
 }
 
-const availablePublicationTypes = computed(() => {
-  const types =
-    dataset.value?.enabled_researchers.flatMap(
-      (researcher) => researcher.source_works?.map((work) => work.type).filter(Boolean) ?? [],
-    ) ?? [];
-
-  return [...new Set(types)].sort() as string[];
-});
-
-const filteredEnabledResearchers = computed(() => {
-  const researchers = dataset.value?.enabled_researchers ?? [];
-
-  if (!selectedPublicationTypes.value.length) return [];
-
-  return researchers.flatMap((researcher) => {
-    const matchingSourceWorks = (researcher.source_works || []).filter(
-      (work) => work.type && selectedPublicationTypes.value.includes(work.type),
-    );
-
-    return matchingSourceWorks.length ? [{ ...researcher, source_works: matchingSourceWorks }] : [];
-  });
-});
+const datasetResearchers = computed(() => dataset.value?.enabled_researchers ?? []);
+const {
+  availablePublicationTypes,
+  clearPublicationTypes,
+  filteredResearchers: filteredEnabledResearchers,
+  filterActive: publicationTypeFilterActive,
+  selectAllPublicationTypes,
+  selectedPublicationTypes,
+  togglePublicationType,
+} = usePublicationTypeFilter(datasetResearchers);
 
 const filteredScore = computed(() => filteredEnabledResearchers.value.length);
-const visibleEnabledResearchers = computed(() =>
-  filteredEnabledResearchers.value.slice(0, visibleCount.value),
-);
 const displayedResearchers = computed(() =>
   isStaticSnapshot.value
     ? (dataset.value?.enabled_researchers ?? [])
-    : visibleEnabledResearchers.value,
+    : filteredEnabledResearchers.value,
 );
 const unfilteredScore = computed(() => dataset.value?.s_index ?? 0);
 const displayedScore = computed(() =>
   isStaticSnapshot.value ? unfilteredScore.value : filteredScore.value,
 );
 
-const publicationTypeFilterActive = computed(() => {
-  const availableTypes = availablePublicationTypes.value;
-  if (!availableTypes.length) return false;
-  return (
-    selectedPublicationTypes.value.length !== availableTypes.length ||
-    availableTypes.some((type) => !selectedPublicationTypes.value.includes(type))
-  );
-});
-
-function togglePublicationType(type: string) {
-  selectedPublicationTypes.value = selectedPublicationTypes.value.includes(type)
-    ? selectedPublicationTypes.value.filter((item) => item !== type)
-    : [...selectedPublicationTypes.value, type];
-}
-
-function selectAllPublicationTypes() {
-  selectedPublicationTypes.value = [...availablePublicationTypes.value];
-}
-
-function clearPublicationTypes() {
-  selectedPublicationTypes.value = [];
-}
-
-function sourceWorkLabel(sourceWorks?: { title?: string | null; id?: string }[]) {
-  const first = sourceWorks?.[0];
-  return first?.title || first?.id || 'No citing work title listed';
+function cancelPendingLoad() {
+  loadGeneration += 1;
+  loadAbortController?.abort();
+  loadAbortController = null;
+  clearSlowCalculationTimer();
 }
 
 onMounted(loadDataset);
-onBeforeUnmount(clearSlowCalculationTimer);
+onBeforeUnmount(cancelPendingLoad);
 watch(() => route.fullPath, loadDataset);
-watch(
-  availablePublicationTypes,
-  (types, previousTypes) => {
-    const previousAvailable = new Set(previousTypes ?? []);
-    const previousSelected = new Set(selectedPublicationTypes.value);
-
-    const stillAvailableSelected = types.filter((type) => previousSelected.has(type));
-    const newlyAvailableTypes = types.filter((type) => !previousAvailable.has(type));
-
-    selectedPublicationTypes.value = [...stillAvailableSelected, ...newlyAvailableTypes];
-  },
-  { immediate: true },
-);
 </script>
 
 <template>
@@ -213,8 +182,18 @@ watch(
       class="bg-white rounded-xl border border-gray-200/80 p-10 text-center shadow-sm"
     >
       <Database class="w-10 h-10 mx-auto text-gray-300" aria-hidden="true" />
-      <h1 class="mt-4 text-lg font-bold text-gray-900">No results found</h1>
+      <h1 class="mt-4 text-lg font-bold text-gray-900">
+        {{ errorNotFound ? 'No results found' : 'Temporarily unavailable' }}
+      </h1>
       <p class="mt-2 text-[13px] text-gray-500">{{ error }}</p>
+      <button
+        v-if="!errorNotFound"
+        type="button"
+        class="mt-5 min-h-11 rounded-lg border border-emerald-200 bg-emerald-50 px-5 text-[13px] font-semibold text-emerald-700 hover:bg-emerald-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+        @click="loadDataset"
+      >
+        Try again
+      </button>
     </div>
 
     <template v-else-if="dataset">
@@ -233,7 +212,6 @@ watch(
                 class="text-[10px] font-bold uppercase tracking-wider text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full"
                 >Demo snapshot</span
               >
-              <!--<span v-if="dataset.type" class="text-[10px] font-bold uppercase tracking-wider text-gray-400 bg-gray-50 px-2 py-0.5 rounded-full">{{ dataset.type }}</span>-->
             </div>
 
             <h1 class="text-xl font-extrabold text-gray-900 tracking-tight sm:text-2xl">
@@ -372,86 +350,21 @@ watch(
           />
         </div>
 
-        <div v-if="displayedResearchers.length" class="divide-y divide-gray-100/70">
-          <div
-            v-for="(researcher, index) in displayedResearchers"
-            :key="researcher.openalex_id"
-            class="px-4 py-4 hover:bg-emerald-50/20 sm:px-5"
-          >
-            <div class="flex items-start gap-3">
-              <div
-                class="w-6 h-6 rounded bg-emerald-50 flex items-center justify-center shrink-0 mt-0.5"
-              >
-                <span class="text-[10px] font-bold text-emerald-600">{{
-                  (index as number) + 1
-                }}</span>
-              </div>
-
-              <div class="flex-1 min-w-0">
-                <RouterLink
-                  :to="{ name: 'author-openalex', params: { id: researcher.openalex_id } }"
-                  class="text-[13px] font-semibold text-gray-900 hover:text-emerald-600 hover:underline underline-offset-2"
-                >
-                  {{
-                    researcher.display_name || researcher.raw_author_name || researcher.openalex_id
-                  }}
-                </RouterLink>
-                <div class="mt-1 flex items-center gap-1.5 text-[12px] text-gray-500">
-                  <FileText class="w-3.5 h-3.5" />
-                  <span class="truncate">{{ sourceWorkLabel(researcher.source_works) }}</span>
-                  <span
-                    v-if="researcher.source_works && researcher.source_works.length > 1"
-                    class="text-gray-400 shrink-0"
-                  >
-                    +{{ researcher.source_works.length - 1 }} more
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            v-if="
-              !isStaticSnapshot &&
-              filteredEnabledResearchers.length > visibleEnabledResearchers.length
-            "
-            class="flex flex-col items-center gap-1.5 px-4 py-5 text-center sm:px-5"
-          >
-            <span class="text-[10px] font-medium text-gray-400">
-              Showing {{ compactNumber(visibleEnabledResearchers.length) }} of
-              {{ compactNumber(filteredScore) }}
-            </span>
-            <div class="flex flex-wrap items-center justify-center gap-4">
-              <button
-                type="button"
-                class="min-h-11 text-[13px] font-medium text-emerald-600 hover:underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-lg px-2"
-                @click="visibleCount += LIST_PAGE_SIZE"
-              >
-                Show {{ LIST_PAGE_SIZE }} more
-              </button>
-              <button
-                type="button"
-                class="min-h-11 text-[13px] font-medium text-gray-500 hover:text-gray-700 hover:underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 rounded-lg px-2"
-                @click="visibleCount = filteredEnabledResearchers.length"
-              >
-                Show all {{ compactNumber(filteredScore) }}
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div v-else class="py-16 text-center">
-          <UsersRound class="w-10 h-10 mx-auto text-gray-300" aria-hidden="true" />
-          <p class="mt-4 text-[13px] text-gray-400">
-            No qualifying external researchers match the current publication type selection.
-          </p>
-          <button
-            class="mt-3 text-[13px] font-medium text-emerald-600 hover:underline"
-            @click="selectAllPublicationTypes"
-          >
-            Select all publication types
-          </button>
-        </div>
+        <EnabledResearcherList
+          :researchers="displayedResearchers"
+          accent="emerald"
+          empty-message="No qualifying external researchers match the current publication type selection."
+          show-empty-icon
+        >
+          <template #empty-actions>
+            <button
+              class="mt-3 text-[13px] font-medium text-emerald-600 hover:underline"
+              @click="selectAllPublicationTypes"
+            >
+              Select all publication types
+            </button>
+          </template>
+        </EnabledResearcherList>
       </section>
 
       <section v-if="isStaticSnapshot" class="border-y border-gray-200/80 py-8 text-center">

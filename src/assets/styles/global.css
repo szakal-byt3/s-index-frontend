@@ -1,5 +1,7 @@
 @import 'tailwindcss';
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -8,6 +10,107 @@ html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
   scrollbar-color: #e5e7eb transparent;
+  color-scheme: light;
+}
+
+/*
+ * Dark theme. Utilities resolve colors through var(--color-*) at use-site,
+ * so remapping the palette here re-themes every existing class; only colors
+ * whose role changes on a dark ground are remapped.
+ */
+.dark {
+  color-scheme: dark;
+
+  /* surfaces: white becomes the page, the light grays become the elevation ramp */
+  --color-white: #0f1115;
+  --color-gray-50: #151920;
+  --color-gray-100: #1c212a;
+  --color-gray-200: #262d38;
+  --color-gray-300: #39414d;
+
+  /* text ramp brightens */
+  --color-gray-400: #7e8794;
+  --color-gray-500: #98a1ad;
+  --color-gray-600: #b4bcc6;
+  --color-gray-700: #ccd2da;
+  --color-gray-800: #e2e6ec;
+  --color-gray-900: #eef1f5;
+
+  /* amber: tints/borders darken, text shades brighten; 400/500/900/950 read fine as-is */
+  --color-amber-50: #241b0c;
+  --color-amber-100: #2f240e;
+  --color-amber-200: #4d3a12;
+  --color-amber-600: #f6a821;
+  --color-amber-700: #fbc02d;
+  --color-amber-900: #fcd34d;
+  --color-amber-950: #fde68a;
+
+  /* emerald: same treatment */
+  --color-emerald-50: #0d211a;
+  --color-emerald-200: #14503c;
+  --color-emerald-600: #34d399;
+  --color-emerald-700: #5fe3b3;
+
+  --color-red-700: #f87171;
+}
+
+/* focus rings: Tailwind's ring-offset color defaults to literal #fff */
+.dark,
+.dark * {
+  --tw-ring-offset-color: #0f1115;
+}
+
+/* white as identity, not surface: badge-card text and the author-page toggle knob */
+.dark :is(.badge-gradient, .badge-gradient-green, .toggle-knob) {
+  --color-white: #ffffff;
+}
+
+.dark {
+  scrollbar-color: #2e3540 transparent;
+}
+
+.dark ::selection {
+  background: #4d3a12;
+  color: #fde68a;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #2e3540;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #39414d;
+}
+
+.dark .green-check {
+  accent-color: #10b981;
+}
+
+.dark .hero-glow {
+  background: radial-gradient(
+    ellipse 600px 400px at 50% 0%,
+    rgba(251, 191, 36, 0.09) 0%,
+    transparent 70%
+  );
+}
+
+.dark .dataset-glow {
+  background: radial-gradient(
+    ellipse 600px 400px at 50% 0%,
+    rgba(16, 185, 129, 0.09) 0%,
+    transparent 70%
+  );
+}
+
+.dark .bg-grid-fade,
+.dark .bg-grid-fade-center {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+}
+
+.dark .badge-gradient:disabled {
+  background: #1c212a;
 }
 
 body {
@@ -101,14 +204,6 @@ a {
 
 .badge-gradient-green {
   background: linear-gradient(135deg, #22c68d 0%, #0aa775 100%);
-}
-
-.badge-gradient-gray {
-  background: linear-gradient(135deg, #6b7280 0%, #374151 100%);
-}
-
-.embed-badge-bg {
-  background: linear-gradient(160deg, #fde68a 0%, #fbbf24 35%, #f59e0b 100%);
 }
 
 .dataset-glow {

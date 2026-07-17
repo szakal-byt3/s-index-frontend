@@ -1,15 +1,17 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue';
-import { Menu, X } from '@lucide/vue';
+import { Menu, Moon, Sun, X } from '@lucide/vue';
 import { RouterLink, useRoute } from 'vue-router';
 
 import GithubIcon from '@/core/components/icons/GithubIcon.vue';
 import SIndexIcon from '@/core/components/icons/SIndexIcon.vue';
+import { useTheme } from '@/core/composables/useTheme';
 
 defineOptions({ name: 'SiteNavbar' });
 
 const route = useRoute();
 const mobileMenuOpen = ref(false);
+const { theme, toggleTheme } = useTheme();
 
 watch(
   () => route.fullPath,
@@ -67,19 +69,41 @@ watch(
           >
             <GithubIcon class="w-4 h-4" />
           </RouterLink>
+
+          <button
+            type="button"
+            class="text-gray-400 hover:text-gray-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-4 rounded-sm"
+            :aria-label="theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+            @click="toggleTheme"
+          >
+            <Sun v-if="theme === 'dark'" class="w-4 h-4" aria-hidden="true" />
+            <Moon v-else class="w-4 h-4" aria-hidden="true" />
+          </button>
         </div>
 
-        <button
-          type="button"
-          class="sm:hidden -mr-2 flex h-11 w-11 items-center justify-center rounded-lg text-gray-500 hover:bg-amber-50 hover:text-amber-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
-          :aria-expanded="mobileMenuOpen"
-          aria-controls="mobile-navigation"
-          :aria-label="mobileMenuOpen ? 'Close navigation' : 'Open navigation'"
-          @click="mobileMenuOpen = !mobileMenuOpen"
-        >
-          <X v-if="mobileMenuOpen" class="h-5 w-5" aria-hidden="true" />
-          <Menu v-else class="h-5 w-5" aria-hidden="true" />
-        </button>
+        <div class="sm:hidden flex items-center">
+          <button
+            type="button"
+            class="flex h-11 w-11 items-center justify-center rounded-lg text-gray-500 hover:bg-amber-50 hover:text-amber-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+            :aria-label="theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+            @click="toggleTheme"
+          >
+            <Sun v-if="theme === 'dark'" class="h-5 w-5" aria-hidden="true" />
+            <Moon v-else class="h-5 w-5" aria-hidden="true" />
+          </button>
+
+          <button
+            type="button"
+            class="-mr-2 flex h-11 w-11 items-center justify-center rounded-lg text-gray-500 hover:bg-amber-50 hover:text-amber-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+            :aria-expanded="mobileMenuOpen"
+            aria-controls="mobile-navigation"
+            :aria-label="mobileMenuOpen ? 'Close navigation' : 'Open navigation'"
+            @click="mobileMenuOpen = !mobileMenuOpen"
+          >
+            <X v-if="mobileMenuOpen" class="h-5 w-5" aria-hidden="true" />
+            <Menu v-else class="h-5 w-5" aria-hidden="true" />
+          </button>
+        </div>
       </div>
 
       <Transition name="nav-menu">
