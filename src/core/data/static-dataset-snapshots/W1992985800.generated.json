@@ -1,0 +1,1610 @@
+{
+  "workId": "W1992985800",
+  "generatedAt": "2026-07-17T04:15:22.131131+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2013,
+  "citedByCount": 12816,
+  "researchers": [
+    {
+      "openalex_id": "A5046139283",
+      "orcid": "0000-0002-7473-0351",
+      "display_name": "D.B. Miracle",
+      "raw_author_name": "D.B. Miracle",
+      "source_works": [
+        {
+          "id": "W2534691303",
+          "doi": "https://doi.org/10.1016/j.actamat.2016.08.081",
+          "title": "A critical review of high entropy alloys and related concepts",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 8746
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002557569",
+      "orcid": "0000-0001-5587-415X",
+      "display_name": "O.N. Senkov",
+      "raw_author_name": "O.N. Senkov",
+      "source_works": [
+        {
+          "id": "W2534691303",
+          "doi": "https://doi.org/10.1016/j.actamat.2016.08.081",
+          "title": "A critical review of high entropy alloys and related concepts",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 8746
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102232595",
+      "orcid": null,
+      "display_name": "Naoki Nitta",
+      "raw_author_name": "Naoki Nitta",
+      "source_works": [
+        {
+          "id": "W2065077785",
+          "doi": "https://doi.org/10.1016/j.mattod.2014.10.040",
+          "title": "Li-ion battery materials: present and future",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 7217
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089699624",
+      "orcid": "0000-0002-9688-2428",
+      "display_name": "Feixiang Wu",
+      "raw_author_name": "Feixiang Wu",
+      "source_works": [
+        {
+          "id": "W2065077785",
+          "doi": "https://doi.org/10.1016/j.mattod.2014.10.040",
+          "title": "Li-ion battery materials: present and future",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 7217
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101810229",
+      "orcid": "0000-0002-2228-1849",
+      "display_name": "Jung Tae Lee",
+      "raw_author_name": "Jung Tae Lee",
+      "source_works": [
+        {
+          "id": "W2065077785",
+          "doi": "https://doi.org/10.1016/j.mattod.2014.10.040",
+          "title": "Li-ion battery materials: present and future",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 7217
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061542135",
+      "orcid": "0000-0002-3274-9265",
+      "display_name": "Gleb Yushin",
+      "raw_author_name": "Gleb Yushin",
+      "source_works": [
+        {
+          "id": "W2065077785",
+          "doi": "https://doi.org/10.1016/j.mattod.2014.10.040",
+          "title": "Li-ion battery materials: present and future",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 7217
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039665389",
+      "orcid": "0000-0001-5432-5597",
+      "display_name": "Keith T. Butler",
+      "raw_author_name": "Keith T. Butler",
+      "source_works": [
+        {
+          "id": "W2884430236",
+          "doi": "https://doi.org/10.1038/s41586-018-0337-2",
+          "title": "Machine learning for molecular and materials science",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4625
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101879560",
+      "orcid": "0000-0003-4094-5992",
+      "display_name": "Daniel W. Davies",
+      "raw_author_name": "Daniel W. Davies",
+      "source_works": [
+        {
+          "id": "W2884430236",
+          "doi": "https://doi.org/10.1038/s41586-018-0337-2",
+          "title": "Machine learning for molecular and materials science",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4625
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082178535",
+      "orcid": "0000-0003-0949-2657",
+      "display_name": "Hugh Cartwright",
+      "raw_author_name": "Hugh Cartwright",
+      "source_works": [
+        {
+          "id": "W2884430236",
+          "doi": "https://doi.org/10.1038/s41586-018-0337-2",
+          "title": "Machine learning for molecular and materials science",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4625
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011932992",
+      "orcid": "0000-0001-7581-8497",
+      "display_name": "Olexandr Isayev",
+      "raw_author_name": "Olexandr Isayev",
+      "source_works": [
+        {
+          "id": "W2884430236",
+          "doi": "https://doi.org/10.1038/s41586-018-0337-2",
+          "title": "Machine learning for molecular and materials science",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4625
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035797693",
+      "orcid": "0000-0001-5460-7033",
+      "display_name": "Aron Walsh",
+      "raw_author_name": "Aron Walsh",
+      "source_works": [
+        {
+          "id": "W2884430236",
+          "doi": "https://doi.org/10.1038/s41586-018-0337-2",
+          "title": "Machine learning for molecular and materials science",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4625
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087785636",
+      "orcid": "0000-0002-0412-4217",
+      "display_name": "Kristen Severson",
+      "raw_author_name": "Kristen A. Severson",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005580336",
+      "orcid": "0000-0003-4745-5726",
+      "display_name": "Peter M. Attia",
+      "raw_author_name": "Peter M. Attia",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067163428",
+      "orcid": "0000-0003-0624-1924",
+      "display_name": "Norman Jin",
+      "raw_author_name": "Norman Jin",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053654015",
+      "orcid": "0000-0002-0445-8436",
+      "display_name": "Nicholas Perkins",
+      "raw_author_name": "Nicholas Perkins",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038268580",
+      "orcid": "0000-0003-1288-3798",
+      "display_name": "Benben Jiang",
+      "raw_author_name": "Benben Jiang",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101704757",
+      "orcid": "0000-0003-3741-5720",
+      "display_name": "Zi Yang",
+      "raw_author_name": "Zi Yang",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073634724",
+      "orcid": "0000-0003-4273-5817",
+      "display_name": "Michael H. Chen",
+      "raw_author_name": "Michael H. Chen",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005433729",
+      "orcid": "0000-0001-6433-7217",
+      "display_name": "Muratahan Aykol",
+      "raw_author_name": "Muratahan Aykol",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5040404046",
+      "orcid": "0000-0001-9922-1169",
+      "display_name": "Patrick K. Herring",
+      "raw_author_name": "Patrick K. Herring",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035245124",
+      "orcid": "0000-0003-3301-6255",
+      "display_name": "Dimitrios Fraggedakis",
+      "raw_author_name": "Dimitrios Fraggedakis",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070486479",
+      "orcid": "0000-0002-8200-4501",
+      "display_name": "Martin Z. Bazant",
+      "raw_author_name": "Martin Z. Bazant",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053459622",
+      "orcid": "0000-0002-5211-3934",
+      "display_name": "Stephen J. Harris",
+      "raw_author_name": "Stephen J. Harris",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050039741",
+      "orcid": "0000-0002-7066-3470",
+      "display_name": "William C. Chueh",
+      "raw_author_name": "William C. Chueh",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083684552",
+      "orcid": "0000-0003-4304-3484",
+      "display_name": "Richard D. Braatz",
+      "raw_author_name": "Richard D. Braatz",
+      "source_works": [
+        {
+          "id": "W2924382816",
+          "doi": "https://doi.org/10.1038/s41560-019-0356-8",
+          "title": "Data-driven prediction of battery cycle life before capacity degradation",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112667444",
+      "orcid": "0000-0002-0987-4666",
+      "display_name": "Tian Xie",
+      "raw_author_name": "Tian Xie",
+      "source_works": [
+        {
+          "id": "W2766856748",
+          "doi": "https://doi.org/10.1103/physrevlett.120.145301",
+          "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2686
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083309623",
+      "orcid": "0000-0003-1281-2359",
+      "display_name": "Jeffrey C. Grossman",
+      "raw_author_name": "Jeffrey C. Grossman",
+      "source_works": [
+        {
+          "id": "W2766856748",
+          "doi": "https://doi.org/10.1103/physrevlett.120.145301",
+          "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2686
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057207447",
+      "orcid": "0000-0001-5685-6404",
+      "display_name": "Jonathan Schmidt",
+      "raw_author_name": "Jonathan Schmidt",
+      "source_works": [
+        {
+          "id": "W2968923792",
+          "doi": "https://doi.org/10.1038/s41524-019-0221-0",
+          "title": "Recent advances and applications of machine learning in solid-state materials science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2428
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013807218",
+      "orcid": "0000-0002-7420-5098",
+      "display_name": "Mário R. G. Marques",
+      "raw_author_name": "Mário R. G. Marques",
+      "source_works": [
+        {
+          "id": "W2968923792",
+          "doi": "https://doi.org/10.1038/s41524-019-0221-0",
+          "title": "Recent advances and applications of machine learning in solid-state materials science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2428
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074073454",
+      "orcid": "0000-0002-4920-2370",
+      "display_name": "Silvana Botti",
+      "raw_author_name": "Silvana Botti",
+      "source_works": [
+        {
+          "id": "W2968923792",
+          "doi": "https://doi.org/10.1038/s41524-019-0221-0",
+          "title": "Recent advances and applications of machine learning in solid-state materials science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2428
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052107166",
+      "orcid": "0000-0003-0170-8222",
+      "display_name": "Miguel A. L. Marques",
+      "raw_author_name": "Miguel A. L. Marques",
+      "source_works": [
+        {
+          "id": "W2968923792",
+          "doi": "https://doi.org/10.1038/s41524-019-0221-0",
+          "title": "Recent advances and applications of machine learning in solid-state materials science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2428
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034177406",
+      "orcid": null,
+      "display_name": "Scott Kirklin",
+      "raw_author_name": "Scott Kirklin",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046106872",
+      "orcid": "0000-0003-0935-158X",
+      "display_name": "James E. Saal",
+      "raw_author_name": "James E Saal",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078766874",
+      "orcid": "0000-0003-2311-6658",
+      "display_name": "Bryce Meredig",
+      "raw_author_name": "Bryce Meredig",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081136663",
+      "orcid": "0000-0002-8981-4048",
+      "display_name": "Alexander Thompson",
+      "raw_author_name": "Alex Thompson",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005708720",
+      "orcid": "0000-0001-8576-7304",
+      "display_name": "Jeff W. Doak",
+      "raw_author_name": "Jeff W Doak",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5064454790",
+      "orcid": "0000-0003-3888-4908",
+      "display_name": "Stefan Rühl",
+      "raw_author_name": "Stephan Rühl",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087949669",
+      "orcid": "0000-0003-2248-474X",
+      "display_name": "Chris Wolverton",
+      "raw_author_name": "Chris Wolverton",
+      "source_works": [
+        {
+          "id": "W2278970271",
+          "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+          "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2371
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084363234",
+      "orcid": "0000-0001-8342-0964",
+      "display_name": "Kristof T. Schütt",
+      "raw_author_name": "K. T. Schütt",
+      "source_works": [
+        {
+          "id": "W2778051509",
+          "doi": "https://doi.org/10.1063/1.5019779",
+          "title": "SchNet – A deep learning architecture for molecules and materials",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2212
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020705170",
+      "orcid": "0000-0001-6091-3408",
+      "display_name": "Huziel E. Sauceda",
+      "raw_author_name": "H. E. Sauceda",
+      "source_works": [
+        {
+          "id": "W2778051509",
+          "doi": "https://doi.org/10.1063/1.5019779",
+          "title": "SchNet – A deep learning architecture for molecules and materials",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2212
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031762940",
+      "orcid": null,
+      "display_name": "Pieter-Jan Kindermans",
+      "raw_author_name": "P.-J. Kindermans",
+      "source_works": [
+        {
+          "id": "W2778051509",
+          "doi": "https://doi.org/10.1063/1.5019779",
+          "title": "SchNet – A deep learning architecture for molecules and materials",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2212
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026929463",
+      "orcid": "0000-0002-1012-4854",
+      "display_name": "Alexandre Tkatchenko",
+      "raw_author_name": "A. Tkatchenko",
+      "source_works": [
+        {
+          "id": "W2778051509",
+          "doi": "https://doi.org/10.1063/1.5019779",
+          "title": "SchNet – A deep learning architecture for molecules and materials",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2212
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112005638",
+      "orcid": null,
+      "display_name": "K. Müller",
+      "raw_author_name": "K.-R. Müller",
+      "source_works": [
+        {
+          "id": "W2778051509",
+          "doi": "https://doi.org/10.1063/1.5019779",
+          "title": "SchNet – A deep learning architecture for molecules and materials",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 2212
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036197373",
+      "orcid": "0000-0001-8311-9581",
+      "display_name": "Andrew J. Medford",
+      "raw_author_name": "Andrew J. Medford",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016063877",
+      "orcid": "0000-0002-5584-6711",
+      "display_name": "Aleksandra Vojvodić",
+      "raw_author_name": "Aleksandra Vojvodic",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086101865",
+      "orcid": null,
+      "display_name": "Jens S. Hummelshøj",
+      "raw_author_name": "Jens S. Hummelshøj",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032721557",
+      "orcid": "0000-0001-7740-8811",
+      "display_name": "Johannes Voss",
+      "raw_author_name": "Johannes Voss",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014248031",
+      "orcid": "0000-0002-1911-074X",
+      "display_name": "Frank Abild‐Pedersen",
+      "raw_author_name": "Frank Abild-Pedersen",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001805046",
+      "orcid": "0000-0001-6841-4232",
+      "display_name": "Felix Studt",
+      "raw_author_name": "Felix Studt",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069900781",
+      "orcid": "0000-0003-0386-0201",
+      "display_name": "Thomas Bligaard",
+      "raw_author_name": "Thomas Bligaard",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075231234",
+      "orcid": "0000-0003-1968-8696",
+      "display_name": "Anders Nilsson",
+      "raw_author_name": "Anders Nilsson",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055238911",
+      "orcid": "0000-0002-4427-7728",
+      "display_name": "Jens K. Nørskov",
+      "raw_author_name": "Jens K. Nørskov",
+      "source_works": [
+        {
+          "id": "W566353445",
+          "doi": "https://doi.org/10.1016/j.jcat.2014.12.033",
+          "title": "From the Sabatier principle to a predictive theory of transition-metal heterogeneous catalysis",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069638256",
+      "orcid": "0000-0001-5509-3185",
+      "display_name": "M. N. Obrovac",
+      "raw_author_name": "M. N. Obrovac",
+      "source_works": [
+        {
+          "id": "W2313604584",
+          "doi": "https://doi.org/10.1021/cr500207g",
+          "title": "Alloy Negative Electrodes for Li-Ion Batteries",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2107
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061025946",
+      "orcid": "0000-0002-8725-0787",
+      "display_name": "Vincent Chevrier",
+      "raw_author_name": "V. L. Chevrier",
+      "source_works": [
+        {
+          "id": "W2313604584",
+          "doi": "https://doi.org/10.1021/cr500207g",
+          "title": "Alloy Negative Electrodes for Li-Ion Batteries",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2107
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033922170",
+      "orcid": "0000-0002-4785-6506",
+      "display_name": "Xiaogang Han",
+      "raw_author_name": "Xiaogang Han",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033600657",
+      "orcid": null,
+      "display_name": "Yunhui Gong",
+      "raw_author_name": "Yunhui Gong",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011657849",
+      "orcid": "0000-0003-4963-615X",
+      "display_name": "Kun Fu",
+      "raw_author_name": "Kun Fu",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078044692",
+      "orcid": "0000-0003-3985-193X",
+      "display_name": "Xingfeng He",
+      "raw_author_name": "Xingfeng He",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091307196",
+      "orcid": null,
+      "display_name": "Gregory T. Hitz",
+      "raw_author_name": "Gregory T. Hitz",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078014774",
+      "orcid": "0000-0002-5603-5283",
+      "display_name": "Jiaqi Dai",
+      "raw_author_name": "Jiaqi Dai",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034393560",
+      "orcid": null,
+      "display_name": "Alex Pearse",
+      "raw_author_name": "Alex Pearse",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100387884",
+      "orcid": "0000-0003-1532-7754",
+      "display_name": "Boyang Liu",
+      "raw_author_name": "Boyang Liu",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078556323",
+      "orcid": "0000-0001-9905-4049",
+      "display_name": "Howard Wang",
+      "raw_author_name": "Howard Wang",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091599487",
+      "orcid": "0000-0002-1901-3982",
+      "display_name": "Gary W. Rubloff",
+      "raw_author_name": "Gary Rubloff",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043347975",
+      "orcid": "0000-0002-8162-4629",
+      "display_name": "Yifei Mo",
+      "raw_author_name": "Yifei Mo",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058837022",
+      "orcid": "0000-0001-6256-6307",
+      "display_name": "Venkataraman Thangadurai",
+      "raw_author_name": "Venkataraman Thangadurai",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026590769",
+      "orcid": "0000-0002-0667-1927",
+      "display_name": "Eric D. Wachsman",
+      "raw_author_name": "Eric D. Wachsman",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088625519",
+      "orcid": "0000-0002-9456-9315",
+      "display_name": "Liangbing Hu",
+      "raw_author_name": "Liangbing Hu",
+      "source_works": [
+        {
+          "id": "W2563615861",
+          "doi": "https://doi.org/10.1038/nmat4821",
+          "title": "Negating interfacial impedance in garnet-based solid-state Li metal batteries",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2012
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060461969",
+      "orcid": "0000-0002-5819-7657",
+      "display_name": "Yizhou Zhu",
+      "raw_author_name": "Yizhou Zhu",
+      "source_works": [
+        {
+          "id": "W2322684643",
+          "doi": "https://doi.org/10.1021/acsami.5b07517",
+          "title": "Origin of Outstanding Stability in the Lithium Solid Electrolyte Materials: Insights from Thermodynamic Analyses Based on First-Principles Calculations",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 1897
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036545334",
+      "orcid": "0000-0002-1433-1017",
+      "display_name": "Nicolas Mounet",
+      "raw_author_name": "Nicolas Mounet",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030517631",
+      "orcid": "0000-0003-3980-5319",
+      "display_name": "Marco Gibertini",
+      "raw_author_name": "Marco Gibertini",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028051805",
+      "orcid": "0000-0003-3046-6576",
+      "display_name": "Philippe Schwaller",
+      "raw_author_name": "Philippe Schwaller",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071136316",
+      "orcid": "0000-0002-6278-4352",
+      "display_name": "Davide Campi",
+      "raw_author_name": "Davide Campi",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084681787",
+      "orcid": "0000-0002-7731-6236",
+      "display_name": "Andrius Merkys",
+      "raw_author_name": "Andrius Merkys",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045773126",
+      "orcid": "0000-0003-2053-9962",
+      "display_name": "Antimo Marrazzo",
+      "raw_author_name": "Antimo Marrazzo",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025451233",
+      "orcid": "0000-0003-3060-5775",
+      "display_name": "Thibault Sohier",
+      "raw_author_name": "Thibault Sohier",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047189415",
+      "orcid": "0000-0001-5880-5045",
+      "display_name": "Ivano E. Castelli",
+      "raw_author_name": "Ivano Eligio Castelli",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072801322",
+      "orcid": "0000-0002-8129-1895",
+      "display_name": "Andrea Cepellotti",
+      "raw_author_name": "Andrea Cepellotti",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012427316",
+      "orcid": "0000-0002-3583-4377",
+      "display_name": "Giovanni Pizzi",
+      "raw_author_name": "Giovanni Pizzi",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005167296",
+      "orcid": "0000-0002-9764-0199",
+      "display_name": "Nicola Marzari",
+      "raw_author_name": "Nicola Marzari",
+      "source_works": [
+        {
+          "id": "W2551377153",
+          "doi": "https://doi.org/10.1038/s41565-017-0035-5",
+          "title": "Two-dimensional materials from high-throughput computational exfoliation of experimentally known compounds",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 1852
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052065929",
+      "orcid": null,
+      "display_name": "Jonathan Hwang",
+      "raw_author_name": "Jonathan Hwang",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027366818",
+      "orcid": "0000-0002-6655-3105",
+      "display_name": "Reshma R. Rao",
+      "raw_author_name": "Reshma R. Rao",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022371820",
+      "orcid": "0000-0002-6879-9424",
+      "display_name": "Livia Giordano",
+      "raw_author_name": "Livia Giordano",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059373986",
+      "orcid": "0000-0002-7842-2938",
+      "display_name": "Yu Katayama",
+      "raw_author_name": "Yu Katayama",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100669262",
+      "orcid": "0000-0001-9937-2338",
+      "display_name": "Yang Yu",
+      "raw_author_name": "Yang Yu",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100601237",
+      "orcid": "0000-0001-8714-2121",
+      "display_name": "Yang Shao‐Horn",
+      "raw_author_name": "Yang Shao-Horn",
+      "source_works": [
+        {
+          "id": "W2767331214",
+          "doi": "https://doi.org/10.1126/science.aam7092",
+          "title": "Perovskites in catalysis and electrocatalysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 1787
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021403239",
+      "orcid": "0000-0002-1323-5939",
+      "display_name": "Logan Ward",
+      "raw_author_name": "Logan Ward",
+      "source_works": [
+        {
+          "id": "W2464725281",
+          "doi": "https://doi.org/10.1038/npjcompumats.2016.28",
+          "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1722
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004659592",
+      "orcid": "0000-0002-5519-0302",
+      "display_name": "Ankit Agrawal",
+      "raw_author_name": "Ankit Agrawal",
+      "source_works": [
+        {
+          "id": "W2464725281",
+          "doi": "https://doi.org/10.1038/npjcompumats.2016.28",
+          "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1722
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074976770",
+      "orcid": "0000-0001-8152-6319",
+      "display_name": "Alok Choudhary",
+      "raw_author_name": "Alok Choudhary",
+      "source_works": [
+        {
+          "id": "W2464725281",
+          "doi": "https://doi.org/10.1038/npjcompumats.2016.28",
+          "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1722
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113557612",
+      "orcid": null,
+      "display_name": "Christopher Wolverton",
+      "raw_author_name": "Christopher Wolverton",
+      "source_works": [
+        {
+          "id": "W2464725281",
+          "doi": "https://doi.org/10.1038/npjcompumats.2016.28",
+          "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1722
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057622973",
+      "orcid": "0000-0001-8393-9766",
+      "display_name": "Atsushi Togo",
+      "raw_author_name": "Atsushi Togo",
+      "source_works": [
+        {
+          "id": "W4310714033",
+          "doi": "https://doi.org/10.7566/jpsj.92.012001",
+          "title": "First-principles Phonon Calculations with Phonopy and Phono3py",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 1673
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044049113",
+      "orcid": "0000-0002-4462-8209",
+      "display_name": "Kurt Lejaeghere",
+      "raw_author_name": "Kurt Lejaeghere",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033221714",
+      "orcid": "0000-0002-6615-1122",
+      "display_name": "Gustav Bihlmayer",
+      "raw_author_name": "Gustav Bihlmayer",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001399484",
+      "orcid": "0000-0002-1154-9846",
+      "display_name": "Torbjörn Björkman",
+      "raw_author_name": "Torbjörn Björkman",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082762917",
+      "orcid": "0000-0001-5849-5788",
+      "display_name": "Peter Blaha",
+      "raw_author_name": "Peter Blaha",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042752999",
+      "orcid": "0000-0001-9987-4733",
+      "display_name": "Stefan Blügel",
+      "raw_author_name": "Stefan Blügel",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050792689",
+      "orcid": "0000-0001-8660-7230",
+      "display_name": "Volker Blüm",
+      "raw_author_name": "Volker Blum",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006196401",
+      "orcid": "0000-0002-4967-9275",
+      "display_name": "Damien Caliste",
+      "raw_author_name": "Damien Caliste",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082117061",
+      "orcid": "0000-0003-4792-7738",
+      "display_name": "Stewart J. Clark",
+      "raw_author_name": "Stewart J. Clark",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024485922",
+      "orcid": "0000-0003-1186-5133",
+      "display_name": "Andrea Dal Corso",
+      "raw_author_name": "Andrea Dal Corso",
+      "source_works": [
+        {
+          "id": "W2310703973",
+          "doi": "https://doi.org/10.1126/science.aad3000",
+          "title": "Reproducibility in density functional theory calculations of solids",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 1634
+        }
+      ]
+    }
+  ]
+}

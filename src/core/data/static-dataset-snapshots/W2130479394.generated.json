@@ -1,0 +1,1610 @@
+{
+  "workId": "W2130479394",
+  "generatedAt": "2026-07-17T04:15:20.929759+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2000,
+  "citedByCount": 39988,
+  "researchers": [
+    {
+      "openalex_id": "A5070528313",
+      "orcid": null,
+      "display_name": "Eric F. Pettersen",
+      "raw_author_name": "Eric F. Pettersen",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113145311",
+      "orcid": null,
+      "display_name": "Thomas D. Goddard",
+      "raw_author_name": "Thomas D. Goddard",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111598904",
+      "orcid": null,
+      "display_name": "Conrad C. Huang",
+      "raw_author_name": "Conrad C. Huang",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109092982",
+      "orcid": null,
+      "display_name": "Gregory S. Couch",
+      "raw_author_name": "Gregory S. Couch",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025911938",
+      "orcid": null,
+      "display_name": "Daniel M. Greenblatt",
+      "raw_author_name": "Daniel M. Greenblatt",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109200358",
+      "orcid": null,
+      "display_name": "Elaine C. Meng",
+      "raw_author_name": "Elaine C. Meng",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086093811",
+      "orcid": "0000-0001-6227-0637",
+      "display_name": "Thomas E. Ferrin",
+      "raw_author_name": "Thomas E. Ferrin",
+      "source_works": [
+        {
+          "id": "W2132629607",
+          "doi": "https://doi.org/10.1002/jcc.20084",
+          "title": "UCSF Chimera—A visualization system for exploratory research and analysis",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 48158
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071138931",
+      "orcid": "0000-0002-0138-5227",
+      "display_name": "Paul Emsley",
+      "raw_author_name": "Paul Emsley",
+      "source_works": [
+        {
+          "id": "W2144081223",
+          "doi": "https://doi.org/10.1107/s0907444904019158",
+          "title": "<i>Coot</i>: model-building tools for molecular graphics",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 31538
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018808577",
+      "orcid": "0000-0002-0189-1437",
+      "display_name": "Kevin Cowtan",
+      "raw_author_name": "Kevin Cowtan",
+      "source_works": [
+        {
+          "id": "W2144081223",
+          "doi": "https://doi.org/10.1107/s0907444904019158",
+          "title": "<i>Coot</i>: model-building tools for molecular graphics",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 31538
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027915011",
+      "orcid": "0000-0001-9333-8219",
+      "display_name": "Paul D. Adams",
+      "raw_author_name": "Paul D. Adams",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027485418",
+      "orcid": "0000-0002-5052-991X",
+      "display_name": "Pavel V. Afonine",
+      "raw_author_name": "Pavel V. Afonine",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032792168",
+      "orcid": "0000-0002-4911-7248",
+      "display_name": "G. Bunkóczi",
+      "raw_author_name": "Gábor Bunkóczi",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019366254",
+      "orcid": "0000-0003-2492-979X",
+      "display_name": "Vincent B. Chen",
+      "raw_author_name": "Vincent B. Chen",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061053575",
+      "orcid": "0000-0002-1566-4972",
+      "display_name": "Ian Davis",
+      "raw_author_name": "Ian W. Davis",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112138120",
+      "orcid": null,
+      "display_name": "Nathaniel Echols",
+      "raw_author_name": "Nathaniel Echols",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027195057",
+      "orcid": null,
+      "display_name": "Jeffrey J. Headd",
+      "raw_author_name": "Jeffrey J. Headd",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023778323",
+      "orcid": "0000-0001-6690-8458",
+      "display_name": "Li‐Wei Hung",
+      "raw_author_name": "Li-Wei Hung",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069575711",
+      "orcid": null,
+      "display_name": "Gary J. Kapral",
+      "raw_author_name": "Gary J. Kapral",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110342059",
+      "orcid": null,
+      "display_name": "Ralf W. Grosse‐Kunstleve",
+      "raw_author_name": "Ralf W. Grosse-Kunstleve",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103453342",
+      "orcid": "0009-0001-6855-9631",
+      "display_name": "Airlie J. McCoy",
+      "raw_author_name": "Airlie J. McCoy",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084490031",
+      "orcid": "0000-0001-8857-9464",
+      "display_name": "Nigel W. Moriarty",
+      "raw_author_name": "Nigel W. Moriarty",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019087806",
+      "orcid": "0000-0003-3107-2202",
+      "display_name": "Robert D. Oeffner",
+      "raw_author_name": "Robert Oeffner",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068323278",
+      "orcid": "0000-0001-8273-0047",
+      "display_name": "Randy J. Read",
+      "raw_author_name": "Randy J. Read",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035236781",
+      "orcid": "0000-0001-5069-343X",
+      "display_name": "David Richardson",
+      "raw_author_name": "David C. Richardson",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046412779",
+      "orcid": "0000-0002-3311-2944",
+      "display_name": "Jane S. Richardson",
+      "raw_author_name": "Jane S. Richardson",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090015351",
+      "orcid": "0000-0001-6384-0320",
+      "display_name": "Thomas C. Terwilliger",
+      "raw_author_name": "Thomas C. Terwilliger",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081770773",
+      "orcid": null,
+      "display_name": "Peter H. Zwart",
+      "raw_author_name": "Peter H. Zwart",
+      "source_works": [
+        {
+          "id": "W2180229411",
+          "doi": "https://doi.org/10.1107/s0907444909052925",
+          "title": "<i>PHENIX</i>: a comprehensive Python-based system for macromolecular structure solution",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 24645
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035725377",
+      "orcid": null,
+      "display_name": "W.B. Arendall",
+      "raw_author_name": "W. Bryan Arendall",
+      "source_works": [
+        {
+          "id": "W2154714625",
+          "doi": "https://doi.org/10.1107/s0907444909042073",
+          "title": "<i>MolProbity</i>: all-atom structure validation for macromolecular crystallography",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 14735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053394421",
+      "orcid": "0000-0002-9184-7586",
+      "display_name": "D.A. Keedy",
+      "raw_author_name": "Daniel A. Keedy",
+      "source_works": [
+        {
+          "id": "W2154714625",
+          "doi": "https://doi.org/10.1107/s0907444909042073",
+          "title": "<i>MolProbity</i>: all-atom structure validation for macromolecular crystallography",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 14735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017871852",
+      "orcid": "0000-0003-1998-1307",
+      "display_name": "Robert M. Immormino",
+      "raw_author_name": "Robert M. Immormino",
+      "source_works": [
+        {
+          "id": "W2154714625",
+          "doi": "https://doi.org/10.1107/s0907444909042073",
+          "title": "<i>MolProbity</i>: all-atom structure validation for macromolecular crystallography",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 14735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038419041",
+      "orcid": null,
+      "display_name": "Laura W. Murray",
+      "raw_author_name": "Laura W. Murray",
+      "source_works": [
+        {
+          "id": "W2154714625",
+          "doi": "https://doi.org/10.1107/s0907444909042073",
+          "title": "<i>MolProbity</i>: all-atom structure validation for macromolecular crystallography",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 14735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033390440",
+      "orcid": "0009-0000-3496-6952",
+      "display_name": "Josh Abramson",
+      "raw_author_name": "Josh Abramson",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088186812",
+      "orcid": "0000-0001-9928-3407",
+      "display_name": "Jonas Adler",
+      "raw_author_name": "Jonas Adler",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5096909573",
+      "orcid": null,
+      "display_name": "Jack Dunger",
+      "raw_author_name": "Jack Dunger",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101569668",
+      "orcid": "0000-0002-3227-1505",
+      "display_name": "Tim Green",
+      "raw_author_name": "Tim Green",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062883663",
+      "orcid": "0000-0002-4233-9040",
+      "display_name": "Alexander Pritzel",
+      "raw_author_name": "Alexander Pritzel",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045981348",
+      "orcid": "0000-0002-4266-1515",
+      "display_name": "Olaf Ronneberger",
+      "raw_author_name": "Olaf Ronneberger",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5064562558",
+      "orcid": "0000-0003-4314-0778",
+      "display_name": "Lindsay Willmore",
+      "raw_author_name": "Lindsay Willmore",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079907259",
+      "orcid": null,
+      "display_name": "Andrew J. Ballard",
+      "raw_author_name": "Andrew J. Ballard",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5096909571",
+      "orcid": "0009-0003-3908-0722",
+      "display_name": "Joshua Bambrick",
+      "raw_author_name": "Joshua Bambrick",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063529978",
+      "orcid": "0000-0002-0000-6627",
+      "display_name": "Sebastian W. Bodenstein",
+      "raw_author_name": "Sebastian W. Bodenstein",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025362921",
+      "orcid": "0000-0003-4059-4416",
+      "display_name": "David A. Evans",
+      "raw_author_name": "David A. Evans",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041961903",
+      "orcid": "0000-0002-5264-9165",
+      "display_name": "Chia-Chun Hung",
+      "raw_author_name": "Chia-Chun Hung",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001619292",
+      "orcid": "0000-0001-8734-417X",
+      "display_name": "Michael O’Neill",
+      "raw_author_name": "Michael O’Neill",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009240058",
+      "orcid": "0000-0002-1605-7197",
+      "display_name": "David Reiman",
+      "raw_author_name": "David Reiman",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079389977",
+      "orcid": "0000-0002-8594-1074",
+      "display_name": "Kathryn Tunyasuvunakool",
+      "raw_author_name": "Kathryn Tunyasuvunakool",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003064960",
+      "orcid": "0000-0003-2429-9812",
+      "display_name": "Zachary Wu",
+      "raw_author_name": "Zachary Wu",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5092898020",
+      "orcid": null,
+      "display_name": "Akvilė Žemgulytė",
+      "raw_author_name": "Akvilė Žemgulytė",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089725552",
+      "orcid": "0000-0003-3045-9309",
+      "display_name": "Eirini Arvaniti",
+      "raw_author_name": "Eirini Arvaniti",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018388854",
+      "orcid": "0000-0003-1840-054X",
+      "display_name": "Charles Beattie",
+      "raw_author_name": "Charles Beattie",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061083764",
+      "orcid": "0000-0001-8578-3216",
+      "display_name": "Ottavia Bertolli",
+      "raw_author_name": "Ottavia Bertolli",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027154958",
+      "orcid": null,
+      "display_name": "Alex Bridgland",
+      "raw_author_name": "Alex Bridgland",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110146710",
+      "orcid": "0000-0002-5227-0622",
+      "display_name": "Alexey V. Cherepanov",
+      "raw_author_name": "Alexey Cherepanov",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081802485",
+      "orcid": "0000-0003-1913-0318",
+      "display_name": "Miles Congreve",
+      "raw_author_name": "Miles Congreve",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062912204",
+      "orcid": "0000-0002-2669-9513",
+      "display_name": "Alexander I. Cowen-Rivers",
+      "raw_author_name": "Alexander I. Cowen-Rivers",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085902321",
+      "orcid": "0000-0002-4491-1434",
+      "display_name": "Andrew Cowie",
+      "raw_author_name": "Andrew Cowie",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004531184",
+      "orcid": "0000-0003-1386-8741",
+      "display_name": "Michael Figurnov",
+      "raw_author_name": "Michael Figurnov",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5105726990",
+      "orcid": null,
+      "display_name": "Fabian B. Fuchs",
+      "raw_author_name": "Fabian B. Fuchs",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5096940192",
+      "orcid": null,
+      "display_name": "Hannah Gladman",
+      "raw_author_name": "Hannah Gladman",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019154965",
+      "orcid": "0000-0002-8212-9427",
+      "display_name": "Rishub Jain",
+      "raw_author_name": "Rishub Jain",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035765666",
+      "orcid": "0000-0003-0201-2796",
+      "display_name": "Yousuf A. Khan",
+      "raw_author_name": "Yousuf A. Khan",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088695041",
+      "orcid": "0000-0003-0326-0986",
+      "display_name": "Caroline M. R. Low",
+      "raw_author_name": "Caroline M. R. Low",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5096909574",
+      "orcid": null,
+      "display_name": "Kuba Perlin",
+      "raw_author_name": "Kuba Perlin",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030626083",
+      "orcid": "0000-0003-0962-0794",
+      "display_name": "Anna Potapenko",
+      "raw_author_name": "Anna Potapenko",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045833046",
+      "orcid": "0009-0003-5132-6115",
+      "display_name": "Pascal Savy",
+      "raw_author_name": "Pascal Savy",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058719466",
+      "orcid": "0000-0001-6871-4294",
+      "display_name": "Sukhdeep Singh",
+      "raw_author_name": "Sukhdeep Singh",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051495639",
+      "orcid": "0000-0001-6914-6743",
+      "display_name": "Adrian Stecuła",
+      "raw_author_name": "Adrian Stecula",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5097194705",
+      "orcid": null,
+      "display_name": "Ashok Thillaisundaram",
+      "raw_author_name": "Ashok Thillaisundaram",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062859701",
+      "orcid": "0000-0001-7570-4801",
+      "display_name": "Catherine Tong",
+      "raw_author_name": "Catherine Tong",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078766592",
+      "orcid": "0000-0001-7827-9839",
+      "display_name": "Sergei Yakneen",
+      "raw_author_name": "Sergei Yakneen",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036218344",
+      "orcid": "0000-0001-6345-1907",
+      "display_name": "Ellen D. Zhong",
+      "raw_author_name": "Ellen D. Zhong",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029508763",
+      "orcid": "0000-0002-7239-2504",
+      "display_name": "Michał Zieliński",
+      "raw_author_name": "Michal Zielinski",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009567462",
+      "orcid": "0000-0002-0748-9684",
+      "display_name": "Augustin Žídek",
+      "raw_author_name": "Augustin Žídek",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031378020",
+      "orcid": "0000-0001-8112-0415",
+      "display_name": "Victor Bapst",
+      "raw_author_name": "Victor Bapst",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013834379",
+      "orcid": "0000-0002-7466-7997",
+      "display_name": "Pushmeet Kohli",
+      "raw_author_name": "Pushmeet Kohli",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004153109",
+      "orcid": "0000-0002-9033-2695",
+      "display_name": "Max Jaderberg",
+      "raw_author_name": "Max Jaderberg",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005349213",
+      "orcid": "0000-0003-2812-9917",
+      "display_name": "Demis Hassabis",
+      "raw_author_name": "Demis Hassabis",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059179935",
+      "orcid": "0000-0001-6169-6580",
+      "display_name": "John Jumper",
+      "raw_author_name": "John M. Jumper",
+      "source_works": [
+        {
+          "id": "W4396721167",
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 14308
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059430118",
+      "orcid": null,
+      "display_name": "Alex Bateman",
+      "raw_author_name": "A. Bateman",
+      "source_works": [
+        {
+          "id": "W2141885858",
+          "doi": "https://doi.org/10.1093/nar/30.1.276",
+          "title": "The Pfam Protein Families Database",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 14225
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006526845",
+      "orcid": "0000-0002-2929-4204",
+      "display_name": "David Wheeler",
+      "raw_author_name": "D. L. Wheeler",
+      "source_works": [
+        {
+          "id": "W2096525273",
+          "doi": "https://doi.org/10.1093/nar/gkh073",
+          "title": "Database resources of the National Center for Biotechnology Information: update",
+          "type": "article",
+          "publication_year": 2003,
+          "cited_by_count": 11008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111770291",
+      "orcid": null,
+      "display_name": "Evgeny Krissinel",
+      "raw_author_name": "Evgeny Krissinel",
+      "source_works": [
+        {
+          "id": "W2035503835",
+          "doi": "https://doi.org/10.1016/j.jmb.2007.05.022",
+          "title": "Inference of Macromolecular Assemblies from Crystalline State",
+          "type": "article",
+          "publication_year": 2007,
+          "cited_by_count": 10466
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108447954",
+      "orcid": null,
+      "display_name": "Kim Henrick",
+      "raw_author_name": "Kim Henrick",
+      "source_works": [
+        {
+          "id": "W2035503835",
+          "doi": "https://doi.org/10.1016/j.jmb.2007.05.022",
+          "title": "Inference of Macromolecular Assemblies from Crystalline State",
+          "type": "article",
+          "publication_year": 2007,
+          "cited_by_count": 10466
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035022219",
+      "orcid": "0000-0002-3514-8377",
+      "display_name": "Tristan I. Croll",
+      "raw_author_name": "Tristan I. Croll",
+      "source_works": [
+        {
+          "id": "W3083406432",
+          "doi": "https://doi.org/10.1002/pro.3943",
+          "title": "<scp>UCSF ChimeraX</scp>: Structure visualization for researchers, educators, and developers",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 10243
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054399637",
+      "orcid": "0000-0003-0290-7979",
+      "display_name": "John H. Morris",
+      "raw_author_name": "John H. Morris",
+      "source_works": [
+        {
+          "id": "W3083406432",
+          "doi": "https://doi.org/10.1002/pro.3943",
+          "title": "<scp>UCSF ChimeraX</scp>: Structure visualization for researchers, educators, and developers",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 10243
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048067029",
+      "orcid": "0000-0001-8921-9575",
+      "display_name": "Colin R. Groom",
+      "raw_author_name": "Colin R. Groom",
+      "source_works": [
+        {
+          "id": "W2319902168",
+          "doi": "https://doi.org/10.1107/s2052520616003954",
+          "title": "The Cambridge Structural Database",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 10167
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017379831",
+      "orcid": "0000-0003-4901-9936",
+      "display_name": "Ian Bruno",
+      "raw_author_name": "Ian J. Bruno",
+      "source_works": [
+        {
+          "id": "W2319902168",
+          "doi": "https://doi.org/10.1107/s2052520616003954",
+          "title": "The Cambridge Structural Database",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 10167
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015001153",
+      "orcid": "0000-0002-8789-6959",
+      "display_name": "Matthew P. Lightfoot",
+      "raw_author_name": "Matthew P. Lightfoot",
+      "source_works": [
+        {
+          "id": "W2319902168",
+          "doi": "https://doi.org/10.1107/s2052520616003954",
+          "title": "The Cambridge Structural Database",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 10167
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039532822",
+      "orcid": "0000-0002-6062-7492",
+      "display_name": "Suzanna C. Ward",
+      "raw_author_name": "Suzanna C. Ward",
+      "source_works": [
+        {
+          "id": "W2319902168",
+          "doi": "https://doi.org/10.1107/s2052520616003954",
+          "title": "The Cambridge Structural Database",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 10167
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077667471",
+      "orcid": "0000-0001-7355-2541",
+      "display_name": "R. C. Edgar",
+      "raw_author_name": "Robert C Edgar",
+      "source_works": [
+        {
+          "id": "W1519266993",
+          "doi": "https://doi.org/10.1186/1471-2105-5-113",
+          "title": "MUSCLE: a multiple sequence alignment method with reduced time and space complexity",
+          "type": "article",
+          "publication_year": 2004,
+          "cited_by_count": 9417
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061581536",
+      "orcid": "0000-0002-4052-5069",
+      "display_name": "Damian Szklarczyk",
+      "raw_author_name": "Damian Szklarczyk",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027950078",
+      "orcid": null,
+      "display_name": "Rebecca Kirsch",
+      "raw_author_name": "Rebecca Kirsch",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054476841",
+      "orcid": "0000-0002-8953-3561",
+      "display_name": "Mikaela Koutrouli",
+      "raw_author_name": "Mikaela Koutrouli",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026049213",
+      "orcid": "0000-0003-3611-5726",
+      "display_name": "Katerina Nastou",
+      "raw_author_name": "Katerina Nastou",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086256360",
+      "orcid": "0000-0002-5555-2828",
+      "display_name": "Farrokh Mehryary",
+      "raw_author_name": "Farrokh Mehryary",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081525320",
+      "orcid": null,
+      "display_name": "Radja Hachilif",
+      "raw_author_name": "Radja Hachilif",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010825633",
+      "orcid": "0000-0003-4592-0487",
+      "display_name": "Annika L. Gable",
+      "raw_author_name": "Annika L Gable",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009279307",
+      "orcid": "0000-0001-9659-7726",
+      "display_name": "Tao Fang",
+      "raw_author_name": "Tao Fang",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103353640",
+      "orcid": "0000-0002-8806-6850",
+      "display_name": "Nadezhda T. Doncheva",
+      "raw_author_name": "Nadezhda T Doncheva",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066925770",
+      "orcid": "0000-0002-6279-5000",
+      "display_name": "Sampo Pyysalo",
+      "raw_author_name": "Sampo Pyysalo",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074309419",
+      "orcid": "0000-0002-2627-833X",
+      "display_name": "Peer Bork",
+      "raw_author_name": "Peer Bork",
+      "source_works": [
+        {
+          "id": "W4308834893",
+          "doi": "https://doi.org/10.1093/nar/gkac1000",
+          "title": "The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 9008
+        }
+      ]
+    }
+  ]
+}

@@ -1,15 +1,7 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
-import {
-  Calendar,
-  Database,
-  ExternalLink,
-  FileText,
-  Share2,
-  Tag,
-  UsersRound,
-} from '@lucide/vue';
+import { Calendar, Database, ExternalLink, FileText, Share2, Tag, UsersRound } from '@lucide/vue';
 
 import {
   formatApiError,
@@ -18,6 +10,11 @@ import {
   type DatasetDetail,
 } from '@/core/api/openalex';
 import ApiRateLimitNotice from '@/core/components/ApiRateLimitNotice.vue';
+import { featuredDatasets, type FeaturedDataset } from '@/core/data/leaderboards';
+import {
+  loadStaticDatasetSnapshot,
+  type StaticDatasetSnapshot,
+} from '@/core/data/staticDatasetSnapshots';
 import SearchPageLayout from '@/core/layouts/SearchPageLayout.vue';
 import { compactNumber, displayDoi, doiHref } from '@/core/utils/openalexIds';
 import PublicationTypeFilter from '@/core/components/PublicationTypeFilter.vue';
@@ -25,23 +22,77 @@ import PublicationTypeFilter from '@/core/components/PublicationTypeFilter.vue';
 const LIST_PAGE_SIZE = 100;
 
 const route = useRoute();
+const datasetId = computed(() => String(route.params.id || ''));
+const staticFeaturedDataset = computed(() =>
+  featuredDatasets.find(
+    (featured) => featured.openalexId === datasetId.value && featured.staticSnapshot,
+  ),
+);
+
+function snapshotToDataset(
+  featured: FeaturedDataset,
+  snapshot: StaticDatasetSnapshot,
+): DatasetDetail {
+  return {
+    id: featured.openalexId,
+    title: featured.title,
+    type: 'dataset',
+    doi: featured.doi,
+    publication_year: snapshot.publicationYear ?? undefined,
+    cited_by_count: snapshot.citedByCount ?? undefined,
+    s_index: featured.sIndex,
+    enabled_researchers: snapshot.researchers,
+    domain: featured.domain,
+  };
+}
+
 const loading = ref(true);
 const error = ref('');
 const rateLimited = ref(false);
+const calculationIsSlow = ref(false);
 const dataset = ref<DatasetDetail | null>(null);
+const loadedStaticSnapshot = ref<StaticDatasetSnapshot | null>(null);
 const selectedPublicationTypes = ref<string[]>([]);
 const visibleCount = ref(LIST_PAGE_SIZE);
 
-const datasetId = computed(() => String(route.params.id || ''));
+const isStaticSnapshot = computed(() => Boolean(staticFeaturedDataset.value));
 const datasetDoiHref = computed(() => doiHref(dataset.value?.doi));
 
+let slowCalculationTimer: ReturnType<typeof setTimeout> | null = null;
+
+function clearSlowCalculationTimer() {
+  if (slowCalculationTimer) clearTimeout(slowCalculationTimer);
+  slowCalculationTimer = null;
+}
+
 async function loadDataset() {
-  loading.value = true;
   error.value = '';
   rateLimited.value = false;
+  calculationIsSlow.value = false;
+  clearSlowCalculationTimer();
   dataset.value = null;
+  loadedStaticSnapshot.value = null;
   selectedPublicationTypes.value = [];
   visibleCount.value = LIST_PAGE_SIZE;
+  loading.value = true;
+
+  const featured = staticFeaturedDataset.value;
+  if (featured) {
+    try {
+      const snapshot = await loadStaticDatasetSnapshot(featured.openalexId);
+      loadedStaticSnapshot.value = snapshot;
+      dataset.value = snapshotToDataset(featured, snapshot);
+    } catch {
+      error.value = 'This precomputed dataset snapshot could not be loaded.';
+    } finally {
+      loading.value = false;
+    }
+    return;
+  }
+
+  slowCalculationTimer = setTimeout(() => {
+    calculationIsSlow.value = true;
+  }, 2000);
 
   try {
     dataset.value = await getDatasetDetail(datasetId.value);
@@ -49,6 +100,7 @@ async function loadDataset() {
     rateLimited.value = isOpenAlexRateLimitError(err);
     error.value = formatApiError(err, 'Dataset not found');
   } finally {
+    clearSlowCalculationTimer();
     loading.value = false;
   }
 }
@@ -80,7 +132,15 @@ const filteredScore = computed(() => filteredEnabledResearchers.value.length);
 const visibleEnabledResearchers = computed(() =>
   filteredEnabledResearchers.value.slice(0, visibleCount.value),
 );
+const displayedResearchers = computed(() =>
+  isStaticSnapshot.value
+    ? (dataset.value?.enabled_researchers ?? [])
+    : visibleEnabledResearchers.value,
+);
 const unfilteredScore = computed(() => dataset.value?.s_index ?? 0);
+const displayedScore = computed(() =>
+  isStaticSnapshot.value ? unfilteredScore.value : filteredScore.value,
+);
 
 const publicationTypeFilterActive = computed(() => {
   const availableTypes = availablePublicationTypes.value;
@@ -111,6 +171,7 @@ function sourceWorkLabel(sourceWorks?: { title?: string | null; id?: string }[])
 }
 
 onMounted(loadDataset);
+onBeforeUnmount(clearSlowCalculationTimer);
 watch(() => route.fullPath, loadDataset);
 watch(
   availablePublicationTypes,
@@ -136,7 +197,13 @@ watch(
       <div
         class="mx-auto h-8 w-8 border-2 border-emerald-200 border-t-emerald-500 rounded-full animate-spin"
       />
-      <p class="mt-4 text-[13px] text-gray-500">Loading dataset from OpenAlex...</p>
+      <p class="mt-4 text-[13px] text-gray-500">
+        {{ isStaticSnapshot ? 'Loading dataset snapshot...' : 'Loading dataset from OpenAlex...' }}
+      </p>
+      <div v-if="calculationIsSlow" class="mt-3 text-[12px] leading-relaxed text-gray-400">
+        <p>Large S-index calculations may take a while.</p>
+        <p>We’re working to make them faster.</p>
+      </div>
     </div>
 
     <ApiRateLimitNotice v-else-if="rateLimited" />
@@ -161,12 +228,24 @@ watch(
                 class="text-[10px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full"
                 >Dataset</span
               >
+              <span
+                v-if="isStaticSnapshot"
+                class="text-[10px] font-bold uppercase tracking-wider text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full"
+                >Demo snapshot</span
+              >
               <!--<span v-if="dataset.type" class="text-[10px] font-bold uppercase tracking-wider text-gray-400 bg-gray-50 px-2 py-0.5 rounded-full">{{ dataset.type }}</span>-->
             </div>
 
             <h1 class="text-xl font-extrabold text-gray-900 tracking-tight sm:text-2xl">
               {{ dataset.title || dataset.id }}
             </h1>
+
+            <p
+              v-if="staticFeaturedDataset?.summary"
+              class="max-w-2xl text-[13px] leading-relaxed text-gray-500"
+            >
+              {{ staticFeaturedDataset.summary }}
+            </p>
 
             <div class="flex flex-wrap items-center gap-4 text-[13px] text-gray-500">
               <span v-if="dataset.publication_year" class="flex items-center gap-1.5"
@@ -175,7 +254,9 @@ watch(
               <span v-if="dataset.field || dataset.domain" class="flex items-center gap-1.5"
                 ><Tag class="w-3.5 h-3.5" /> {{ dataset.field || dataset.domain }}</span
               >
-              <span class="flex items-center gap-1.5"
+              <span
+                v-if="dataset.cited_by_count !== null && dataset.cited_by_count !== undefined"
+                class="flex items-center gap-1.5"
                 ><FileText class="w-3.5 h-3.5" /> {{ compactNumber(dataset.cited_by_count) }} citing
                 works</span
               >
@@ -234,7 +315,7 @@ watch(
                   Dataset S-index
                 </div>
                 <div class="text-[42px] font-extrabold text-white tracking-tight leading-none">
-                  {{ compactNumber(filteredScore) }}
+                  {{ compactNumber(displayedScore) }}
                 </div>
                 <div class="mt-2 text-[11px] font-medium text-white/90">qualifying researchers</div>
               </div>
@@ -269,11 +350,19 @@ watch(
             <h2 class="text-[10px] font-bold uppercase tracking-[0.12em] text-gray-400">
               Researchers Counted for This Dataset
             </h2>
-            <span class="text-[10px] text-emerald-600 font-medium"
-              >{{ compactNumber(filteredScore) }} unique</span
-            >
+            <span v-if="isStaticSnapshot" class="text-[10px] text-emerald-600 font-medium">
+              {{ compactNumber(displayedResearchers.length) }} of
+              {{ compactNumber(unfilteredScore) }} shown
+            </span>
+            <span v-else class="text-[10px] text-emerald-600 font-medium">
+              {{ compactNumber(filteredScore) }} unique
+            </span>
           </div>
+          <p v-if="isStaticSnapshot" class="mt-1.5 text-[10px] leading-relaxed text-gray-400">
+            Static preview drawn from the 100 most-cited qualifying works that cite this dataset.
+          </p>
           <PublicationTypeFilter
+            v-else
             accent="emerald"
             :types="availablePublicationTypes"
             :selected-types="selectedPublicationTypes"
@@ -283,9 +372,9 @@ watch(
           />
         </div>
 
-        <div v-if="filteredEnabledResearchers.length" class="divide-y divide-gray-100/70">
+        <div v-if="displayedResearchers.length" class="divide-y divide-gray-100/70">
           <div
-            v-for="(researcher, index) in visibleEnabledResearchers"
+            v-for="(researcher, index) in displayedResearchers"
             :key="researcher.openalex_id"
             class="px-4 py-4 hover:bg-emerald-50/20 sm:px-5"
           >
@@ -322,7 +411,10 @@ watch(
           </div>
 
           <div
-            v-if="filteredEnabledResearchers.length > visibleEnabledResearchers.length"
+            v-if="
+              !isStaticSnapshot &&
+              filteredEnabledResearchers.length > visibleEnabledResearchers.length
+            "
             class="flex flex-col items-center gap-1.5 px-4 py-5 text-center sm:px-5"
           >
             <span class="text-[10px] font-medium text-gray-400">
@@ -362,7 +454,18 @@ watch(
         </div>
       </section>
 
+      <section v-if="isStaticSnapshot" class="border-y border-gray-200/80 py-8 text-center">
+        <p class="mx-auto max-w-2xl text-[12px] leading-relaxed text-gray-500">
+          This page uses a precomputed S-index snapshot. The full qualifying-researcher list is also
+          not included in this demo snapshot due to API rate limit concerns. (We are working on
+          fixing this!)
+        </p>
+      </section>
+
       <p class="text-center text-[10px] text-gray-400 mt-5">
+        <template v-if="isStaticSnapshot">
+          Snapshot calculated {{ loadedStaticSnapshot?.calculatedOn }}.
+        </template>
         Data sourced from
         <a
           href="https://openalex.org"

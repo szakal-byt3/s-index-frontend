@@ -1,0 +1,1610 @@
+{
+  "workId": "W2082704080",
+  "generatedAt": "2026-07-17T04:15:16.632912+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2015,
+  "citedByCount": 13512,
+  "researchers": [
+    {
+      "openalex_id": "A5082010601",
+      "orcid": "0000-0002-1139-0732",
+      "display_name": "Clare Bycroft",
+      "raw_author_name": "Clare Bycroft",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108082466",
+      "orcid": null,
+      "display_name": "Colin Freeman",
+      "raw_author_name": "Colin Freeman",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110535912",
+      "orcid": null,
+      "display_name": "Desislava Petkova",
+      "raw_author_name": "Desislava Petkova",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082541653",
+      "orcid": "0000-0002-1710-9024",
+      "display_name": "Gavin Band",
+      "raw_author_name": "Gavin Band",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088544768",
+      "orcid": "0000-0003-2187-7314",
+      "display_name": "Lloyd T. Elliott",
+      "raw_author_name": "Lloyd T. Elliott",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014610549",
+      "orcid": "0000-0002-9190-6830",
+      "display_name": "Kevin Sharp",
+      "raw_author_name": "Kevin Sharp",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079169818",
+      "orcid": "0000-0002-5552-2469",
+      "display_name": "Allan Motyer",
+      "raw_author_name": "Allan Motyer",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052446020",
+      "orcid": "0000-0001-7780-9586",
+      "display_name": "Damjan Vukcevic",
+      "raw_author_name": "Damjan Vukcevic",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031990107",
+      "orcid": "0000-0002-3906-8446",
+      "display_name": "Olivier Delaneau",
+      "raw_author_name": "Olivier Delaneau",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001938237",
+      "orcid": "0000-0003-3427-0466",
+      "display_name": "Jared O’Connell",
+      "raw_author_name": "Jared O’Connell",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057235236",
+      "orcid": "0000-0002-3490-007X",
+      "display_name": "Adrián Cortés",
+      "raw_author_name": "Adrian Cortes",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030527217",
+      "orcid": "0000-0003-1444-8765",
+      "display_name": "Samantha Welsh",
+      "raw_author_name": "Samantha Welsh",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087117459",
+      "orcid": "0000-0003-0174-4717",
+      "display_name": "Mark Effingham",
+      "raw_author_name": "Mark Effingham",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000481707",
+      "orcid": "0000-0002-5012-4162",
+      "display_name": "Gil McVean",
+      "raw_author_name": "Gil McVean",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057439502",
+      "orcid": "0000-0003-3511-3470",
+      "display_name": "Stephen Leslie",
+      "raw_author_name": "Stephen Leslie",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077722090",
+      "orcid": "0000-0001-9495-3408",
+      "display_name": "Peter Donnelly",
+      "raw_author_name": "Peter Donnelly",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051043751",
+      "orcid": "0000-0003-0610-8322",
+      "display_name": "Jonathan Marchini",
+      "raw_author_name": "Jonathan Marchini",
+      "source_works": [
+        {
+          "id": "W2895486342",
+          "doi": "https://doi.org/10.1038/s41586-018-0579-z",
+          "title": "The UK Biobank resource with deep phenotyping and genomic data",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 9874
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022256055",
+      "orcid": "0000-0002-3303-8860",
+      "display_name": "Kyoko Watanabe",
+      "raw_author_name": "Kyoko Watanabe",
+      "source_works": [
+        {
+          "id": "W2770092353",
+          "doi": "https://doi.org/10.1038/s41467-017-01261-5",
+          "title": "Functional mapping and annotation of genetic associations with FUMA",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4550
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003404072",
+      "orcid": "0000-0002-3430-9618",
+      "display_name": "Erdogan Taskesen",
+      "raw_author_name": "Erdogan Taskesen",
+      "source_works": [
+        {
+          "id": "W2770092353",
+          "doi": "https://doi.org/10.1038/s41467-017-01261-5",
+          "title": "Functional mapping and annotation of genetic associations with FUMA",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4550
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044251535",
+      "orcid": null,
+      "display_name": "Arjen van Bochoven",
+      "raw_author_name": "Arjen van Bochoven",
+      "source_works": [
+        {
+          "id": "W2770092353",
+          "doi": "https://doi.org/10.1038/s41467-017-01261-5",
+          "title": "Functional mapping and annotation of genetic associations with FUMA",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4550
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052016436",
+      "orcid": "0000-0001-7582-2365",
+      "display_name": "Daniëlle Posthuma",
+      "raw_author_name": "Danielle Posthuma",
+      "source_works": [
+        {
+          "id": "W2770092353",
+          "doi": "https://doi.org/10.1038/s41467-017-01261-5",
+          "title": "Functional mapping and annotation of genetic associations with FUMA",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4550
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015040731",
+      "orcid": null,
+      "display_name": "Anna Fry",
+      "raw_author_name": "Anna Fry",
+      "source_works": [
+        {
+          "id": "W2723723801",
+          "doi": "https://doi.org/10.1093/aje/kwx246",
+          "title": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4288
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076322041",
+      "orcid": "0000-0003-1177-6923",
+      "display_name": "Thomas J. Littlejohns",
+      "raw_author_name": "Thomas J Littlejohns",
+      "source_works": [
+        {
+          "id": "W2723723801",
+          "doi": "https://doi.org/10.1093/aje/kwx246",
+          "title": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4288
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047617057",
+      "orcid": null,
+      "display_name": "Nicola Doherty",
+      "raw_author_name": "Nicola Doherty",
+      "source_works": [
+        {
+          "id": "W2723723801",
+          "doi": "https://doi.org/10.1093/aje/kwx246",
+          "title": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4288
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028760629",
+      "orcid": null,
+      "display_name": "Ligia Adamska",
+      "raw_author_name": "Ligia Adamska",
+      "source_works": [
+        {
+          "id": "W2723723801",
+          "doi": "https://doi.org/10.1093/aje/kwx246",
+          "title": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4288
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107925668",
+      "orcid": null,
+      "display_name": "Rory Collins",
+      "raw_author_name": "Rory Collins",
+      "source_works": [
+        {
+          "id": "W2723723801",
+          "doi": "https://doi.org/10.1093/aje/kwx246",
+          "title": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 4288
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083561043",
+      "orcid": "0000-0002-9515-5157",
+      "display_name": "Brian W. Kunkle",
+      "raw_author_name": "Brian W. Kunkle",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113583067",
+      "orcid": "0009-0004-3412-3997",
+      "display_name": "Benjamin Grenier‐Boley",
+      "raw_author_name": "Benjamin Grenier-Boley",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5040508278",
+      "orcid": "0000-0002-3885-1199",
+      "display_name": "Rebecca Sims",
+      "raw_author_name": "Rebecca Sims",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062883630",
+      "orcid": "0000-0002-3409-1110",
+      "display_name": "Joshua C. Bis",
+      "raw_author_name": "Joshua C. Bis",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088468937",
+      "orcid": "0000-0002-7321-8575",
+      "display_name": "Vincent Damotte",
+      "raw_author_name": "Vincent Damotte",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054703804",
+      "orcid": "0000-0002-9621-2942",
+      "display_name": "Adam C. Naj",
+      "raw_author_name": "Adam C. Naj",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065730986",
+      "orcid": "0000-0001-8789-5676",
+      "display_name": "Anne Boland",
+      "raw_author_name": "Anne Boland",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068515931",
+      "orcid": null,
+      "display_name": "Maria Vronskaya",
+      "raw_author_name": "Maria Vronskaya",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057540991",
+      "orcid": "0000-0003-1606-8643",
+      "display_name": "Sven J. van der Lee",
+      "raw_author_name": "Sven J. van der Lee",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068641767",
+      "orcid": "0000-0002-2073-1519",
+      "display_name": "Alexandre Amlie‐Wolf",
+      "raw_author_name": "Alexandre Amlie-Wolf",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067165457",
+      "orcid": "0000-0002-1240-7874",
+      "display_name": "Céline Bellenguez",
+      "raw_author_name": "Céline Bellenguez",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067481362",
+      "orcid": null,
+      "display_name": "Aura Frizatti",
+      "raw_author_name": "Aura Frizatti",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050456571",
+      "orcid": "0000-0002-4698-1794",
+      "display_name": "Vincent Chouraki",
+      "raw_author_name": "Vincent Chouraki",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083429290",
+      "orcid": "0000-0002-4035-9152",
+      "display_name": "Eden R. Martin",
+      "raw_author_name": "Eden R. Martin",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015407411",
+      "orcid": "0000-0002-0283-2332",
+      "display_name": "Kristel Sleegers",
+      "raw_author_name": "Kristel Sleegers",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044019097",
+      "orcid": "0000-0002-6944-748X",
+      "display_name": "Nandini Badarinarayan",
+      "raw_author_name": "Nandini Badarinarayan",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056557315",
+      "orcid": "0000-0002-8019-9683",
+      "display_name": "Jóhanna Jakobsdóttir",
+      "raw_author_name": "Johanna Jakobsdottir",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108116442",
+      "orcid": null,
+      "display_name": "Kara L. Hamilton‐Nelson",
+      "raw_author_name": "Kara L. Hamilton-Nelson",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089552643",
+      "orcid": "0000-0001-8072-6028",
+      "display_name": "Sonia Moreno–Grau",
+      "raw_author_name": "Sonia Moreno-Grau",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024251772",
+      "orcid": "0000-0001-7631-9657",
+      "display_name": "Robert Olaso",
+      "raw_author_name": "Robert Olaso",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038755491",
+      "orcid": "0000-0003-4673-2381",
+      "display_name": "Rachel Raybould",
+      "raw_author_name": "Rachel Raybould",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059767560",
+      "orcid": "0000-0002-7358-7055",
+      "display_name": "Yuning Chen",
+      "raw_author_name": "Yuning Chen",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039340118",
+      "orcid": "0000-0002-6064-5420",
+      "display_name": "Amanda B Kuzma",
+      "raw_author_name": "Amanda B. Kuzma",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107924805",
+      "orcid": null,
+      "display_name": "Mikko Hiltunen",
+      "raw_author_name": "Mikko Hiltunen",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009015694",
+      "orcid": null,
+      "display_name": "Taniesha Morgan",
+      "raw_author_name": "Taniesha Morgan",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100745664",
+      "orcid": "0000-0002-8658-3790",
+      "display_name": "Shahzad Ahmad",
+      "raw_author_name": "Shahzad Ahmad",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091023924",
+      "orcid": "0000-0002-5560-4085",
+      "display_name": "Badri N. Vardarajan",
+      "raw_author_name": "Badri N. Vardarajan",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109924754",
+      "orcid": null,
+      "display_name": "Jacques Epelbaum",
+      "raw_author_name": "Jacques Epelbaum",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107447501",
+      "orcid": null,
+      "display_name": "Per Hoffmann",
+      "raw_author_name": "Per Hoffmann",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050897246",
+      "orcid": "0000-0003-2617-3009",
+      "display_name": "Merçé Boada",
+      "raw_author_name": "Merce Boada",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020855307",
+      "orcid": "0000-0002-7061-6332",
+      "display_name": "Gary W. Beecham",
+      "raw_author_name": "Gary W. Beecham",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016787964",
+      "orcid": null,
+      "display_name": "Jean-Guillaume Garnier",
+      "raw_author_name": "Jean-Guillaume Garnier",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010807658",
+      "orcid": "0000-0001-5195-0143",
+      "display_name": "Denise Harold",
+      "raw_author_name": "Denise Harold",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107836541",
+      "orcid": null,
+      "display_name": "Annette L. Fitzpatrick",
+      "raw_author_name": "Annette L. Fitzpatrick",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019728589",
+      "orcid": "0000-0001-8055-2187",
+      "display_name": "Otto Valladares",
+      "raw_author_name": "Otto Valladares",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082288062",
+      "orcid": null,
+      "display_name": "Marie-Laure Moutet",
+      "raw_author_name": "Marie-Laure Moutet",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023576753",
+      "orcid": "0000-0002-5982-1685",
+      "display_name": "Amy Gerrish",
+      "raw_author_name": "Amy Gerrish",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101667951",
+      "orcid": "0000-0003-1942-5845",
+      "display_name": "Albert V. Smith",
+      "raw_author_name": "Albert V. Smith",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080395878",
+      "orcid": "0000-0002-9240-8411",
+      "display_name": "Liming Qu",
+      "raw_author_name": "Liming Qu",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110576825",
+      "orcid": null,
+      "display_name": "Delphine Bacq",
+      "raw_author_name": "Delphine Bacq",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103003948",
+      "orcid": "0000-0001-8467-7382",
+      "display_name": "Nicola Denning",
+      "raw_author_name": "Nicola Denning",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014657642",
+      "orcid": "0000-0002-0313-6494",
+      "display_name": "Xueqiu Jian",
+      "raw_author_name": "Xueqiu Jian",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066051012",
+      "orcid": "0009-0006-8399-0362",
+      "display_name": "Yi Zhao",
+      "raw_author_name": "Yi Zhao",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111944892",
+      "orcid": null,
+      "display_name": "Maria Del Zompo",
+      "raw_author_name": "Maria Del Zompo",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018836358",
+      "orcid": "0000-0002-6660-657X",
+      "display_name": "Nick C. Fox",
+      "raw_author_name": "Nick C. Fox",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071827127",
+      "orcid": null,
+      "display_name": "Seung‐Hoan Choi",
+      "raw_author_name": "Seung-Hoan Choi",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007160634",
+      "orcid": null,
+      "display_name": "Ignacio Mateo",
+      "raw_author_name": "Ignacio Mateo",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109433545",
+      "orcid": null,
+      "display_name": "Joseph T. Hughes",
+      "raw_author_name": "Joseph T. Hughes",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000910889",
+      "orcid": "0000-0003-3687-2508",
+      "display_name": "Hieab H.H. Adams",
+      "raw_author_name": "Hieab H. Adams",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049856137",
+      "orcid": "0000-0002-4561-997X",
+      "display_name": "John Malamon",
+      "raw_author_name": "John Malamon",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072543930",
+      "orcid": "0000-0003-0304-6023",
+      "display_name": "Florentino Sánchez-García",
+      "raw_author_name": "Florentino Sanchez-Garcia",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030500256",
+      "orcid": null,
+      "display_name": "Yogen Patel",
+      "raw_author_name": "Yogen Patel",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068097338",
+      "orcid": "0000-0001-8509-148X",
+      "display_name": "Jennifer A. Brody",
+      "raw_author_name": "Jennifer A. Brody",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051170601",
+      "orcid": "0000-0002-5334-1306",
+      "display_name": "Beth A. Dombroski",
+      "raw_author_name": "Beth A. Dombroski",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035335062",
+      "orcid": null,
+      "display_name": "María Cándida Déniz Naranjo",
+      "raw_author_name": "Maria Candida Deniz Naranjo",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050099752",
+      "orcid": null,
+      "display_name": "Makrina Daniilidou",
+      "raw_author_name": "Makrina Daniilidou",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057919043",
+      "orcid": "0000-0002-8197-0652",
+      "display_name": "Guðný Eiríksdóttir",
+      "raw_author_name": "Gudny Eiriksdottir",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083873972",
+      "orcid": "0000-0002-9093-539X",
+      "display_name": "Shubhabrata Mukherjee",
+      "raw_author_name": "Shubhabrata Mukherjee",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026604614",
+      "orcid": "0000-0002-2634-7198",
+      "display_name": "David Wallon",
+      "raw_author_name": "David Wallon",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107863769",
+      "orcid": null,
+      "display_name": "James Uphill",
+      "raw_author_name": "James Uphill",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072295805",
+      "orcid": "0000-0002-7998-5433",
+      "display_name": "Thor Aspelund",
+      "raw_author_name": "Thor Aspelund",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080646493",
+      "orcid": null,
+      "display_name": "Laura B. Cantwell",
+      "raw_author_name": "Laura B. Cantwell",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108656374",
+      "orcid": null,
+      "display_name": "Fabienne Garzia",
+      "raw_author_name": "Fabienne Garzia",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081436063",
+      "orcid": "0000-0002-9284-5953",
+      "display_name": "Daniela Galimberti",
+      "raw_author_name": "Daniela Galimberti",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107600335",
+      "orcid": null,
+      "display_name": "Edith Hofer",
+      "raw_author_name": "Edith Hofer",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050450017",
+      "orcid": "0000-0003-2582-9336",
+      "display_name": "Mariusz Butkiewicz",
+      "raw_author_name": "Mariusz Butkiewicz",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068440505",
+      "orcid": null,
+      "display_name": "Bertrand Fin",
+      "raw_author_name": "Bertrand Fin",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108116445",
+      "orcid": null,
+      "display_name": "Elio Scarpini",
+      "raw_author_name": "Elio Scarpini",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086667282",
+      "orcid": "0000-0002-6090-7099",
+      "display_name": "Chloé Sarnowski",
+      "raw_author_name": "Chloe Sarnowski",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066140517",
+      "orcid": "0000-0002-9729-6519",
+      "display_name": "William S. Bush",
+      "raw_author_name": "Will S. Bush",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013352794",
+      "orcid": null,
+      "display_name": "Stéphane Meslage",
+      "raw_author_name": "Stéphane Meslage",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067913949",
+      "orcid": "0000-0002-8096-3987",
+      "display_name": "Johannes Kornhuber",
+      "raw_author_name": "Johannes Kornhuber",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108106376",
+      "orcid": "0009-0009-2377-8556",
+      "display_name": "Charles C. White",
+      "raw_author_name": "Charles C. White",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036089299",
+      "orcid": "0000-0001-6857-0286",
+      "display_name": "Robert C. Barber",
+      "raw_author_name": "Robert C. Barber",
+      "source_works": [
+        {
+          "id": "W2916749909",
+          "doi": "https://doi.org/10.1038/s41588-019-0358-2",
+          "title": "Genetic meta-analysis of diagnosed Alzheimer’s disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing",
+          "type": "review",
+          "publication_year": 2019,
+          "cited_by_count": 3226
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1610 @@
+{
+  "workId": "W2024729467",
+  "generatedAt": "2026-07-17T04:15:19.954876+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2013,
+  "citedByCount": 6264,
+  "researchers": [
+    {
+      "openalex_id": "A5002626271",
+      "orcid": null,
+      "display_name": "Matthew F. Glasser",
+      "raw_author_name": "Matthew F. Glasser",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067550480",
+      "orcid": "0000-0002-2105-7896",
+      "display_name": "Timothy S. Coalson",
+      "raw_author_name": "Timothy S. Coalson",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068281609",
+      "orcid": "0000-0002-7886-3426",
+      "display_name": "Emma C. Robinson",
+      "raw_author_name": "Emma C. Robinson",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023102775",
+      "orcid": "0000-0002-6481-1713",
+      "display_name": "Carl D. Hacker",
+      "raw_author_name": "Carl D. Hacker",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071209889",
+      "orcid": "0000-0002-8765-9101",
+      "display_name": "John Harwell",
+      "raw_author_name": "John Harwell",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067061176",
+      "orcid": "0000-0003-0290-839X",
+      "display_name": "Jesper Andersson",
+      "raw_author_name": "Jesper Andersson",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057492639",
+      "orcid": "0000-0002-3373-3193",
+      "display_name": "Christian F. Beckmann",
+      "raw_author_name": "Christian F. Beckmann",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004220534",
+      "orcid": "0000-0001-6043-0166",
+      "display_name": "Mark Jenkinson",
+      "raw_author_name": "Mark Jenkinson",
+      "source_works": [
+        {
+          "id": "W2499800833",
+          "doi": "https://doi.org/10.1038/nature18933",
+          "title": "A multi-modal parcellation of human cerebral cortex",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5672
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052140351",
+      "orcid": "0000-0003-4735-5776",
+      "display_name": "Stamatios N. Sotiropoulos",
+      "raw_author_name": "Stamatios N. Sotiropoulos",
+      "source_works": [
+        {
+          "id": "W2127309075",
+          "doi": "https://doi.org/10.1016/j.neuroimage.2015.10.019",
+          "title": "An integrated approach to correction for off-resonance effects and subject movement in diffusion MR imaging",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3826
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078221274",
+      "orcid": "0000-0001-7061-7995",
+      "display_name": "Anders Eklund",
+      "raw_author_name": "Anders Eklund",
+      "source_works": [
+        {
+          "id": "W2134305330",
+          "doi": "https://doi.org/10.1073/pnas.1602413113",
+          "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3673
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056453682",
+      "orcid": "0000-0002-4516-5103",
+      "display_name": "Thomas E. Nichols",
+      "raw_author_name": "Thomas E. Nichols",
+      "source_works": [
+        {
+          "id": "W2134305330",
+          "doi": "https://doi.org/10.1073/pnas.1602413113",
+          "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3673
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073946525",
+      "orcid": "0000-0002-9091-4724",
+      "display_name": "Hans Knutsson",
+      "raw_author_name": "Hans Knutsson",
+      "source_works": [
+        {
+          "id": "W2134305330",
+          "doi": "https://doi.org/10.1073/pnas.1602413113",
+          "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3673
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060635963",
+      "orcid": "0000-0002-4813-621X",
+      "display_name": "Lingzhong Fan",
+      "raw_author_name": "Lingzhong Fan",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100429377",
+      "orcid": "0000-0001-8504-5811",
+      "display_name": "Hai Li",
+      "raw_author_name": "Hai Li",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082555299",
+      "orcid": "0000-0002-2764-2690",
+      "display_name": "Junjie Zhuo",
+      "raw_author_name": "Junjie Zhuo",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100433400",
+      "orcid": "0000-0001-7159-4561",
+      "display_name": "Yu Zhang",
+      "raw_author_name": "Yu Zhang",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050597833",
+      "orcid": "0000-0002-0421-5709",
+      "display_name": "Jiaojian Wang",
+      "raw_author_name": "Jiaojian Wang",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5115588562",
+      "orcid": null,
+      "display_name": "Liangfu Chen",
+      "raw_author_name": "Liangfu Chen",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101530290",
+      "orcid": "0000-0002-7819-439X",
+      "display_name": "Zhengyi Yang",
+      "raw_author_name": "Zhengyi Yang",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042446445",
+      "orcid": "0000-0002-7808-8896",
+      "display_name": "Congying Chu",
+      "raw_author_name": "Congying Chu",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003614476",
+      "orcid": "0000-0002-4113-2670",
+      "display_name": "Sangma Xie",
+      "raw_author_name": "Sangma Xie",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047405979",
+      "orcid": "0000-0003-3379-8744",
+      "display_name": "Angela R. Laird",
+      "raw_author_name": "Angela R. Laird",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014310950",
+      "orcid": "0000-0002-0465-2028",
+      "display_name": "Peter T. Fox",
+      "raw_author_name": "Peter T. Fox",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007313280",
+      "orcid": "0000-0001-6363-2759",
+      "display_name": "Simon B. Eickhoff",
+      "raw_author_name": "Simon B. Eickhoff",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070980028",
+      "orcid": "0000-0001-5648-5199",
+      "display_name": "Chunshui Yu",
+      "raw_author_name": "Chunshui Yu",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030433990",
+      "orcid": "0000-0001-9531-291X",
+      "display_name": "Tianzi Jiang",
+      "raw_author_name": "Tianzi Jiang",
+      "source_works": [
+        {
+          "id": "W2402346616",
+          "doi": "https://doi.org/10.1093/cercor/bhw157",
+          "title": "The Human Brainnetome Atlas: A New Brain Atlas Based on Connectional Architecture",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3209
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042897421",
+      "orcid": "0000-0001-8591-3068",
+      "display_name": "Emily S. Finn",
+      "raw_author_name": "Emily S Finn",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084684839",
+      "orcid": "0000-0003-1006-7404",
+      "display_name": "Xilin Shen",
+      "raw_author_name": "Xilin Shen",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032271246",
+      "orcid": "0000-0002-6301-1167",
+      "display_name": "Dustin Scheinost",
+      "raw_author_name": "Dustin Scheinost",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031168514",
+      "orcid": "0000-0001-6179-4025",
+      "display_name": "Monica D. Rosenberg",
+      "raw_author_name": "Monica D Rosenberg",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028115808",
+      "orcid": null,
+      "display_name": "Jessica S. Huang",
+      "raw_author_name": "Jessica Huang",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011637851",
+      "orcid": "0000-0003-1070-7993",
+      "display_name": "Marvin M. Chun",
+      "raw_author_name": "Marvin M Chun",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026211955",
+      "orcid": "0000-0001-7711-3335",
+      "display_name": "Xenophon Papademetris",
+      "raw_author_name": "Xenophon Papademetris",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079635112",
+      "orcid": "0000-0001-5661-9521",
+      "display_name": "R. Todd Constable",
+      "raw_author_name": "R Todd Constable",
+      "source_works": [
+        {
+          "id": "W2111902267",
+          "doi": "https://doi.org/10.1038/nn.4135",
+          "title": "Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3056
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069851488",
+      "orcid": "0000-0001-7632-6822",
+      "display_name": "Seung Wook Oh",
+      "raw_author_name": "Seung Wook Oh",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017219333",
+      "orcid": "0000-0003-0820-2021",
+      "display_name": "Julie A. Harris",
+      "raw_author_name": "Julie A. Harris",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074982934",
+      "orcid": "0000-0002-7499-3514",
+      "display_name": "Lydia Ng",
+      "raw_author_name": "Lydia Ng",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058724676",
+      "orcid": "0000-0001-7098-6336",
+      "display_name": "Brent Winslow",
+      "raw_author_name": "Brent Winslow",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013522573",
+      "orcid": "0000-0002-5848-199X",
+      "display_name": "Nicholas Cain",
+      "raw_author_name": "Nicholas Cain",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072126704",
+      "orcid": "0000-0002-2629-7100",
+      "display_name": "Ştefan Mihalaş",
+      "raw_author_name": "Stefan Mihalas",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024647642",
+      "orcid": "0000-0002-0007-7935",
+      "display_name": "Quanxin Wang",
+      "raw_author_name": "Quanxin Wang",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103699217",
+      "orcid": null,
+      "display_name": "Chris Lau",
+      "raw_author_name": "Chris Lau",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108537950",
+      "orcid": null,
+      "display_name": "Leonard Kuan",
+      "raw_author_name": "Leonard Kuan",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046198290",
+      "orcid": "0000-0002-9925-6107",
+      "display_name": "Alex M. Henry",
+      "raw_author_name": "Alex M. Henry",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073792692",
+      "orcid": null,
+      "display_name": "Marty Mortrud",
+      "raw_author_name": "Marty T. Mortrud",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087078320",
+      "orcid": null,
+      "display_name": "Benjamin Ouellette",
+      "raw_author_name": "Benjamin Ouellette",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091325422",
+      "orcid": "0000-0002-6466-5883",
+      "display_name": "Thuc Nghi Nguyen",
+      "raw_author_name": "Thuc Nghi Nguyen",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051467845",
+      "orcid": "0000-0002-6799-2126",
+      "display_name": "Staci A. Sorensen",
+      "raw_author_name": "Staci A. Sorensen",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109396242",
+      "orcid": null,
+      "display_name": "Clifford R. Slaughterbeck",
+      "raw_author_name": "Clifford R. Slaughterbeck",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077319972",
+      "orcid": "0000-0002-3693-3609",
+      "display_name": "Wayne Wakeman",
+      "raw_author_name": "Wayne Wakeman",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100637724",
+      "orcid": "0000-0003-2750-7031",
+      "display_name": "Li Yang",
+      "raw_author_name": "Yang Li",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001706587",
+      "orcid": "0000-0002-4920-8123",
+      "display_name": "David Feng",
+      "raw_author_name": "David Feng",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045361774",
+      "orcid": "0009-0009-0711-811X",
+      "display_name": "Anh Ho",
+      "raw_author_name": "Anh Ho",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020449033",
+      "orcid": null,
+      "display_name": "Eric Nicholas",
+      "raw_author_name": "Eric Nicholas",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030576276",
+      "orcid": "0000-0002-9954-5515",
+      "display_name": "Karla E. Hirokawa",
+      "raw_author_name": "Karla E. Hirokawa",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011591095",
+      "orcid": "0000-0003-1378-3449",
+      "display_name": "Phillip Bohn",
+      "raw_author_name": "Phillip Bohn",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029083925",
+      "orcid": "0000-0003-2340-4369",
+      "display_name": "Kevin Joines",
+      "raw_author_name": "Kevin M. Joines",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090586758",
+      "orcid": "0000-0002-5741-8024",
+      "display_name": "Michael Hawrylycz",
+      "raw_author_name": "Michael J. Hawrylycz",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011660493",
+      "orcid": "0000-0003-1080-7556",
+      "display_name": "John W. Phillips",
+      "raw_author_name": "John W. Phillips",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051190137",
+      "orcid": "0009-0001-5374-1350",
+      "display_name": "John G. Hohmann",
+      "raw_author_name": "John G. Hohmann",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067041563",
+      "orcid": "0000-0002-4458-623X",
+      "display_name": "Paul Wohnoutka",
+      "raw_author_name": "Paul Wohnoutka",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044283681",
+      "orcid": "0000-0001-9008-4882",
+      "display_name": "Charles R. Gerfen",
+      "raw_author_name": "Charles R. Gerfen",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084822308",
+      "orcid": "0000-0001-6482-8067",
+      "display_name": "Christof Koch",
+      "raw_author_name": "Christof Koch",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038335426",
+      "orcid": "0000-0003-2540-1153",
+      "display_name": "Amy Bernard",
+      "raw_author_name": "Amy Bernard",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110029158",
+      "orcid": null,
+      "display_name": "Chinh Dang",
+      "raw_author_name": "Chinh Dang",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066235424",
+      "orcid": "0000-0001-6169-9749",
+      "display_name": "Allan R. Jones",
+      "raw_author_name": "Allan R. Jones",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010189175",
+      "orcid": "0000-0002-0326-5878",
+      "display_name": "Hongkui Zeng",
+      "raw_author_name": "Hongkui Zeng",
+      "source_works": [
+        {
+          "id": "W1975389666",
+          "doi": "https://doi.org/10.1038/nature13186",
+          "title": "A mesoscale connectome of the mouse brain",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 2913
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020214490",
+      "orcid": "0000-0002-8880-9204",
+      "display_name": "Daniel S. Margulies",
+      "raw_author_name": "Daniel S. Margulies",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051194003",
+      "orcid": "0000-0002-5312-6729",
+      "display_name": "Satrajit Ghosh",
+      "raw_author_name": "Satrajit S. Ghosh",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051212755",
+      "orcid": "0000-0002-5381-0096",
+      "display_name": "Alexandros Goulas",
+      "raw_author_name": "Alexandros Goulas",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075595001",
+      "orcid": "0000-0002-2922-9680",
+      "display_name": "Marcel Falkiewicz",
+      "raw_author_name": "Marcel Falkiewicz",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050159382",
+      "orcid": "0000-0003-0579-9811",
+      "display_name": "Julia M. Huntenburg",
+      "raw_author_name": "Julia M. Huntenburg",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060814361",
+      "orcid": "0000-0002-5536-6873",
+      "display_name": "Georg Langs",
+      "raw_author_name": "Georg Langs",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087198445",
+      "orcid": "0000-0002-1069-9201",
+      "display_name": "Gleb Bezgin",
+      "raw_author_name": "Gleb Bezgin",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052108906",
+      "orcid": "0000-0001-9192-9437",
+      "display_name": "F. Xavier Castellanos",
+      "raw_author_name": "F. Xavier Castellanos",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035163711",
+      "orcid": "0000-0003-0388-3243",
+      "display_name": "Michael Petrides",
+      "raw_author_name": "Michael Petrides",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062704227",
+      "orcid": "0000-0002-3826-4330",
+      "display_name": "Elizabeth Jefferies",
+      "raw_author_name": "Elizabeth Jefferies",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088006732",
+      "orcid": "0000-0002-7298-2459",
+      "display_name": "Jonathan Smallwood",
+      "raw_author_name": "Jonathan Smallwood",
+      "source_works": [
+        {
+          "id": "W2536956629",
+          "doi": "https://doi.org/10.1073/pnas.1608282113",
+          "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2661
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034612103",
+      "orcid": "0000-0001-5911-0472",
+      "display_name": "Thomas Donoghue",
+      "raw_author_name": "Thomas Donoghue",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028070101",
+      "orcid": "0000-0003-2839-2029",
+      "display_name": "Matar Haller",
+      "raw_author_name": "Matar Haller",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091723554",
+      "orcid": "0000-0002-2033-007X",
+      "display_name": "Erik Peterson",
+      "raw_author_name": "Erik J. Peterson",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020645010",
+      "orcid": "0000-0002-9035-2506",
+      "display_name": "Paroma Varma",
+      "raw_author_name": "Paroma Varma",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086108206",
+      "orcid": null,
+      "display_name": "Priyadarshini Sebastian",
+      "raw_author_name": "Priyadarshini Sebastian",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026158316",
+      "orcid": "0000-0001-5916-6433",
+      "display_name": "Richard Gao",
+      "raw_author_name": "Richard Gao",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075186206",
+      "orcid": "0000-0003-4411-5283",
+      "display_name": "Torben Noto",
+      "raw_author_name": "Torben Noto",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082003450",
+      "orcid": null,
+      "display_name": "Antonio H. Lara",
+      "raw_author_name": "Antonio H. Lara",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054673367",
+      "orcid": "0000-0001-7262-7417",
+      "display_name": "Joni D. Wallis",
+      "raw_author_name": "Joni D. Wallis",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039414463",
+      "orcid": "0000-0001-8686-1685",
+      "display_name": "Robert T. Knight",
+      "raw_author_name": "Robert T. Knight",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086330020",
+      "orcid": "0000-0003-1734-8153",
+      "display_name": "Avgusta Y. Shestyuk",
+      "raw_author_name": "Avgusta Shestyuk",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027393992",
+      "orcid": "0000-0003-1640-2525",
+      "display_name": "Bradley Voytek",
+      "raw_author_name": "Bradley Voytek",
+      "source_works": [
+        {
+          "id": "W3110151578",
+          "doi": "https://doi.org/10.1038/s41593-020-00744-x",
+          "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 2409
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073404399",
+      "orcid": "0000-0002-2511-3189",
+      "display_name": "Karla L. Miller",
+      "raw_author_name": "Karla L Miller",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061141116",
+      "orcid": "0000-0002-9133-5951",
+      "display_name": "Fidel Alfaro‐Almagro",
+      "raw_author_name": "Fidel Alfaro-Almagro",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109330247",
+      "orcid": "0000-0001-6444-1882",
+      "display_name": "Neal K. Bangerter",
+      "raw_author_name": "Neal K Bangerter",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087017337",
+      "orcid": "0000-0003-1491-1641",
+      "display_name": "David L. Thomas",
+      "raw_author_name": "David L Thomas",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036859960",
+      "orcid": "0000-0001-8438-2066",
+      "display_name": "Junqian Xu",
+      "raw_author_name": "Junqian Xu",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104089192",
+      "orcid": null,
+      "display_name": "Andreas J. Bartsch",
+      "raw_author_name": "Andreas J Bartsch",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5037943184",
+      "orcid": "0000-0003-3234-5639",
+      "display_name": "Saâd Jbabdi",
+      "raw_author_name": "Saad Jbabdi",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076720355",
+      "orcid": "0000-0002-0540-9353",
+      "display_name": "Ludovica Griffanti",
+      "raw_author_name": "Ludovica Griffanti",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091265591",
+      "orcid": "0000-0003-1981-391X",
+      "display_name": "Gwenaëlle Douaud",
+      "raw_author_name": "Gwenaëlle Douaud",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084593174",
+      "orcid": "0000-0001-8258-0659",
+      "display_name": "Thomas W. Okell",
+      "raw_author_name": "Thomas W Okell",
+      "source_works": [
+        {
+          "id": "W2522628945",
+          "doi": "https://doi.org/10.1038/nn.4393",
+          "title": "Multimodal population brain imaging in the UK Biobank prospective epidemiological study",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2306
+        }
+      ]
+    }
+  ]
+}
