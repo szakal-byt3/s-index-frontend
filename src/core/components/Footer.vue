@@ -47,9 +47,7 @@ defineOptions({ name: 'SiteFooter' });
         >
       </p>
 
-      <p class="text-[11px] text-gray-300">
-        © 2026 Taom Sakal and Luke Sakal · Source code licensed under MIT
-      </p>
+      <p class="text-[11px] text-gray-300">© 2026 Taom Sakal and Luke Sakal</p>
     </div>
   </footer>
 </template>
