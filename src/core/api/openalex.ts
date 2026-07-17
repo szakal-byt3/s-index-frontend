@@ -1,6 +1,9 @@
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || '/api/openalex').replace(/\/$/, '');
 const API_DEBUG = import.meta.env.DEV || import.meta.env.VITE_API_DEBUG === 'true';
 
+export const OPENALEX_RATE_LIMIT_MESSAGE =
+  'The site has temporarily reached OpenAlex’s rate limit, likely because of high traffic. Please try again later. We’re working on hosting our own snapshot of the OpenAlex database to remove this limit and speed up calculations. Until then, the site has limited capacity. Sorry!';
+
 export interface Institution {
   id?: string | null;
   display_name?: string | null;
@@ -96,14 +99,17 @@ export class ApiError extends Error {
   source?: string;
   upstreamStatus?: number | null;
 
-  constructor(message: string, options: {
-    status: number;
-    url: string;
-    requestId: string | null;
-    body: ApiErrorBody | string | null;
-    source?: string;
-    upstreamStatus?: number | null;
-  }) {
+  constructor(
+    message: string,
+    options: {
+      status: number;
+      url: string;
+      requestId: string | null;
+      body: ApiErrorBody | string | null;
+      source?: string;
+      upstreamStatus?: number | null;
+    },
+  ) {
     super(message);
     this.name = 'ApiError';
     this.status = options.status;
@@ -142,33 +148,44 @@ function bodyMessage(body: ApiErrorBody | string | null): string | null {
 function errorMessage(status: number, body: ApiErrorBody | string | null): string {
   const detail = bodyMessage(body);
   if (status === 404) return detail || 'No matching OpenAlex record was found.';
-  if (status === 429) return detail || 'OpenAlex rate limit exceeded. Try again later or configure an API key.';
+  if (status === 429) return OPENALEX_RATE_LIMIT_MESSAGE;
   if (status === 502 || status === 503 || status === 504) {
-    const hint = typeof body === 'object' && body && typeof body.failure_hint === 'string' ? body.failure_hint : null;
-    return detail || hint || 'OpenAlex returned an upstream error. Check the backend logs for the matching request ID.';
+    const hint =
+      typeof body === 'object' && body && typeof body.failure_hint === 'string'
+        ? body.failure_hint
+        : null;
+    return (
+      detail ||
+      hint ||
+      'OpenAlex returned an upstream error. Check the backend logs for the matching request ID.'
+    );
   }
   return detail || `Request failed with status ${status}`;
 }
 
-async function request<T>(path: string): Promise<T> {
+async function request<T>(path: string, signal?: AbortSignal): Promise<T> {
   const url = `${API_BASE}${path}`;
   const id = requestId();
   const started = performance.now();
 
   if (API_DEBUG) {
-    console.debug('[S-Index API] request', { requestId: id, url });
+    console.debug('[S-index API] request', { requestId: id, url });
   }
 
   let response: Response;
   try {
     response = await fetch(url, {
+      signal,
       headers: {
         'X-Request-ID': id,
       },
     });
   } catch (error) {
-    console.error('[S-Index API] network error', { requestId: id, url, error });
-    throw new Error('Could not reach the S-Index backend. Check that the API server and Vite proxy are running.');
+    if (signal?.aborted) throw error;
+    console.error('[S-index API] network error', { requestId: id, url, error });
+    throw new Error(
+      'Could not reach the S-index backend. Check that the API server and Vite proxy are running.',
+    );
   }
 
   const durationMs = Math.round(performance.now() - started);
@@ -182,10 +199,11 @@ async function request<T>(path: string): Promise<T> {
       requestId: responseRequestId,
       body,
       source: typeof body === 'object' && body ? String(body.source || '') : undefined,
-      upstreamStatus: typeof body === 'object' && body ? Number(body.upstream_status || 0) || null : null,
+      upstreamStatus:
+        typeof body === 'object' && body ? Number(body.upstream_status || 0) || null : null,
     });
 
-    console.error('[S-Index API] response error', {
+    console.error('[S-index API] response error', {
       requestId: responseRequestId,
       url,
       status: response.status,
@@ -198,7 +216,7 @@ async function request<T>(path: string): Promise<T> {
   }
 
   if (API_DEBUG) {
-    console.debug('[S-Index API] response ok', {
+    console.debug('[S-index API] response ok', {
       requestId: responseRequestId,
       url,
       status: response.status,
@@ -209,22 +227,23 @@ async function request<T>(path: string): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export function searchAuthors(query: string, perPage = 10) {
+export function searchAuthors(query: string, perPage = 10, signal?: AbortSignal) {
   return request<{ query: string; count: number; results: AuthorSummary[] }>(
     `/authors/search?q=${encodeURIComponent(query)}&per_page=${perPage}`,
+    signal,
   );
 }
 
-export function getAuthorByOpenAlexId(openalexId: string) {
-  return request<AuthorDetail>(`/authors/id/${encodeURIComponent(openalexId)}/detail`);
+export function getAuthorByOpenAlexId(openalexId: string, signal?: AbortSignal) {
+  return request<AuthorDetail>(`/authors/id/${encodeURIComponent(openalexId)}/detail`, signal);
 }
 
-export function getAuthorByOrcid(orcid: string) {
-  return request<AuthorDetail>(`/authors/orcid/${encodeURIComponent(orcid)}/detail`);
+export function getAuthorByOrcid(orcid: string, signal?: AbortSignal) {
+  return request<AuthorDetail>(`/authors/orcid/${encodeURIComponent(orcid)}/detail`, signal);
 }
 
-export function getDatasetDetail(workId: string) {
-  return request<DatasetDetail>(`/works/${encodeURIComponent(workId)}/dataset-detail`);
+export function getDatasetDetail(workId: string, signal?: AbortSignal) {
+  return request<DatasetDetail>(`/works/${encodeURIComponent(workId)}/dataset-detail`, signal);
 }
 
 export function getRandomAuthor() {
@@ -235,7 +254,12 @@ export function getRandomDataset() {
   return request<DatasetDetail>('/works/random-dataset');
 }
 
+export function isOpenAlexRateLimitError(error: unknown): boolean {
+  return error instanceof ApiError && (error.status === 429 || error.upstreamStatus === 429);
+}
+
 export function formatApiError(error: unknown, fallback: string): string {
+  if (isOpenAlexRateLimitError(error)) return OPENALEX_RATE_LIMIT_MESSAGE;
   if (error instanceof ApiError) {
     const requestHint = error.requestId ? ` (request ${error.requestId})` : '';
     const upstreamHint = error.upstreamStatus ? ` OpenAlex status: ${error.upstreamStatus}.` : '';

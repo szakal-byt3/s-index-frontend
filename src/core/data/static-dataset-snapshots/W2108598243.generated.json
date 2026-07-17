@@ -1,0 +1,1610 @@
+{
+  "workId": "W2108598243",
+  "generatedAt": "2026-07-17T04:15:13.587114+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2009,
+  "citedByCount": 62127,
+  "researchers": [
+    {
+      "openalex_id": "A5031152245",
+      "orcid": null,
+      "display_name": "Alex Krizhevsky",
+      "raw_author_name": "Alex Krizhevsky",
+      "source_works": [
+        {
+          "id": "W2163605009",
+          "doi": "https://doi.org/10.1145/3065386",
+          "title": "ImageNet classification with deep convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 75715
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006446297",
+      "orcid": null,
+      "display_name": "Ilya Sutskever",
+      "raw_author_name": "Ilya Sutskever",
+      "source_works": [
+        {
+          "id": "W2163605009",
+          "doi": "https://doi.org/10.1145/3065386",
+          "title": "ImageNet classification with deep convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 75715
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108093963",
+      "orcid": null,
+      "display_name": "Geoffrey E. Hinton",
+      "raw_author_name": "Geoffrey E. Hinton",
+      "source_works": [
+        {
+          "id": "W2163605009",
+          "doi": "https://doi.org/10.1145/3065386",
+          "title": "ImageNet classification with deep convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 75715
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004625775",
+      "orcid": "0000-0003-0787-5507",
+      "display_name": "Karen Simonyan",
+      "raw_author_name": "Simonyan, Karen",
+      "source_works": [
+        {
+          "id": "W1686810756",
+          "doi": "https://doi.org/10.48550/arxiv.1409.1556",
+          "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 75542
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057678172",
+      "orcid": "0000-0002-8945-8573",
+      "display_name": "Andrew Zisserman",
+      "raw_author_name": "Zisserman, Andrew",
+      "source_works": [
+        {
+          "id": "W1686810756",
+          "doi": "https://doi.org/10.48550/arxiv.1409.1556",
+          "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 75542
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081862885",
+      "orcid": "0000-0002-9534-5970",
+      "display_name": "Kenton Lee",
+      "raw_author_name": "Lee, Kenton",
+      "source_works": [
+        {
+          "id": "W2896457183",
+          "doi": "https://doi.org/10.4230/lipics.cosit.2022.18",
+          "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Content at Scale",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 45742
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053947885",
+      "orcid": null,
+      "display_name": "Kristina Toutanova",
+      "raw_author_name": "Toutanova, Kristina",
+      "source_works": [
+        {
+          "id": "W2896457183",
+          "doi": "https://doi.org/10.4230/lipics.cosit.2022.18",
+          "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Content at Scale",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 45742
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022811687",
+      "orcid": "0000-0001-5272-3241",
+      "display_name": "Olga Russakovsky",
+      "raw_author_name": "Olga Russakovsky",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100627109",
+      "orcid": "0009-0004-7679-7842",
+      "display_name": "Hao Su",
+      "raw_author_name": "Hao Su",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060909587",
+      "orcid": "0000-0002-1952-3480",
+      "display_name": "Jonathan Krause",
+      "raw_author_name": "Jonathan Krause",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090158590",
+      "orcid": "0009-0008-5139-1036",
+      "display_name": "Sanjeev Satheesh",
+      "raw_author_name": "Sanjeev Satheesh",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102331250",
+      "orcid": null,
+      "display_name": "Sean Ma",
+      "raw_author_name": "Sean Ma",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011349177",
+      "orcid": "0000-0001-5982-9778",
+      "display_name": "Zhiheng Huang",
+      "raw_author_name": "Zhiheng Huang",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009290031",
+      "orcid": null,
+      "display_name": "Andrej Karpathy",
+      "raw_author_name": "Andrej Karpathy",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104110845",
+      "orcid": null,
+      "display_name": "Aditya Khosla",
+      "raw_author_name": "Aditya Khosla",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076189854",
+      "orcid": "0000-0001-8020-9434",
+      "display_name": "Michael S. Bernstein",
+      "raw_author_name": "Michael Bernstein",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104361813",
+      "orcid": null,
+      "display_name": "Alexander C. Berg",
+      "raw_author_name": "Alexander C. Berg",
+      "source_works": [
+        {
+          "id": "W2117539524",
+          "doi": "https://doi.org/10.1007/s11263-015-0816-y",
+          "title": "ImageNet Large Scale Visual Recognition Challenge",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 40326
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090113830",
+      "orcid": "0000-0003-1851-0976",
+      "display_name": "Alexey Dosovitskiy",
+      "raw_author_name": "Dosovitskiy, Alexey",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055629014",
+      "orcid": "0000-0002-0460-0607",
+      "display_name": "Lucas Beyer",
+      "raw_author_name": "Beyer, Lucas",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000026575",
+      "orcid": null,
+      "display_name": "Alexander Kolesnikov",
+      "raw_author_name": "Kolesnikov, Alexander",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038019602",
+      "orcid": null,
+      "display_name": "Dirk Weissenborn",
+      "raw_author_name": "Weissenborn, Dirk",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071668416",
+      "orcid": null,
+      "display_name": "Xiaohua Zhai",
+      "raw_author_name": "Zhai, Xiaohua",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083016682",
+      "orcid": "0000-0001-5361-3087",
+      "display_name": "Thomas Unterthiner",
+      "raw_author_name": "Unterthiner, Thomas",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102906366",
+      "orcid": "0000-0002-9772-1095",
+      "display_name": "Mostafa Dehghani",
+      "raw_author_name": "Dehghani, Mostafa",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088239541",
+      "orcid": "0000-0002-6428-8256",
+      "display_name": "Matthias Minderer",
+      "raw_author_name": "Minderer, Matthias",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071956319",
+      "orcid": null,
+      "display_name": "Georg Heigold",
+      "raw_author_name": "Heigold, Georg",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041958651",
+      "orcid": null,
+      "display_name": "Sylvain Gelly",
+      "raw_author_name": "Gelly, Sylvain",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022416424",
+      "orcid": "0000-0001-5066-7530",
+      "display_name": "Jakob Uszkoreit",
+      "raw_author_name": "Uszkoreit, Jakob",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068878643",
+      "orcid": null,
+      "display_name": "Neil Houlsby",
+      "raw_author_name": "Houlsby, Neil",
+      "source_works": [
+        {
+          "id": "W3094502228",
+          "doi": "https://doi.org/10.48550/arxiv.2010.11929",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 21699
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070015743",
+      "orcid": "0000-0003-1937-9682",
+      "display_name": "Andre Esteva",
+      "raw_author_name": "Andre Esteva",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050104860",
+      "orcid": "0000-0002-5714-3972",
+      "display_name": "Brett Kuprel",
+      "raw_author_name": "Brett Kuprel",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103091613",
+      "orcid": "0000-0002-7955-0536",
+      "display_name": "Roberto A. Novoa",
+      "raw_author_name": "Roberto A. Novoa",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019417071",
+      "orcid": "0000-0003-4232-5906",
+      "display_name": "Justin Ko",
+      "raw_author_name": "Justin Ko",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074834465",
+      "orcid": "0000-0003-2098-2948",
+      "display_name": "Susan M. Swetter",
+      "raw_author_name": "Susan M. Swetter",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081185233",
+      "orcid": "0000-0001-6503-5480",
+      "display_name": "Helen M. Blau",
+      "raw_author_name": "Helen M. Blau",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066710774",
+      "orcid": null,
+      "display_name": "Sebastian Thrun",
+      "raw_author_name": "Sebastian Thrun",
+      "source_works": [
+        {
+          "id": "W2581082771",
+          "doi": "https://doi.org/10.1038/nature21056",
+          "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 13963
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004271128",
+      "orcid": "0000-0003-3937-2322",
+      "display_name": "Ian Goodfellow",
+      "raw_author_name": "Ian Goodfellow",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013723114",
+      "orcid": "0000-0003-3729-9547",
+      "display_name": "Jean Pouget-Abadie",
+      "raw_author_name": "Jean Pouget-Abadie",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035471281",
+      "orcid": "0000-0002-0969-9992",
+      "display_name": "Mehdi Mirza",
+      "raw_author_name": "Mehdi Mirza",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101419707",
+      "orcid": "0009-0005-7359-8570",
+      "display_name": "Bing Xu",
+      "raw_author_name": "Bing Xu",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085746798",
+      "orcid": null,
+      "display_name": "David Warde-Farley",
+      "raw_author_name": "David Warde-Farley",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049332971",
+      "orcid": null,
+      "display_name": "Sherjil Ozair",
+      "raw_author_name": "Sherjil Ozair",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112608251",
+      "orcid": "0000-0001-6223-0301",
+      "display_name": "Aaron Courville",
+      "raw_author_name": "Aaron Courville",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086198262",
+      "orcid": "0000-0002-9322-3515",
+      "display_name": "Yoshua Bengio",
+      "raw_author_name": "Yoshua Bengio",
+      "source_works": [
+        {
+          "id": "W3096831136",
+          "doi": "https://doi.org/10.1145/3422622",
+          "title": "Generative adversarial networks",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 13777
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051577117",
+      "orcid": "0000-0001-6253-6861",
+      "display_name": "Connor Shorten",
+      "raw_author_name": "Connor Shorten",
+      "source_works": [
+        {
+          "id": "W2954996726",
+          "doi": "https://doi.org/10.1186/s40537-019-0197-0",
+          "title": "A survey on Image Data Augmentation for Deep Learning",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 12583
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089170562",
+      "orcid": null,
+      "display_name": "Taghi M. Khoshgoftaar",
+      "raw_author_name": "Taghi M. Khoshgoftaar",
+      "source_works": [
+        {
+          "id": "W2954996726",
+          "doi": "https://doi.org/10.1186/s40537-019-0197-0",
+          "title": "A survey on Image Data Augmentation for Deep Learning",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 12583
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100700361",
+      "orcid": "0000-0001-7318-9658",
+      "display_name": "Kaiming He",
+      "raw_author_name": "Kaiming He",
+      "source_works": [
+        {
+          "id": "W2109255472",
+          "doi": "https://doi.org/10.1109/tpami.2015.2389824",
+          "title": "Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 11443
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100362465",
+      "orcid": "0000-0003-2138-4608",
+      "display_name": "Xiangyu Zhang",
+      "raw_author_name": "Xiangyu Zhang",
+      "source_works": [
+        {
+          "id": "W2109255472",
+          "doi": "https://doi.org/10.1109/tpami.2015.2389824",
+          "title": "Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 11443
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100824251",
+      "orcid": null,
+      "display_name": "Shaoqing Ren",
+      "raw_author_name": "Shaoqing Ren",
+      "source_works": [
+        {
+          "id": "W2109255472",
+          "doi": "https://doi.org/10.1109/tpami.2015.2389824",
+          "title": "Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 11443
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5037419606",
+      "orcid": "0000-0001-7206-0641",
+      "display_name": "Jian Sun",
+      "raw_author_name": "Jian Sun",
+      "source_works": [
+        {
+          "id": "W2109255472",
+          "doi": "https://doi.org/10.1109/tpami.2015.2389824",
+          "title": "Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 11443
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028179581",
+      "orcid": "0000-0003-1805-1909",
+      "display_name": "Alexey Bochkovskiy",
+      "raw_author_name": "Bochkovskiy, Alexey",
+      "source_works": [
+        {
+          "id": "W3018757597",
+          "doi": "https://doi.org/10.48550/arxiv.2004.10934",
+          "title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 10457
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072470661",
+      "orcid": "0000-0002-2946-8972",
+      "display_name": "Chien-Yao Wang",
+      "raw_author_name": "Wang, Chien-Yao",
+      "source_works": [
+        {
+          "id": "W3018757597",
+          "doi": "https://doi.org/10.48550/arxiv.2004.10934",
+          "title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 10457
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108538229",
+      "orcid": null,
+      "display_name": "Hong-Yuan Mark Liao",
+      "raw_author_name": "Liao, Hong-Yuan Mark",
+      "source_works": [
+        {
+          "id": "W3018757597",
+          "doi": "https://doi.org/10.48550/arxiv.2004.10934",
+          "title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+          "type": "preprint",
+          "publication_year": 2020,
+          "cited_by_count": 10457
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023845728",
+      "orcid": "0000-0003-2260-8079",
+      "display_name": "Chao Dong",
+      "raw_author_name": "Chao Dong",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005626854",
+      "orcid": "0000-0001-5345-1591",
+      "display_name": "Chen Change Loy",
+      "raw_author_name": "Chen Change Loy",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110380387",
+      "orcid": null,
+      "display_name": "Xiaoou Tang",
+      "raw_author_name": "Xiaoou Tang",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061331093",
+      "orcid": "0000-0003-0045-7185",
+      "display_name": "John C. Duchi",
+      "raw_author_name": "John C. Duchi",
+      "source_works": [
+        {
+          "id": "W2146502635",
+          "doi": null,
+          "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 8640
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024431603",
+      "orcid": "0000-0002-1566-3216",
+      "display_name": "Elad Hazan",
+      "raw_author_name": "Elad Hazan",
+      "source_works": [
+        {
+          "id": "W2146502635",
+          "doi": null,
+          "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 8640
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113437318",
+      "orcid": null,
+      "display_name": "Yoram Singer",
+      "raw_author_name": "Yoram Singer",
+      "source_works": [
+        {
+          "id": "W2146502635",
+          "doi": null,
+          "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 8640
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032356827",
+      "orcid": "0000-0001-9513-4244",
+      "display_name": "Jonathon Shlens",
+      "raw_author_name": "Shlens, Jonathon",
+      "source_works": [
+        {
+          "id": "W1945616565",
+          "doi": "https://doi.org/10.48550/arxiv.1412.6572",
+          "title": "Explaining and Harnessing Adversarial Examples",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 8152
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002183320",
+      "orcid": "0000-0003-4295-1851",
+      "display_name": "Christian Szegedy",
+      "raw_author_name": "Szegedy, Christian",
+      "source_works": [
+        {
+          "id": "W1945616565",
+          "doi": "https://doi.org/10.48550/arxiv.1412.6572",
+          "title": "Explaining and Harnessing Adversarial Examples",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 8152
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102889969",
+      "orcid": "0000-0002-7296-5413",
+      "display_name": "Laith Alzubaidi",
+      "raw_author_name": "Laith Alzubaidi",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101979224",
+      "orcid": "0000-0001-6459-2963",
+      "display_name": "Jinglan Zhang",
+      "raw_author_name": "Jinglan Zhang",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016153721",
+      "orcid": "0000-0002-9071-1329",
+      "display_name": "Amjad J. Humaidi",
+      "raw_author_name": "Amjad J. Humaidi",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052471696",
+      "orcid": "0000-0002-1126-3290",
+      "display_name": "Ayad Q. Al-Dujaili",
+      "raw_author_name": "Ayad Al-Dujaili",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101430356",
+      "orcid": "0000-0002-1166-7703",
+      "display_name": "Ye Duan",
+      "raw_author_name": "Ye Duan",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008534489",
+      "orcid": "0000-0001-5930-6176",
+      "display_name": "Omran Al-Shamma",
+      "raw_author_name": "Omran Al-Shamma",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010765865",
+      "orcid": "0000-0002-2022-6838",
+      "display_name": "José Santamaría",
+      "raw_author_name": "J. Santamaría",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090966997",
+      "orcid": "0000-0001-9877-049X",
+      "display_name": "Mohammed A. Fadhel",
+      "raw_author_name": "Mohammed A. Fadhel",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036536042",
+      "orcid": "0000-0002-8116-1871",
+      "display_name": "Muthana Al‐Amidie",
+      "raw_author_name": "Muthana Al-Amidie",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059266881",
+      "orcid": "0000-0001-8256-7323",
+      "display_name": "Laith Farhan",
+      "raw_author_name": "Laith Farhan",
+      "source_works": [
+        {
+          "id": "W3140854437",
+          "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+          "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 7654
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051250767",
+      "orcid": null,
+      "display_name": "Alec Radford",
+      "raw_author_name": "Radford, Alec",
+      "source_works": [
+        {
+          "id": "W2173520492",
+          "doi": "https://doi.org/10.48550/arxiv.1511.06434",
+          "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+          "type": "preprint",
+          "publication_year": 2015,
+          "cited_by_count": 6992
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068406135",
+      "orcid": null,
+      "display_name": "Luke Metz",
+      "raw_author_name": "Metz, Luke",
+      "source_works": [
+        {
+          "id": "W2173520492",
+          "doi": "https://doi.org/10.48550/arxiv.1511.06434",
+          "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+          "type": "preprint",
+          "publication_year": 2015,
+          "cited_by_count": 6992
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002078510",
+      "orcid": "0000-0003-2147-9850",
+      "display_name": "Soumith Chintala",
+      "raw_author_name": "Chintala, Soumith",
+      "source_works": [
+        {
+          "id": "W2173520492",
+          "doi": "https://doi.org/10.48550/arxiv.1511.06434",
+          "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+          "type": "preprint",
+          "publication_year": 2015,
+          "cited_by_count": 6992
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103070090",
+      "orcid": "0000-0002-3442-5352",
+      "display_name": "Nitish Srivastava",
+      "raw_author_name": "Srivastava, Nitish",
+      "source_works": [
+        {
+          "id": "W1904365287",
+          "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+          "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+          "type": "preprint",
+          "publication_year": 2012,
+          "cited_by_count": 6658
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071983998",
+      "orcid": "0000-0002-3752-2756",
+      "display_name": "Ruslan Salakhutdinov",
+      "raw_author_name": "Salakhutdinov, Ruslan R.",
+      "source_works": [
+        {
+          "id": "W1904365287",
+          "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+          "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+          "type": "preprint",
+          "publication_year": 2012,
+          "cited_by_count": 6658
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102969899",
+      "orcid": "0000-0002-0520-2619",
+      "display_name": "Fuzhen Zhuang",
+      "raw_author_name": "Fuzhen Zhuang",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053909989",
+      "orcid": "0000-0002-6593-0693",
+      "display_name": "Zhiyuan Qi",
+      "raw_author_name": "Zhiyuan Qi",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103914982",
+      "orcid": null,
+      "display_name": "Keyu Duan",
+      "raw_author_name": "Keyu Duan",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070602232",
+      "orcid": "0000-0001-7789-029X",
+      "display_name": "Dongbo Xi",
+      "raw_author_name": "Dongbo Xi",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101880191",
+      "orcid": "0000-0002-7096-3190",
+      "display_name": "Yongchun Zhu",
+      "raw_author_name": "Yongchun Zhu",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049015446",
+      "orcid": "0000-0003-4570-643X",
+      "display_name": "Hengshu Zhu",
+      "raw_author_name": "Hengshu Zhu",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101862104",
+      "orcid": "0000-0001-6016-6465",
+      "display_name": "Hui Xiong",
+      "raw_author_name": "Hui Xiong",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100734672",
+      "orcid": "0000-0001-8833-5398",
+      "display_name": "Qing He",
+      "raw_author_name": "Qing He",
+      "source_works": [
+        {
+          "id": "W3041133507",
+          "doi": "https://doi.org/10.1109/jproc.2020.3004555",
+          "title": "A Comprehensive Survey on Transfer Learning",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 6247
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031485831",
+      "orcid": null,
+      "display_name": "Forrest Iandola",
+      "raw_author_name": "Forrest Iandola",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070926896",
+      "orcid": "0000-0002-4186-7618",
+      "display_name": "Song Han",
+      "raw_author_name": "Song Han",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076613173",
+      "orcid": null,
+      "display_name": "Matthew W. Moskewicz",
+      "raw_author_name": "Matthew W. Moskewicz",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102832871",
+      "orcid": "0000-0003-2247-5333",
+      "display_name": "Khalid Ashraf",
+      "raw_author_name": "Khalid Ashraf",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084342236",
+      "orcid": "0000-0003-4632-2876",
+      "display_name": "William J. Dally",
+      "raw_author_name": "William J. Dally",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047285420",
+      "orcid": "0000-0003-3868-8501",
+      "display_name": "Kurt Keutzer",
+      "raw_author_name": "Kurt Keutzer",
+      "source_works": [
+        {
+          "id": "W2279098554",
+          "doi": null,
+          "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+          "type": "preprint",
+          "publication_year": 2016,
+          "cited_by_count": 5926
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050226865",
+      "orcid": null,
+      "display_name": "Hoo-Chang Shin",
+      "raw_author_name": "Hoo-Chang Shin",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043710204",
+      "orcid": "0000-0002-3662-8743",
+      "display_name": "Holger R. Roth",
+      "raw_author_name": "Holger R. Roth",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039291107",
+      "orcid": "0000-0002-5488-8514",
+      "display_name": "Mingchen Gao",
+      "raw_author_name": "Mingchen Gao",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045227579",
+      "orcid": "0000-0002-6799-9416",
+      "display_name": "Le Lü",
+      "raw_author_name": "Le Lu",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039608149",
+      "orcid": "0000-0002-5728-6869",
+      "display_name": "Ziyue Xu",
+      "raw_author_name": "Ziyue Xu",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091436776",
+      "orcid": null,
+      "display_name": "Isabella Nogues",
+      "raw_author_name": "Isabella Nogues",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100695406",
+      "orcid": "0000-0001-9157-9596",
+      "display_name": "Jianhua Yao",
+      "raw_author_name": "Jianhua Yao",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074275355",
+      "orcid": "0000-0002-4754-9581",
+      "display_name": "Daniel J. Mollura",
+      "raw_author_name": "Daniel Mollura",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016047550",
+      "orcid": "0000-0001-8081-7376",
+      "display_name": "Ronald M. Summers",
+      "raw_author_name": "Ronald M. Summers",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076651586",
+      "orcid": null,
+      "display_name": "Wojciech Zaremba",
+      "raw_author_name": "Zaremba, Wojciech",
+      "source_works": [
+        {
+          "id": "W1673923490",
+          "doi": "https://doi.org/10.48550/arxiv.1312.6199",
+          "title": "Intriguing properties of neural networks",
+          "type": "preprint",
+          "publication_year": 2013,
+          "cited_by_count": 5744
+        }
+      ]
+    }
+  ]
+}

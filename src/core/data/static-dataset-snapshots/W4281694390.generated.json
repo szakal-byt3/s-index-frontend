@@ -1,0 +1,1610 @@
+{
+  "workId": "W4281694390",
+  "generatedAt": "2026-07-17T04:15:18.048365+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2022,
+  "citedByCount": 3921,
+  "researchers": [
+    {
+      "openalex_id": "A5081141483",
+      "orcid": null,
+      "display_name": "Y Mellier",
+      "raw_author_name": "Y. Mellier",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110647858",
+      "orcid": null,
+      "display_name": "Abdurro Uf",
+      "raw_author_name": "Abdurro’uf",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046135823",
+      "orcid": "0000-0002-9654-1711",
+      "display_name": "J.A. Acevedo Barroso",
+      "raw_author_name": "J. A. Acevedo Barroso",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108110230",
+      "orcid": null,
+      "display_name": "A. Achúcarro",
+      "raw_author_name": "A. Achúcarro",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061249522",
+      "orcid": "0009-0000-5380-1109",
+      "display_name": "R. Adam",
+      "raw_author_name": "R. Adam",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5040714287",
+      "orcid": "0000-0002-2147-2248",
+      "display_name": "Graeme E. Addison",
+      "raw_author_name": "G. E. Addison",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107856445",
+      "orcid": "0000-0002-6688-8992",
+      "display_name": "N. Aghanim",
+      "raw_author_name": "N. Aghanim",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084976923",
+      "orcid": "0000-0001-5679-6747",
+      "display_name": "M. Aguena",
+      "raw_author_name": "M. Aguena",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085739976",
+      "orcid": "0000-0001-9442-2527",
+      "display_name": "Virginia Ajani",
+      "raw_author_name": "V. Ajani",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091142009",
+      "orcid": "0000-0002-2407-7956",
+      "display_name": "Y. Akrami",
+      "raw_author_name": "Y. Akrami",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087745960",
+      "orcid": null,
+      "display_name": "Ashraf Al-Bahlawan",
+      "raw_author_name": "A. Al-Bahlawan",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034065697",
+      "orcid": "0000-0002-8630-6435",
+      "display_name": "Anahita Alavi",
+      "raw_author_name": "A. Alavi",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081758944",
+      "orcid": "0000-0003-1790-4914",
+      "display_name": "George Alestas",
+      "raw_author_name": "G. Alestas",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062038138",
+      "orcid": "0009-0006-5678-5152",
+      "display_name": "Abdelhamid Allaoui",
+      "raw_author_name": "A. Allaoui",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012808007",
+      "orcid": "0000-0003-0667-5941",
+      "display_name": "S. W. Allen",
+      "raw_author_name": "S. W. Allen",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043546857",
+      "orcid": "0000-0001-7232-5152",
+      "display_name": "V. Allevato",
+      "raw_author_name": "V. Allevato",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5093013814",
+      "orcid": "0000-0002-6916-9133",
+      "display_name": "Alba V Alonso-Tetilla",
+      "raw_author_name": "A. V. Alonso-Tetilla",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055320940",
+      "orcid": "0000-0003-3936-0284",
+      "display_name": "B. Altieri",
+      "raw_author_name": "B. Altieri",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019505039",
+      "orcid": "0000-0002-5045-9675",
+      "display_name": "A. Álvarez-Candal",
+      "raw_author_name": "A. Alvarez-Candal",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106223980",
+      "orcid": null,
+      "display_name": "A Amara",
+      "raw_author_name": "A. Amara",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015298982",
+      "orcid": "0000-0002-0835-233X",
+      "display_name": "Luca Amendola",
+      "raw_author_name": "L. Amendola",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061640640",
+      "orcid": null,
+      "display_name": "J. Amiaux",
+      "raw_author_name": "J. Amiaux",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028903582",
+      "orcid": "0000-0002-2041-8784",
+      "display_name": "S. Andreon",
+      "raw_author_name": "S. Andreon",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112336547",
+      "orcid": null,
+      "display_name": "A. H. Andrews",
+      "raw_author_name": "A. Andrews",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002860175",
+      "orcid": "0000-0002-0316-6562",
+      "display_name": "G. Angora",
+      "raw_author_name": "G. Angora",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080497476",
+      "orcid": "0000-0003-3758-4516",
+      "display_name": "F. Annibali",
+      "raw_author_name": "F. Annibali",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107841385",
+      "orcid": "0000-0001-9897-9779",
+      "display_name": "R. Laureijs",
+      "raw_author_name": "A. Anselmi",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057027449",
+      "orcid": "0000-0002-3579-9583",
+      "display_name": "S Anselmi",
+      "raw_author_name": "S. Anselmi",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002831255",
+      "orcid": "0000-0002-0551-1315",
+      "display_name": "S. Arcari",
+      "raw_author_name": "S. Arcari",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111211848",
+      "orcid": null,
+      "display_name": "M Archidiacono",
+      "raw_author_name": "M. Archidiacono",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004218732",
+      "orcid": "0000-0002-2802-2928",
+      "display_name": "Giovanni Aricò",
+      "raw_author_name": "G. Aricò",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070334708",
+      "orcid": null,
+      "display_name": "M. Arnaud",
+      "raw_author_name": "M. Arnaud",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109870607",
+      "orcid": null,
+      "display_name": "S. Arnouts",
+      "raw_author_name": "S. Arnouts",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070323619",
+      "orcid": "0000-0002-3064-083X",
+      "display_name": "Marika Asgari",
+      "raw_author_name": "M. Asgari",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052709935",
+      "orcid": "0000-0002-6211-499X",
+      "display_name": "J. Asorey",
+      "raw_author_name": "J. Asorey",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045953578",
+      "orcid": "0000-0001-6373-9193",
+      "display_name": "Luís Atayde",
+      "raw_author_name": "L. Atayde",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068853533",
+      "orcid": "0000-0002-7570-0824",
+      "display_name": "Hakim Atek",
+      "raw_author_name": "H. Atek",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091365621",
+      "orcid": "0000-0002-2130-2513",
+      "display_name": "F. Atrio‐Barandela",
+      "raw_author_name": "F. Atrio-Barandela",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004013923",
+      "orcid": "0000-0002-3905-4298",
+      "display_name": "Magali Aubert",
+      "raw_author_name": "M. Aubert",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106470311",
+      "orcid": "0000-0002-5592-023X",
+      "display_name": "É. Aubourg",
+      "raw_author_name": "E. Aubourg",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005035013",
+      "orcid": "0009-0008-9988-3646",
+      "display_name": "T. Auphan",
+      "raw_author_name": "T. Auphan",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077355696",
+      "orcid": "0000-0003-4444-8651",
+      "display_name": "N. Auricchio",
+      "raw_author_name": "N. Auricchio",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035964253",
+      "orcid": "0000-0003-2592-6806",
+      "display_name": "Ben Aussel",
+      "raw_author_name": "B. Aussel",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087585612",
+      "orcid": "0000-0001-7247-5652",
+      "display_name": "Anastasios Avgoustidis",
+      "raw_author_name": "A. Avgoustidis",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026928100",
+      "orcid": "0000-0001-5043-3662",
+      "display_name": "S. Àvila",
+      "raw_author_name": "S. Avila",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043962321",
+      "orcid": "0000-0001-8323-7350",
+      "display_name": "M.S. Awan",
+      "raw_author_name": "S. Awan",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025893980",
+      "orcid": "0000-0002-0438-0886",
+      "display_name": "R. Azzollini",
+      "raw_author_name": "R. Azzollini",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107906348",
+      "orcid": null,
+      "display_name": "C. Baccigalupi",
+      "raw_author_name": "C. Baccigalupi",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088415630",
+      "orcid": "0000-0002-6578-5078",
+      "display_name": "E. Bachelet",
+      "raw_author_name": "E. Bachelet",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071022493",
+      "orcid": "0000-0002-2562-8537",
+      "display_name": "David Bacon",
+      "raw_author_name": "D. Bacon",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032719578",
+      "orcid": "0000-0002-3930-2757",
+      "display_name": "M. Baes",
+      "raw_author_name": "M. Baes",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042775694",
+      "orcid": "0000-0002-4578-4019",
+      "display_name": "Benedict Bahr-Kalus",
+      "raw_author_name": "B. Bahr-Kalus",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060934002",
+      "orcid": "0000-0001-5028-3035",
+      "display_name": "A. Balaguera-Antolínez",
+      "raw_author_name": "A. Balaguera-Antolinez",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101878540",
+      "orcid": "0000-0002-3935-9235",
+      "display_name": "M. Balcells",
+      "raw_author_name": "M. Balcells",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062097243",
+      "orcid": "0000-0003-4145-1943",
+      "display_name": "Marco Baldi",
+      "raw_author_name": "M. Baldi",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076228764",
+      "orcid": "0000-0003-0719-9385",
+      "display_name": "I. K. Baldry",
+      "raw_author_name": "I. Baldry",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054447387",
+      "orcid": "0000-0002-6967-261X",
+      "display_name": "A. Balestra",
+      "raw_author_name": "A. Balestra",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001955166",
+      "orcid": "0000-0003-4481-3559",
+      "display_name": "M. Ballardini",
+      "raw_author_name": "M. Ballardini",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062365016",
+      "orcid": "0000-0002-7126-5300",
+      "display_name": "O. Ballester",
+      "raw_author_name": "O. Ballester",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086490124",
+      "orcid": null,
+      "display_name": "Márta Balogh",
+      "raw_author_name": "M. Balogh",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060482326",
+      "orcid": "0000-0002-2931-7824",
+      "display_name": "Eduardo Bañados",
+      "raw_author_name": "E. Bañados",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015764545",
+      "orcid": "0000-0003-3994-8440",
+      "display_name": "R. Barbier",
+      "raw_author_name": "R. Barbier",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022137696",
+      "orcid": "0000-0002-8900-0298",
+      "display_name": "S. Bardelli",
+      "raw_author_name": "S. Bardelli",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013258448",
+      "orcid": "0000-0001-8542-2066",
+      "display_name": "Tiago Barreiro",
+      "raw_author_name": "T. Barreiro",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087052560",
+      "orcid": null,
+      "display_name": "J.-C Barriere",
+      "raw_author_name": "J.-C. Barriere",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043962952",
+      "orcid": "0000-0003-1060-3959",
+      "display_name": "Alexandre Barthelemy",
+      "raw_author_name": "A. Barthelemy",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107918672",
+      "orcid": null,
+      "display_name": "N. Bartolo",
+      "raw_author_name": "N. Bartolo",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024515322",
+      "orcid": "0000-0002-3603-9316",
+      "display_name": "Alberto Basset",
+      "raw_author_name": "A. Basset",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107232327",
+      "orcid": "0000-0002-7337-5909",
+      "display_name": "P Battaglia",
+      "raw_author_name": "P. Battaglia",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000085222",
+      "orcid": "0000-0002-1518-0150",
+      "display_name": "Lucie Baumont",
+      "raw_author_name": "L. Baumont",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009314133",
+      "orcid": "0000-0003-0727-0137",
+      "display_name": "L. Bazzanini",
+      "raw_author_name": "L. Bazzanini",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062938947",
+      "orcid": "0000-0003-0014-3354",
+      "display_name": "Jean‐Philippe Beaulieu",
+      "raw_author_name": "J.-P. Beaulieu",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062033341",
+      "orcid": "0000-0002-2778-8569",
+      "display_name": "V. Beckmann",
+      "raw_author_name": "V. Beckmann",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106486868",
+      "orcid": null,
+      "display_name": "J. Bel",
+      "raw_author_name": "J. Bel",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058296990",
+      "orcid": null,
+      "display_name": "F. Bellagamba",
+      "raw_author_name": "F. Bellagamba",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108732577",
+      "orcid": null,
+      "display_name": "M. Bella",
+      "raw_author_name": "M. Bella",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113697722",
+      "orcid": null,
+      "display_name": "E. Bellini",
+      "raw_author_name": "E. Bellini",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106522825",
+      "orcid": null,
+      "display_name": "K. Benabed",
+      "raw_author_name": "K. Benabed",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056277495",
+      "orcid": "0000-0001-7179-0626",
+      "display_name": "R. Bender",
+      "raw_author_name": "R. Bender",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071914785",
+      "orcid": "0000-0002-6999-2429",
+      "display_name": "Giampaolo Benevento",
+      "raw_author_name": "G. Benevento",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5105785347",
+      "orcid": "0000-0002-9489-7765",
+      "display_name": "K. Benson",
+      "raw_author_name": "K. Benson",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061936397",
+      "orcid": "0000-0003-1383-9414",
+      "display_name": "P. Bergamini",
+      "raw_author_name": "P. Bergamini",
+      "source_works": [
+        {
+          "id": "W4398795509",
+          "doi": "https://doi.org/10.1051/0004-6361/202450810",
+          "title": "<i>Euclid</i>",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 489
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073788275",
+      "orcid": "0000-0002-0761-0130",
+      "display_name": "A. Merloni",
+      "raw_author_name": "A. Merloni",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006244981",
+      "orcid": null,
+      "display_name": "G. Lamer",
+      "raw_author_name": "G. Lamer",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018680335",
+      "orcid": "0000-0002-2941-6734",
+      "display_name": "Teng Liu",
+      "raw_author_name": "T. Liu",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069770953",
+      "orcid": "0000-0002-9117-3251",
+      "display_name": "M. E. Ramos-Ceja",
+      "raw_author_name": "M. E. Ramos-Ceja",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043199919",
+      "orcid": "0000-0002-4074-3381",
+      "display_name": "H. Brunner",
+      "raw_author_name": "H. Brunner",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078085557",
+      "orcid": "0000-0002-7619-5399",
+      "display_name": "Esra Bülbül",
+      "raw_author_name": "E. Bulbul",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019555957",
+      "orcid": "0000-0002-2498-9090",
+      "display_name": "K. Dennerl",
+      "raw_author_name": "K. Dennerl",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019421668",
+      "orcid": "0000-0001-8162-1105",
+      "display_name": "Victor Doroshenko",
+      "raw_author_name": "V. Doroshenko",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072578156",
+      "orcid": "0000-0001-8158-4631",
+      "display_name": "M. J. Freyberg",
+      "raw_author_name": "M. J. Freyberg",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091064420",
+      "orcid": "0000-0002-3413-4387",
+      "display_name": "S. Friedrich",
+      "raw_author_name": "S. Friedrich",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072338011",
+      "orcid": "0000-0002-3252-9633",
+      "display_name": "Efraín Gatuzz",
+      "raw_author_name": "E. Gatuzz",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007406695",
+      "orcid": "0000-0002-3514-2442",
+      "display_name": "A. Georgakakis",
+      "raw_author_name": "A. Georgakakis",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076703511",
+      "orcid": "0000-0002-0107-5237",
+      "display_name": "F. Haberl",
+      "raw_author_name": "F. Haberl",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013149537",
+      "orcid": "0000-0001-9274-1145",
+      "display_name": "Z. Igo",
+      "raw_author_name": "Z. Igo",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051597370",
+      "orcid": "0000-0001-7335-1803",
+      "display_name": "I. Kreykenbohm",
+      "raw_author_name": "I. Kreykenbohm",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003970085",
+      "orcid": "0000-0003-3501-0359",
+      "display_name": "Ang Liu",
+      "raw_author_name": "A. Liu",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015459781",
+      "orcid": "0000-0002-0766-7313",
+      "display_name": "Chandreyee Maitra",
+      "raw_author_name": "C. Maitra",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025872391",
+      "orcid": "0000-0002-8851-4019",
+      "display_name": "A. Malyali",
+      "raw_author_name": "A. Malyali",
+      "source_works": [
+        {
+          "id": "W4391380867",
+          "doi": "https://doi.org/10.1051/0004-6361/202347165",
+          "title": "The SRG/eROSITA all-sky survey",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 355
+        }
+      ]
+    }
+  ]
+}

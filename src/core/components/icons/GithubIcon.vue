@@ -1,19 +1,14 @@
-<script setup>
+<script setup lang="ts">
 defineProps({
   size: {
     type: Number,
     default: 16,
   },
-})
+});
 </script>
 
 <template>
-  <svg
-    :width="size"
-    :height="size"
-    viewBox="0 0 24 24"
-    fill="currentColor"
-  >
+  <svg :width="size" :height="size" viewBox="0 0 24 24" fill="currentColor">
     <path
       d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57
          0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695

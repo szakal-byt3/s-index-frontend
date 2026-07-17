@@ -1,0 +1,1610 @@
+{
+  "workId": "W2123491442",
+  "generatedAt": "2026-07-17T04:15:27.224697+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2006,
+  "citedByCount": 6006,
+  "researchers": [
+    {
+      "openalex_id": "A5049625162",
+      "orcid": "0000-0003-4848-3948",
+      "display_name": "Ilya Korsunsky",
+      "raw_author_name": "Ilya Korsunsky",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034505930",
+      "orcid": "0000-0002-0518-7674",
+      "display_name": "Nghia Millard",
+      "raw_author_name": "Nghia Millard",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033929431",
+      "orcid": "0000-0002-0212-5451",
+      "display_name": "Jean Fan",
+      "raw_author_name": "Jean Fan",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006194206",
+      "orcid": "0000-0002-2843-6370",
+      "display_name": "Kamil Slowikowski",
+      "raw_author_name": "Kamil Slowikowski",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065523443",
+      "orcid": "0000-0002-6102-2970",
+      "display_name": "Fan Zhang",
+      "raw_author_name": "Fan Zhang",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049910071",
+      "orcid": "0000-0002-1821-167X",
+      "display_name": "Kevin Wei",
+      "raw_author_name": "Kevin Wei",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009021267",
+      "orcid": "0000-0002-9020-6824",
+      "display_name": "Yuriy Baglaenko",
+      "raw_author_name": "Yuriy Baglaenko",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000815014",
+      "orcid": "0000-0001-6202-8445",
+      "display_name": "Michael B. Brenner",
+      "raw_author_name": "Michael Brenner",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048717316",
+      "orcid": "0000-0001-5542-9064",
+      "display_name": "Po‐Ru Loh",
+      "raw_author_name": "Po-ru Loh",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081489856",
+      "orcid": "0000-0002-1901-8265",
+      "display_name": "Soumya Raychaudhuri",
+      "raw_author_name": "Soumya Raychaudhuri",
+      "source_works": [
+        {
+          "id": "W2984472267",
+          "doi": "https://doi.org/10.1038/s41592-019-0619-0",
+          "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 10735
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086083160",
+      "orcid": null,
+      "display_name": "Linda Madisen",
+      "raw_author_name": "Linda Madisen",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069851488",
+      "orcid": "0000-0001-7632-6822",
+      "display_name": "Seung Wook Oh",
+      "raw_author_name": "Seung Wook Oh",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089082078",
+      "orcid": "0000-0002-2140-4149",
+      "display_name": "Hatim A. Zariwala",
+      "raw_author_name": "Hatim A Zariwala",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112602601",
+      "orcid": null,
+      "display_name": "Hong Gu",
+      "raw_author_name": "Hong Gu",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055765486",
+      "orcid": "0000-0001-6587-0582",
+      "display_name": "Richard D. Palmiter",
+      "raw_author_name": "Richard D Palmiter",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010189175",
+      "orcid": "0000-0002-0326-5878",
+      "display_name": "Hongkui Zeng",
+      "raw_author_name": "Hongkui Zeng",
+      "source_works": [
+        {
+          "id": "W2104135721",
+          "doi": "https://doi.org/10.1038/nn.2467",
+          "title": "A robust and high-throughput Cre reporting and characterization system for the whole mouse brain",
+          "type": "article",
+          "publication_year": 2009,
+          "cited_by_count": 7482
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006285171",
+      "orcid": "0000-0003-1428-8757",
+      "display_name": "Gioele La Manno",
+      "raw_author_name": "Gioele La Manno",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060129715",
+      "orcid": "0000-0002-5670-5881",
+      "display_name": "Ruslan Soldatov",
+      "raw_author_name": "Ruslan Soldatov",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011375809",
+      "orcid": "0000-0002-2424-9279",
+      "display_name": "Amit Zeisel",
+      "raw_author_name": "Amit Zeisel",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004097656",
+      "orcid": "0000-0002-4485-6308",
+      "display_name": "Emelie Braun",
+      "raw_author_name": "Emelie Braun",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087294865",
+      "orcid": "0000-0002-7739-666X",
+      "display_name": "Hannah Hochgerner",
+      "raw_author_name": "Hannah Hochgerner",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021499224",
+      "orcid": "0000-0002-2272-7249",
+      "display_name": "Viktor Petukhov",
+      "raw_author_name": "Viktor Petukhov",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075759951",
+      "orcid": "0000-0001-6319-1076",
+      "display_name": "Katja Lidschreiber",
+      "raw_author_name": "Katja Lidschreiber",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004024009",
+      "orcid": "0000-0002-0563-7399",
+      "display_name": "Maria Eleni Kastriti",
+      "raw_author_name": "Maria E. Kastriti",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087224315",
+      "orcid": "0009-0009-0965-2906",
+      "display_name": "Peter Lönnerberg",
+      "raw_author_name": "Peter Lönnerberg",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087154965",
+      "orcid": "0000-0001-5149-6331",
+      "display_name": "Alessandro Furlan",
+      "raw_author_name": "Alessandro Furlan",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058580972",
+      "orcid": "0000-0002-1764-6057",
+      "display_name": "Lars E. Borm",
+      "raw_author_name": "Lars E. Borm",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100697559",
+      "orcid": "0000-0002-4158-9072",
+      "display_name": "Zehua Liu",
+      "raw_author_name": "Zehua Liu",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020504905",
+      "orcid": "0000-0001-6794-7731",
+      "display_name": "David van Bruggen",
+      "raw_author_name": "David van Bruggen",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054798653",
+      "orcid": "0000-0002-8304-9947",
+      "display_name": "Jimin Guo",
+      "raw_author_name": "Jimin Guo",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081072633",
+      "orcid": "0009-0004-1002-8418",
+      "display_name": "Xiaoling He",
+      "raw_author_name": "Xiaoling He",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084748006",
+      "orcid": "0000-0001-8843-7730",
+      "display_name": "Roger A. Barker",
+      "raw_author_name": "Roger Barker",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091834710",
+      "orcid": "0000-0003-2931-8015",
+      "display_name": "Erik Sundström",
+      "raw_author_name": "Erik Sundström",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042851935",
+      "orcid": "0000-0003-2247-9393",
+      "display_name": "Gonçalo Castelo‐Branco",
+      "raw_author_name": "Gonçalo Castelo-Branco",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008281609",
+      "orcid": "0000-0001-5454-7755",
+      "display_name": "Patrick Cramer",
+      "raw_author_name": "Patrick Cramer",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076800395",
+      "orcid": "0000-0001-5471-0356",
+      "display_name": "Igor Adameyko",
+      "raw_author_name": "Igor Adameyko",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086924433",
+      "orcid": "0000-0002-3491-3444",
+      "display_name": "Sten Linnarsson",
+      "raw_author_name": "Sten Linnarsson",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034449272",
+      "orcid": "0000-0002-6036-5875",
+      "display_name": "Peter V. Kharchenko",
+      "raw_author_name": "Peter V. Kharchenko",
+      "source_works": [
+        {
+          "id": "W2766437506",
+          "doi": "https://doi.org/10.1038/s41586-018-0414-6",
+          "title": "RNA velocity of single cells",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 4556
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083056852",
+      "orcid": "0000-0002-2207-7370",
+      "display_name": "Patrik L. Ståhl",
+      "raw_author_name": "Patrik L. Ståhl",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053735270",
+      "orcid": "0000-0001-8728-3709",
+      "display_name": "Fredrik Salmén",
+      "raw_author_name": "Fredrik Salmén",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070436051",
+      "orcid": "0000-0003-0985-9885",
+      "display_name": "Sanja Vicković",
+      "raw_author_name": "Sanja Vickovic",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018411673",
+      "orcid": "0000-0002-3655-3710",
+      "display_name": "Anna Lundmark",
+      "raw_author_name": "Anna Lundmark",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085807841",
+      "orcid": "0000-0002-4035-5258",
+      "display_name": "José Fernández Navarro",
+      "raw_author_name": "José Fernández Navarro",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083153865",
+      "orcid": "0000-0002-3928-8959",
+      "display_name": "Jens P. Magnusson",
+      "raw_author_name": "Jens Magnusson",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016466874",
+      "orcid": "0000-0003-0738-1574",
+      "display_name": "Stefania Giacomello",
+      "raw_author_name": "Stefania Giacomello",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003170230",
+      "orcid": "0000-0001-5941-7220",
+      "display_name": "Michaela Asp",
+      "raw_author_name": "Michaela Asp",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083732869",
+      "orcid": "0000-0002-6849-6220",
+      "display_name": "Jakub Orzechowski Westholm",
+      "raw_author_name": "Jakub O. Westholm",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5037550701",
+      "orcid": "0000-0003-0839-2451",
+      "display_name": "Mikael Huss",
+      "raw_author_name": "Mikael Huss",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075595403",
+      "orcid": "0000-0001-7005-3050",
+      "display_name": "Annelie Mollbrink",
+      "raw_author_name": "Annelie Mollbrink",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009296203",
+      "orcid": "0000-0002-7053-0520",
+      "display_name": "Simone Codeluppi",
+      "raw_author_name": "Simone Codeluppi",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033640021",
+      "orcid": "0000-0002-5793-132X",
+      "display_name": "Åke Borg",
+      "raw_author_name": "Åke Borg",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005639182",
+      "orcid": "0000-0003-0703-3940",
+      "display_name": "Fredrik Pontén",
+      "raw_author_name": "Fredrik Pontén",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003033940",
+      "orcid": "0000-0003-1645-3947",
+      "display_name": "Paul Igor Costea",
+      "raw_author_name": "Paul Igor Costea",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065894246",
+      "orcid": "0000-0001-6943-9618",
+      "display_name": "Pelin Sahlén",
+      "raw_author_name": "Pelin Sahlén",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006871697",
+      "orcid": "0000-0003-3717-5018",
+      "display_name": "Jan Mulder",
+      "raw_author_name": "Jan Mulder",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035196180",
+      "orcid": "0000-0003-1065-4107",
+      "display_name": "Olaf Bergmann",
+      "raw_author_name": "Olaf Bergmann",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054656710",
+      "orcid": "0000-0003-4313-1601",
+      "display_name": "Joakim Lundeberg",
+      "raw_author_name": "Joakim Lundeberg",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042664107",
+      "orcid": "0000-0001-5819-458X",
+      "display_name": "Jonas Frisén",
+      "raw_author_name": "Jonas Frisén",
+      "source_works": [
+        {
+          "id": "W2471536144",
+          "doi": "https://doi.org/10.1126/science.aaf2403",
+          "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 3935
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090059172",
+      "orcid": "0000-0002-1121-6072",
+      "display_name": "Ana B. Muñoz‐Manchado",
+      "raw_author_name": "Ana B. Muñoz-Manchado",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077793028",
+      "orcid": null,
+      "display_name": "Anna Juréus",
+      "raw_author_name": "Anna Juréus",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087271709",
+      "orcid": "0000-0003-3368-4392",
+      "display_name": "Sueli Marques",
+      "raw_author_name": "Sueli Marques",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044072275",
+      "orcid": "0000-0002-8480-8423",
+      "display_name": "Hermany Munguba",
+      "raw_author_name": "Hermany Munguba",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010803737",
+      "orcid": "0000-0003-2127-7597",
+      "display_name": "Liqun He",
+      "raw_author_name": "Liqun He",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051005847",
+      "orcid": "0000-0002-8494-971X",
+      "display_name": "Christer Betsholtz",
+      "raw_author_name": "Christer Betsholtz",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050667858",
+      "orcid": "0000-0003-4979-9266",
+      "display_name": "Charlotte Rolny",
+      "raw_author_name": "Charlotte Rolny",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077085914",
+      "orcid": "0000-0002-4539-1776",
+      "display_name": "Jens Hjerling‐Leffler",
+      "raw_author_name": "Jens Hjerling-Leffler",
+      "source_works": [
+        {
+          "id": "W1979283544",
+          "doi": "https://doi.org/10.1126/science.aaa1934",
+          "title": "Cell types in the mouse cortex and hippocampus revealed by single-cell RNA-seq",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3461
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085865455",
+      "orcid": "0000-0001-8153-5602",
+      "display_name": "Angela Guillozet-Bongaarts",
+      "raw_author_name": "Angela L. Guillozet-Bongaarts",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041232682",
+      "orcid": null,
+      "display_name": "Elaine Shen",
+      "raw_author_name": "Elaine H. Shen",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035033544",
+      "orcid": "0000-0003-4549-588X",
+      "display_name": "Jeremy A. Miller",
+      "raw_author_name": "Jeremy A. Miller",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089295769",
+      "orcid": "0000-0002-2947-1557",
+      "display_name": "Louie N. van de Lagemaat",
+      "raw_author_name": "Louie N. van de Lagemaat",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022156966",
+      "orcid": null,
+      "display_name": "Chris Abajian",
+      "raw_author_name": "Chris Abajian",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057492639",
+      "orcid": "0000-0002-3373-3193",
+      "display_name": "Christian F. Beckmann",
+      "raw_author_name": "Christian F. Beckmann",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089767227",
+      "orcid": "0000-0002-6626-1567",
+      "display_name": "Darren Bertagnolli",
+      "raw_author_name": "Darren Bertagnolli",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090452706",
+      "orcid": null,
+      "display_name": "Preston Cartagena",
+      "raw_author_name": "Preston M. Cartagena",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016285763",
+      "orcid": "0000-0002-0759-5508",
+      "display_name": "M. Mallar Chakravarty",
+      "raw_author_name": "M. Mallar Chakravarty",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052514639",
+      "orcid": "0000-0001-7642-1539",
+      "display_name": "Mike Chapin",
+      "raw_author_name": "Mike Chapin",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088428080",
+      "orcid": "0000-0001-7461-7845",
+      "display_name": "Rachel Dalley",
+      "raw_author_name": "Rachel A. Dalley",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110107032",
+      "orcid": null,
+      "display_name": "Barry Daly",
+      "raw_author_name": "Barry David Daly",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046440641",
+      "orcid": "0000-0001-5125-6979",
+      "display_name": "Vance Faber",
+      "raw_author_name": "Vance Faber",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001706587",
+      "orcid": "0000-0002-4920-8123",
+      "display_name": "David Feng",
+      "raw_author_name": "David Feng",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113661267",
+      "orcid": null,
+      "display_name": "David R. Fowler",
+      "raw_author_name": "David R. Fowler",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036232013",
+      "orcid": "0000-0001-5140-6922",
+      "display_name": "Jeff Goldy",
+      "raw_author_name": "Jeff Goldy",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083278463",
+      "orcid": "0000-0002-9205-801X",
+      "display_name": "Benjamin W. Gregor",
+      "raw_author_name": "Benjamin W. Gregor",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019543124",
+      "orcid": null,
+      "display_name": "Zeb Haradon",
+      "raw_author_name": "Zeb Haradon",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084866341",
+      "orcid": "0000-0002-8940-7426",
+      "display_name": "David R. Haynor",
+      "raw_author_name": "David R. Haynor",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000192581",
+      "orcid": "0000-0002-4110-3589",
+      "display_name": "Steve Horvath",
+      "raw_author_name": "Steve Horvath",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035637769",
+      "orcid": "0009-0008-5499-449X",
+      "display_name": "Robert Howard",
+      "raw_author_name": "Robert E. Howard",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066422345",
+      "orcid": null,
+      "display_name": "Andreas Jeromin",
+      "raw_author_name": "Andreas Jeromin",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080757020",
+      "orcid": null,
+      "display_name": "Jayson M. Jochim",
+      "raw_author_name": "Jayson M. Jochim",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079974996",
+      "orcid": null,
+      "display_name": "Marty Kinnunen",
+      "raw_author_name": "Marty Kinnunen",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058584953",
+      "orcid": null,
+      "display_name": "Evan T. Lazarz",
+      "raw_author_name": "Evan T. Lazarz",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043541111",
+      "orcid": "0000-0001-6146-0404",
+      "display_name": "Changkyu Lee",
+      "raw_author_name": "Changkyu Lee",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100720587",
+      "orcid": "0000-0003-2371-6215",
+      "display_name": "Ling Li",
+      "raw_author_name": "Ling Li",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100421583",
+      "orcid": "0000-0002-6287-5094",
+      "display_name": "Yang Li",
+      "raw_author_name": "Yang Li",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104022052",
+      "orcid": null,
+      "display_name": "John A. Morris",
+      "raw_author_name": "John A. Morris",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102741655",
+      "orcid": "0000-0001-5217-107X",
+      "display_name": "Patrick D. Parker",
+      "raw_author_name": "Patrick D. Parker",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083591563",
+      "orcid": "0000-0001-9845-1827",
+      "display_name": "Melissa Reding",
+      "raw_author_name": "Melissa Reding",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046562421",
+      "orcid": "0000-0002-1546-505X",
+      "display_name": "Jay Schulkin",
+      "raw_author_name": "Jay Schulkin",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012884307",
+      "orcid": null,
+      "display_name": "Beryl Swanson",
+      "raw_author_name": "Beryl E. Swanson",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023206431",
+      "orcid": "0000-0002-7987-6309",
+      "display_name": "Marquis P. Vawter",
+      "raw_author_name": "Marquis P. Vawter",
+      "source_works": [
+        {
+          "id": "W2055655674",
+          "doi": "https://doi.org/10.1038/nature11405",
+          "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 3343
+        }
+      ]
+    }
+  ]
+}

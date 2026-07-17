@@ -1,0 +1,1610 @@
+{
+  "workId": "W2900090807",
+  "generatedAt": "2026-07-17T04:15:23.248507+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2018,
+  "citedByCount": 2450,
+  "researchers": [
+    {
+      "openalex_id": "A5088300158",
+      "orcid": "0000-0002-0074-7601",
+      "display_name": "Antoine Daina",
+      "raw_author_name": "Antoine Daina",
+      "source_works": [
+        {
+          "id": "W2946412700",
+          "doi": "https://doi.org/10.1093/nar/gkz382",
+          "title": "SwissTargetPrediction: updated data and new features for efficient prediction of protein targets of small molecules",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 4306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009968141",
+      "orcid": "0000-0003-4926-6355",
+      "display_name": "Olivier Michielin",
+      "raw_author_name": "Olivier Michielin",
+      "source_works": [
+        {
+          "id": "W2946412700",
+          "doi": "https://doi.org/10.1093/nar/gkz382",
+          "title": "SwissTargetPrediction: updated data and new features for efficient prediction of protein targets of small molecules",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 4306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049236772",
+      "orcid": "0000-0002-2336-6537",
+      "display_name": "Vincent Zoete",
+      "raw_author_name": "Vincent Zoete",
+      "source_works": [
+        {
+          "id": "W2946412700",
+          "doi": "https://doi.org/10.1093/nar/gkz382",
+          "title": "SwissTargetPrediction: updated data and new features for efficient prediction of protein targets of small molecules",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 4306
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023152343",
+      "orcid": "0000-0001-9949-2313",
+      "display_name": "Guo‐Li Xiong",
+      "raw_author_name": "Guoli Xiong",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100611600",
+      "orcid": "0000-0003-4552-883X",
+      "display_name": "Zhenhua Wu",
+      "raw_author_name": "Zhenxing Wu",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066240587",
+      "orcid": "0000-0001-6823-1882",
+      "display_name": "Jiacai Yi",
+      "raw_author_name": "Jiacai Yi",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101963894",
+      "orcid": "0009-0000-3036-6984",
+      "display_name": "Li Fu",
+      "raw_author_name": "Li Fu",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112896065",
+      "orcid": null,
+      "display_name": "Zhijiang Yang",
+      "raw_author_name": "Zhijiang Yang",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008663435",
+      "orcid": "0000-0002-6242-4218",
+      "display_name": "Chang‐Yu Hsieh",
+      "raw_author_name": "Changyu Hsieh",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021389154",
+      "orcid": "0000-0002-6964-7131",
+      "display_name": "Mingzhu Yin",
+      "raw_author_name": "Mingzhu Yin",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5027286013",
+      "orcid": "0000-0003-1081-7658",
+      "display_name": "Xiangxiang Zeng",
+      "raw_author_name": "Xiangxiang Zeng",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054335730",
+      "orcid": "0000-0002-9688-5311",
+      "display_name": "Chengkun Wu",
+      "raw_author_name": "Chengkun Wu",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076594495",
+      "orcid": "0000-0002-2303-0494",
+      "display_name": "Aiping Lü",
+      "raw_author_name": "Aiping Lu",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100441899",
+      "orcid": "0000-0001-8187-636X",
+      "display_name": "Xiang Chen",
+      "raw_author_name": "Xiang Chen",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028525523",
+      "orcid": "0000-0001-7227-2580",
+      "display_name": "Tingjun Hou",
+      "raw_author_name": "Tingjun Hou",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083809384",
+      "orcid": "0000-0003-3604-3785",
+      "display_name": "Dongsheng Cao",
+      "raw_author_name": "Dongsheng Cao",
+      "source_works": [
+        {
+          "id": "W3154258817",
+          "doi": "https://doi.org/10.1093/nar/gkab255",
+          "title": "ADMETlab 2.0: an integrated online platform for accurate and comprehensive predictions of ADMET properties",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 2732
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006089136",
+      "orcid": "0000-0002-6635-6558",
+      "display_name": "Rohan Gupta",
+      "raw_author_name": "Rohan Gupta",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033592778",
+      "orcid": "0000-0002-6644-3619",
+      "display_name": "Devesh Srivastava",
+      "raw_author_name": "Devesh Srivastava",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046535155",
+      "orcid": "0000-0003-1561-2440",
+      "display_name": "Mehar Sahu",
+      "raw_author_name": "Mehar Sahu",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102925012",
+      "orcid": "0009-0006-1063-5538",
+      "display_name": "Swati Tiwari",
+      "raw_author_name": "Swati Tiwari",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072893975",
+      "orcid": "0000-0002-8874-7752",
+      "display_name": "Rashmi K. Ambasta",
+      "raw_author_name": "Rashmi K. Ambasta",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062138228",
+      "orcid": "0000-0001-7444-2344",
+      "display_name": "Pravir Kumar",
+      "raw_author_name": "Pravir Kumar",
+      "source_works": [
+        {
+          "id": "W3153418506",
+          "doi": "https://doi.org/10.1007/s11030-021-10217-3",
+          "title": "Artificial intelligence to deep learning: machine intelligence approach for drug discovery",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 1426
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024505020",
+      "orcid": "0000-0001-8072-5594",
+      "display_name": "Priyanka Banerjee",
+      "raw_author_name": "Priyanka Banerjee",
+      "source_works": [
+        {
+          "id": "W4395010444",
+          "doi": "https://doi.org/10.1093/nar/gkae303",
+          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1328
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019731970",
+      "orcid": "0009-0008-2046-823X",
+      "display_name": "Emanuel Kemmler",
+      "raw_author_name": "Emanuel Kemmler",
+      "source_works": [
+        {
+          "id": "W4395010444",
+          "doi": "https://doi.org/10.1093/nar/gkae303",
+          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1328
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090164972",
+      "orcid": "0000-0002-6642-483X",
+      "display_name": "Mathias Dunkel",
+      "raw_author_name": "Mathias Dunkel",
+      "source_works": [
+        {
+          "id": "W4395010444",
+          "doi": "https://doi.org/10.1093/nar/gkae303",
+          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1328
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043414157",
+      "orcid": "0000-0002-2407-1087",
+      "display_name": "Robert Preißner",
+      "raw_author_name": "Robert Preissner",
+      "source_works": [
+        {
+          "id": "W4395010444",
+          "doi": "https://doi.org/10.1093/nar/gkae303",
+          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1328
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031468653",
+      "orcid": "0000-0003-4082-8163",
+      "display_name": "Roel Vermeulen",
+      "raw_author_name": "Roel Vermeulen",
+      "source_works": [
+        {
+          "id": "W3001391362",
+          "doi": "https://doi.org/10.1126/science.aay3164",
+          "title": "The exposome and health: Where chemistry meets biology",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 1043
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016319274",
+      "orcid": "0000-0001-6868-8145",
+      "display_name": "Emma Schymanski",
+      "raw_author_name": "Emma L. Schymanski",
+      "source_works": [
+        {
+          "id": "W3001391362",
+          "doi": "https://doi.org/10.1126/science.aay3164",
+          "title": "The exposome and health: Where chemistry meets biology",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 1043
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108262995",
+      "orcid": null,
+      "display_name": "Albert-László Barabási",
+      "raw_author_name": "Albert-László Barabási",
+      "source_works": [
+        {
+          "id": "W3001391362",
+          "doi": "https://doi.org/10.1126/science.aay3164",
+          "title": "The exposome and health: Where chemistry meets biology",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 1043
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069002204",
+      "orcid": "0000-0001-8984-1284",
+      "display_name": "Gary W. Miller",
+      "raw_author_name": "Gary W. Miller",
+      "source_works": [
+        {
+          "id": "W3001391362",
+          "doi": "https://doi.org/10.1126/science.aay3164",
+          "title": "The exposome and health: Where chemistry meets biology",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 1043
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065090299",
+      "orcid": "0009-0002-1800-757X",
+      "display_name": "Li Fu",
+      "raw_author_name": "Li Fu",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031269444",
+      "orcid": "0000-0002-0402-9244",
+      "display_name": "Shaohua Shi",
+      "raw_author_name": "Shaohua Shi",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5115591364",
+      "orcid": "0000-0002-8947-7619",
+      "display_name": "Ningning Wang",
+      "raw_author_name": "Ningning Wang",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029317075",
+      "orcid": "0000-0001-7853-7439",
+      "display_name": "Yuanhang He",
+      "raw_author_name": "Yuanhang He",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112111434",
+      "orcid": null,
+      "display_name": "Jinfu Peng",
+      "raw_author_name": "Jinfu Peng",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082807643",
+      "orcid": "0000-0003-1367-2677",
+      "display_name": "Youchao Deng",
+      "raw_author_name": "Youchao Deng",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106746626",
+      "orcid": "0000-0002-9803-8204",
+      "display_name": "Wenxuan Wang",
+      "raw_author_name": "Wenxuan Wang",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112127369",
+      "orcid": null,
+      "display_name": "Aiping Lyu",
+      "raw_author_name": "Aiping Lyu",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103149594",
+      "orcid": "0000-0002-2906-3238",
+      "display_name": "Wentao Zhao",
+      "raw_author_name": "Wentao Zhao",
+      "source_works": [
+        {
+          "id": "W4393936599",
+          "doi": "https://doi.org/10.1093/nar/gkae236",
+          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 1024
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065644235",
+      "orcid": "0000-0001-6978-3515",
+      "display_name": "Sharon L. Freshour",
+      "raw_author_name": "Sharon L Freshour",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014391492",
+      "orcid": "0000-0003-4378-7328",
+      "display_name": "Susanna Kiwala",
+      "raw_author_name": "Susanna Kiwala",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017692700",
+      "orcid": "0000-0003-0890-6889",
+      "display_name": "Kelsy C. Cotto",
+      "raw_author_name": "Kelsy C Cotto",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102919636",
+      "orcid": "0000-0003-0944-3126",
+      "display_name": "Adam Coffman",
+      "raw_author_name": "Adam C Coffman",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078124570",
+      "orcid": "0000-0002-0197-2245",
+      "display_name": "Joshua F. McMichael",
+      "raw_author_name": "Joshua F McMichael",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075153292",
+      "orcid": "0000-0002-4349-2442",
+      "display_name": "Jonathan J Song",
+      "raw_author_name": "Jonathan J Song",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035700326",
+      "orcid": "0000-0002-6388-446X",
+      "display_name": "Malachi Griffith",
+      "raw_author_name": "Malachi Griffith",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001076376",
+      "orcid": "0000-0002-0843-4271",
+      "display_name": "Obi L. Griffith",
+      "raw_author_name": "Obi L Griffith",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041447016",
+      "orcid": "0000-0002-2502-8961",
+      "display_name": "Alex H. Wagner",
+      "raw_author_name": "Alex H Wagner",
+      "source_works": [
+        {
+          "id": "W3107626709",
+          "doi": "https://doi.org/10.1093/nar/gkaa1084",
+          "title": "Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 993
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022281898",
+      "orcid": "0000-0003-0481-1196",
+      "display_name": "Piotr Mińkiewicz",
+      "raw_author_name": "Piotr Minkiewicz",
+      "source_works": [
+        {
+          "id": "W2989775272",
+          "doi": "https://doi.org/10.3390/ijms20235978",
+          "title": "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 886
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066662399",
+      "orcid": "0000-0001-5068-0428",
+      "display_name": "Anna Iwaniak",
+      "raw_author_name": "Anna Iwaniak",
+      "source_works": [
+        {
+          "id": "W2989775272",
+          "doi": "https://doi.org/10.3390/ijms20235978",
+          "title": "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 886
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011581335",
+      "orcid": "0000-0001-6084-1985",
+      "display_name": "Małgorzata Darewicz",
+      "raw_author_name": "Małgorzata Darewicz",
+      "source_works": [
+        {
+          "id": "W2989775272",
+          "doi": "https://doi.org/10.3390/ijms20235978",
+          "title": "BIOPEP-UWM Database of Bioactive Peptides: Current Opportunities",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 886
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015379278",
+      "orcid": "0000-0002-8733-8834",
+      "display_name": "Pietro Boccaletto",
+      "raw_author_name": "Pietro Boccaletto",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021047504",
+      "orcid": "0000-0001-5758-9416",
+      "display_name": "Filip Stefaniak",
+      "raw_author_name": "Filip Stefaniak",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006836914",
+      "orcid": "0000-0002-5785-9188",
+      "display_name": "Angana Ray",
+      "raw_author_name": "Angana Ray",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003976082",
+      "orcid": "0000-0002-6267-5842",
+      "display_name": "Andrea Cappannini",
+      "raw_author_name": "Andrea Cappannini",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047641571",
+      "orcid": "0000-0002-4361-0103",
+      "display_name": "Sunandan Mukherjee",
+      "raw_author_name": "Sunandan Mukherjee",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000130184",
+      "orcid": "0000-0003-0960-548X",
+      "display_name": "Elżbieta Purta",
+      "raw_author_name": "Elżbieta Purta",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077191048",
+      "orcid": "0000-0001-6533-5520",
+      "display_name": "Małgorzata Kurkowska",
+      "raw_author_name": "Małgorzata Kurkowska",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019967877",
+      "orcid": "0000-0002-4527-9522",
+      "display_name": "Niloofar Shirvanizadeh",
+      "raw_author_name": "Niloofar Shirvanizadeh",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074312177",
+      "orcid": "0000-0002-3804-6712",
+      "display_name": "Eliana Destefanis",
+      "raw_author_name": "Eliana Destefanis",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010496308",
+      "orcid": "0000-0002-5389-244X",
+      "display_name": "P Groza",
+      "raw_author_name": "Paula Groza",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050767041",
+      "orcid": "0000-0002-7144-9767",
+      "display_name": "Gülben Avşar",
+      "raw_author_name": "Gülben Avşar",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051717127",
+      "orcid": "0000-0003-2495-8769",
+      "display_name": "Antonia Romitelli",
+      "raw_author_name": "Antonia Romitelli",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069804732",
+      "orcid": "0000-0002-0078-4904",
+      "display_name": "Pınar Pir",
+      "raw_author_name": "Pınar Pir",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085703369",
+      "orcid": "0000-0003-4487-0449",
+      "display_name": "Erik Dassi",
+      "raw_author_name": "Erik Dassi",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062105407",
+      "orcid": "0000-0002-4244-1846",
+      "display_name": "Silvestro G. Conticello",
+      "raw_author_name": "Silvestro G Conticello",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091681114",
+      "orcid": "0000-0002-2374-2045",
+      "display_name": "Francesca Aguiló",
+      "raw_author_name": "Francesca Aguilo",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003280938",
+      "orcid": "0000-0002-6633-165X",
+      "display_name": "Janusz M. Bujnicki",
+      "raw_author_name": "Janusz M Bujnicki",
+      "source_works": [
+        {
+          "id": "W4200064844",
+          "doi": "https://doi.org/10.1093/nar/gkab1083",
+          "title": "MODOMICS: a database of RNA modification pathways. 2021 update",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 831
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100658319",
+      "orcid": "0000-0003-1951-942X",
+      "display_name": "Yunxia Wang",
+      "raw_author_name": "Yunxia Wang",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100366523",
+      "orcid": "0000-0002-1263-6693",
+      "display_name": "Song Zhang",
+      "raw_author_name": "Song Zhang",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045222033",
+      "orcid": "0000-0002-1846-639X",
+      "display_name": "Fengcheng Li",
+      "raw_author_name": "Fengcheng Li",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046274878",
+      "orcid": "0000-0002-0295-8736",
+      "display_name": "Ying Zhou",
+      "raw_author_name": "Ying Zhou",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100386183",
+      "orcid": "0000-0002-8825-2573",
+      "display_name": "Ying Zhang",
+      "raw_author_name": "Ying Zhang",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101672301",
+      "orcid": "0000-0002-4507-2142",
+      "display_name": "Zhengwen Wang",
+      "raw_author_name": "Zhengwen Wang",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005554630",
+      "orcid": null,
+      "display_name": "Runyuan Zhang",
+      "raw_author_name": "Runyuan Zhang",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101850210",
+      "orcid": "0000-0002-7646-2776",
+      "display_name": "Jiang Zhu",
+      "raw_author_name": "Jiang Zhu",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007581371",
+      "orcid": "0000-0002-0760-796X",
+      "display_name": "Yuxiang Ren",
+      "raw_author_name": "Yuxiang Ren",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062620116",
+      "orcid": "0000-0003-2957-0165",
+      "display_name": "Ying Tan",
+      "raw_author_name": "Ying Tan",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017826971",
+      "orcid": "0000-0002-2434-0611",
+      "display_name": "Qin Chu",
+      "raw_author_name": "Chu Qin",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052672374",
+      "orcid": "0000-0003-3629-519X",
+      "display_name": "Yinghong Li",
+      "raw_author_name": "Yinghong Li",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100758192",
+      "orcid": "0000-0003-4158-3591",
+      "display_name": "Xiaoxu Li",
+      "raw_author_name": "Xiaoxu Li",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077700312",
+      "orcid": "0000-0002-5473-8022",
+      "display_name": "Yu Chen",
+      "raw_author_name": "Yuzong Chen",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100755257",
+      "orcid": "0000-0001-8069-0053",
+      "display_name": "Feng Zhu",
+      "raw_author_name": "Feng Zhu",
+      "source_works": [
+        {
+          "id": "W2987928072",
+          "doi": "https://doi.org/10.1093/nar/gkz981",
+          "title": "Therapeutic target database 2020: enriched resource for facilitating research and early development of targeted therapeutics",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 830
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056808182",
+      "orcid": "0000-0001-6279-4481",
+      "display_name": "Gregory A. Landrum",
+      "raw_author_name": "Greg Landrum",
+      "source_works": [
+        {
+          "id": "W3082081167",
+          "doi": "https://doi.org/10.1186/s13321-020-00456-1",
+          "title": "An open source chemical structure curation pipeline using RDKit",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 740
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021944314",
+      "orcid": "0000-0001-9581-870X",
+      "display_name": "Louisa J. Bellis",
+      "raw_author_name": "Louisa J. Bellis",
+      "source_works": [
+        {
+          "id": "W3082081167",
+          "doi": "https://doi.org/10.1186/s13321-020-00456-1",
+          "title": "An open source chemical structure curation pipeline using RDKit",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 740
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025492532",
+      "orcid": "0000-0003-0624-8077",
+      "display_name": "Shuyu Zheng",
+      "raw_author_name": "Shuyu Zheng",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100338161",
+      "orcid": "0000-0003-2816-9740",
+      "display_name": "Wenyu Wang",
+      "raw_author_name": "Wenyu Wang",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026730333",
+      "orcid": "0000-0002-9947-4067",
+      "display_name": "Jehad Aldahdooh",
+      "raw_author_name": "Jehad Aldahdooh",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058034096",
+      "orcid": "0000-0001-8220-5859",
+      "display_name": "Alina Malyutina",
+      "raw_author_name": "Alina Malyutina",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083182478",
+      "orcid": "0000-0001-5715-5933",
+      "display_name": "Tolou Shadbahr",
+      "raw_author_name": "Tolou Shadbahr",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084617577",
+      "orcid": "0000-0003-2435-9862",
+      "display_name": "Ziaurrehman Tanoli",
+      "raw_author_name": "Ziaurrehman Tanoli",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072217783",
+      "orcid": "0000-0001-8607-9191",
+      "display_name": "Alberto Pessia",
+      "raw_author_name": "Alberto Pessia",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083397767",
+      "orcid": "0000-0001-7480-7710",
+      "display_name": "Jing Tang",
+      "raw_author_name": "Jing Tang",
+      "source_works": [
+        {
+          "id": "W4206907302",
+          "doi": "https://doi.org/10.1016/j.gpb.2022.01.004",
+          "title": "SynergyFinder Plus: Toward Better Interpretation and Annotation of Drug Combination Screening Datasets",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100364149",
+      "orcid": "0000-0002-5858-207X",
+      "display_name": "Peng Zhang",
+      "raw_author_name": "Peng Zhang",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025367353",
+      "orcid": "0009-0008-0469-1263",
+      "display_name": "Dingfan Zhang",
+      "raw_author_name": "Dingfan Zhang",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044708050",
+      "orcid": "0000-0002-2464-3751",
+      "display_name": "Wuai Zhou",
+      "raw_author_name": "Wuai Zhou",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008244632",
+      "orcid": "0000-0001-7701-2219",
+      "display_name": "Lan Wang",
+      "raw_author_name": "Lan Wang",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100725038",
+      "orcid": "0000-0002-5514-7339",
+      "display_name": "Boyang Wang",
+      "raw_author_name": "Boyang Wang",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100654803",
+      "orcid": "0000-0003-1469-5213",
+      "display_name": "Tingyu Zhang",
+      "raw_author_name": "Tingyu Zhang",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076576399",
+      "orcid": "0000-0002-8709-9167",
+      "display_name": "Shao Li",
+      "raw_author_name": "Shao Li",
+      "source_works": [
+        {
+          "id": "W4390711247",
+          "doi": "https://doi.org/10.1093/bib/bbad518",
+          "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 613
+        }
+      ]
+    }
+  ]
+}

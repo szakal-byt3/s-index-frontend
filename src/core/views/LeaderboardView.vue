@@ -1,210 +1,253 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { useRoute } from 'vue-router';
-import { Database, Sparkles, TrendingUp, Trophy, UsersRound } from '@lucide/vue';
+import { useRoute, useRouter } from 'vue-router';
+import {
+  ChevronRight,
+  Construction,
+  Database,
+  Sparkles,
+  TrendingUp,
+  Trophy,
+  UsersRound,
+} from '@lucide/vue';
 
+import ResearcherLeaderboardList from '@/core/components/ResearcherLeaderboardList.vue';
+import {
+  featuredDatasets,
+  hiddenStewards,
+  LEADERBOARD_DOMAINS,
+  researcherLeaderboardSnapshot,
+  type LeaderboardDomain,
+} from '@/core/data/leaderboards';
 import SearchPageLayout from '@/core/layouts/SearchPageLayout.vue';
+import { displayDoi } from '@/core/utils/openalexIds';
+
+type TabId = 'researchers' | 'datasets' | 'stewards' | 'risingSci' | 'risingDs';
 
 const route = useRoute();
-const tab = ref(String(route.query.tab || 'researchers'));
-const domain = ref('All Domains');
+const router = useRouter();
+const tabIds: TabId[] = ['researchers', 'datasets', 'stewards', 'risingSci', 'risingDs'];
 
-const domains = ['All Domains', 'Life Sciences', 'Physical Sciences', 'Health Sciences', 'Social Sciences'];
-
-const researchers = [
-  { name: 'Jonas Salk', s: 1247, h: 45, domain: 'Health Sciences', institution: 'University of Pittsburgh', id: 'A5023888391' },
-  { name: 'Rosalind Franklin', s: 892, h: 18, domain: 'Physical Sciences', institution: "King's College London", id: 'A5040613430' },
-  { name: 'Barbara McClintock', s: 634, h: 32, domain: 'Life Sciences', institution: 'Cold Spring Harbor Laboratory', id: 'A5023512994' },
-  { name: 'Marie Curie', s: 487, h: 52, domain: 'Physical Sciences', institution: 'Sorbonne University', id: 'A5071629816' },
-];
-
-const datasets = [
-  { title: 'Human Genome Reference Sequence (GRCh38)', s: 12847, domain: 'Life Sciences', doi: '10.1234/hg38', id: 'W2741809807' },
-  { title: 'MNIST Handwritten Digits Database', s: 8923, domain: 'Physical Sciences', doi: '10.1234/mnist', id: 'W2103485033' },
-  { title: 'GenBank Nucleotide Sequence Database', s: 6412, domain: 'Life Sciences', doi: '10.1234/genbank', id: 'W2169019170' },
-];
-
-const stewards = [
-  { name: 'Margaret Oakley Dayhoff', s: 406, h: 1, domain: 'Life Sciences', institution: 'Georgetown University', note: 'Pioneer of bioinformatics databases', id: 'A5009706081' },
-  { name: 'Ruth Hubbard', s: 141, h: 2, domain: 'Life Sciences', institution: 'Harvard University', note: 'Extensive biochemistry datasets', id: 'A5032113471' },
-  { name: 'Eunice Newton Foote', s: 87, h: 1, domain: 'Physical Sciences', institution: 'Independent Researcher', note: 'Early climate measurement records', id: 'A5048730435' },
-];
-
-const risingResearchers = [
-  { name: 'Elena Rodriguez', s: 47, growth: '+340%', monthsActive: 8, domain: 'Life Sciences', institution: 'Stanford University', id: 'A5012345678' },
-  { name: 'Amir Patel', s: 38, growth: '+280%', monthsActive: 11, domain: 'Health Sciences', institution: 'Johns Hopkins University', id: 'A5023456789' },
-];
-
-const risingDatasets = [
-  { title: 'Single-Cell RNA Atlas of Human Development', s: 89, growth: '+420%', monthsActive: 7, domain: 'Life Sciences', doi: '10.1234/scrna-dev', id: 'W3012345678' },
-  { title: 'Global COVID-19 Variant Surveillance Database', s: 76, growth: '+350%', monthsActive: 10, domain: 'Health Sciences', doi: '10.1234/covid-var', id: 'W3023456789' },
-];
-
-const tabs = [
-  { id: 'researchers', label: 'Top Scientists', icon: UsersRound, color: 'amber' },
-  { id: 'datasets', label: 'Top Datasets', icon: Database, color: 'emerald' },
-  { id: 'stewards', label: 'Hidden Stewards', icon: Sparkles, color: 'amber' },
-  { id: 'risingSci', label: 'Rising Scientists', icon: TrendingUp, color: 'amber' },
-  { id: 'risingDs', label: 'Rising Datasets', icon: TrendingUp, color: 'emerald' },
-];
-
-const filteredResearchers = computed(() => domain.value === 'All Domains' ? researchers : researchers.filter((item) => item.domain === domain.value));
-const filteredDatasets = computed(() => domain.value === 'All Domains' ? datasets : datasets.filter((item) => item.domain === domain.value));
-const filteredStewards = computed(() => domain.value === 'All Domains' ? stewards : stewards.filter((item) => item.domain === domain.value));
-const filteredRisingResearchers = computed(() => domain.value === 'All Domains' ? risingResearchers : risingResearchers.filter((item) => item.domain === domain.value));
-const filteredRisingDatasets = computed(() => domain.value === 'All Domains' ? risingDatasets : risingDatasets.filter((item) => item.domain === domain.value));
-
-function activeTabClass(id: string, color: string) {
-  if (tab.value !== id) return 'text-gray-400 hover:text-gray-600 hover:bg-gray-50';
-  return color === 'emerald' ? 'bg-emerald-50 text-emerald-700 shadow-sm' : 'bg-amber-50 text-amber-700 shadow-sm';
+function normalizeTab(value: unknown): TabId {
+  return typeof value === 'string' && tabIds.includes(value as TabId)
+    ? (value as TabId)
+    : 'researchers';
 }
 
-watch(() => route.query.tab, (value: any) => {
-  if (typeof value === 'string') tab.value = value;
+const tab = ref<TabId>(normalizeTab(route.query.tab));
+const domain = ref<LeaderboardDomain>('All Domains');
+
+const tabs = [
+  { id: 'researchers' as const, label: 'Top Researchers', icon: UsersRound, accent: 'amber' },
+  { id: 'datasets' as const, label: 'Top Datasets', icon: Database, accent: 'emerald' },
+  { id: 'stewards' as const, label: 'Hidden Stewards', icon: Sparkles, accent: 'amber' },
+  { id: 'risingSci' as const, label: 'Rising Scientists', icon: TrendingUp, accent: 'amber' },
+  { id: 'risingDs' as const, label: 'Rising Datasets', icon: TrendingUp, accent: 'emerald' },
+];
+
+const activeResearchers = computed(() => {
+  if (tab.value === 'researchers') return researcherLeaderboardSnapshot.buckets[domain.value];
+  if (tab.value === 'stewards') return hiddenStewards;
+  return [];
 });
+
+const filteredFeaturedDatasets = computed(() => {
+  if (domain.value === 'All Domains') return featuredDatasets;
+  return featuredDatasets.filter((dataset) => dataset.domain === domain.value);
+});
+
+const showDomainFilter = computed(() => {
+  if (tab.value === 'researchers') return true;
+  if (tab.value === 'datasets') return true;
+  return false;
+});
+
+const constructionCopy = computed(() =>
+  tab.value === 'risingDs'
+    ? {
+        title: 'The Rising Datasets ranking is under construction',
+        description:
+          'This ranking requires historical snapshots before changes in dataset use can be measured responsibly.',
+      }
+    : {
+        title: 'The Rising Scientists ranking is under construction',
+        description:
+          'This ranking requires historical snapshots before changes in researcher impact can be measured responsibly.',
+      },
+);
+
+function activeTabClass(id: TabId, accent: string) {
+  if (tab.value !== id) return 'text-gray-400 hover:bg-gray-50 hover:text-gray-600';
+  return accent === 'emerald'
+    ? 'bg-emerald-50 text-emerald-700 shadow-sm'
+    : 'bg-amber-50 text-amber-700 shadow-sm';
+}
+
+async function selectTab(id: TabId) {
+  tab.value = id;
+  domain.value = 'All Domains';
+
+  const query = { ...route.query };
+  if (id === 'researchers') delete query.tab;
+  else query.tab = id;
+  await router.replace({ query });
+}
+
+watch(
+  () => route.query.tab,
+  (value) => {
+    const nextTab = normalizeTab(value);
+    if (nextTab !== tab.value) {
+      tab.value = nextTab;
+      domain.value = 'All Domains';
+    }
+  },
+);
 </script>
 
 <template>
   <SearchPageLayout>
-    <div class="text-center mb-8">
-      <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">Leaderboard</h1>
-      <p class="text-[14px] text-gray-500 mt-2">
-        Temporary mock rankings until the project has enough indexed data to rank globally.
+    <header class="mb-6 text-center sm:mb-8">
+      <div
+        class="mb-3 flex items-center justify-center gap-2 text-[10px] font-bold uppercase tracking-[0.16em] text-amber-600"
+      >
+        <Trophy class="h-3.5 w-3.5" aria-hidden="true" />
+        Static demo leaderboards
+      </div>
+      <h1 class="text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">Leaderboards</h1>
+      <!--
+        13,941 is correct and is NOT the snapshot's sourceRowCount (13,716) — do not "fix" it.
+        The pilot study covered 13,941 researchers; cleaning later excluded 225 of them, leaving
+        the 13,716 rows the rankings are generated from. The stewards below were found in the
+        original pilot, so the pilot's size is the honest number to cite here.
+        See top_researcher_audit.md in the repo root for the exclusion list.
+      -->
+      <p
+        v-if="tab === 'stewards'"
+        class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
+      >
+        Below is a curated selection of “hidden stewards” found in a 13,941-researcher pilot study.
       </p>
-    </div>
+    </header>
 
-    <div class="flex justify-center gap-1 mb-6 flex-wrap">
+    <div
+      class="-mx-4 mb-6 flex snap-x snap-mandatory flex-nowrap justify-start gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [mask-image:linear-gradient(to_right,transparent,black_20px,black_calc(100%-28px),transparent)] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0 sm:[mask-image:none]"
+      role="tablist"
+      aria-label="Leaderboard categories"
+    >
       <button
         v-for="item in tabs"
         :key="item.id"
-        class="flex items-center gap-1.5 px-4 py-2 rounded-lg text-[12px] font-semibold transition-all"
-        :class="activeTabClass(item.id, item.color)"
-        @click="tab = item.id"
+        type="button"
+        role="tab"
+        :aria-selected="tab === item.id"
+        class="flex min-h-11 shrink-0 snap-start items-center gap-1.5 rounded-lg px-4 py-2 text-[12px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2"
+        :class="activeTabClass(item.id, item.accent)"
+        @click="selectTab(item.id)"
       >
-        <component :is="item.icon" class="w-3.5 h-3.5" />
+        <component :is="item.icon" class="h-3.5 w-3.5" aria-hidden="true" />
         {{ item.label }}
       </button>
     </div>
 
-    <div class="flex items-center justify-between mb-4">
-      <select v-model="domain" class="text-[12px] text-gray-600 bg-white border border-gray-200 rounded-lg px-3 py-1.5 font-medium focus:outline-none focus:border-amber-400">
-        <option v-for="item in domains" :key="item" :value="item">{{ item }}</option>
+    <div v-if="showDomainFilter" class="mb-5 flex justify-center">
+      <label class="sr-only" for="leaderboard-domain">Research domain</label>
+      <select
+        id="leaderboard-domain"
+        v-model="domain"
+        class="rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-[12px] font-medium text-gray-600 focus:border-amber-400 focus:outline-none"
+      >
+        <option v-for="item in LEADERBOARD_DOMAINS" :key="item" :value="item">{{ item }}</option>
       </select>
-
-      <span class="text-[11px] text-gray-400 font-medium">Mock data</span>
     </div>
 
-    <div class="bg-white rounded-xl border border-gray-200/80 overflow-hidden shadow-sm shadow-gray-100/30">
-      <template v-if="tab === 'researchers'">
-        <RouterLink
-          v-for="(researcher, index) in filteredResearchers"
-          :key="researcher.name"
-          :to="{ name: 'author-openalex', params: { id: researcher.id } }"
-          class="w-full px-5 py-3.5 hover:bg-amber-50/20 flex items-center gap-4 text-left border-b border-gray-100/70 last:border-0"
-        >
-          <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center shrink-0">
-            <span class="text-[11px] font-bold text-amber-600">{{ (index as number) + 1 }}</span>
-          </div>
-          <div class="flex-1 min-w-0">
-            <div class="flex items-baseline gap-2 flex-wrap">
-              <span class="text-[13px] font-semibold text-gray-900">{{ researcher.name }}</span>
-              <span class="text-[11px] text-gray-400">{{ researcher.institution }}</span>
-            </div>
-            <span class="text-[11px] text-gray-400">{{ researcher.domain }}</span>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="text-[16px] font-extrabold text-amber-600">{{ researcher.s.toLocaleString() }}</div>
-            <div class="text-[9px] text-gray-400 font-medium">h-index: {{ researcher.h }}</div>
-          </div>
-        </RouterLink>
-      </template>
+    <ResearcherLeaderboardList
+      v-if="tab === 'researchers' || tab === 'stewards'"
+      :entries="activeResearchers"
+      :ranked="tab !== 'stewards'"
+    />
 
-      <template v-else-if="tab === 'datasets'">
-        <RouterLink
-          v-for="(dataset, index) in filteredDatasets"
-          :key="dataset.title"
-          :to="{ name: 'dataset-detail', params: { id: dataset.id } }"
-          class="w-full px-5 py-3.5 hover:bg-emerald-50/20 flex items-center gap-4 text-left border-b border-gray-100/70 last:border-0"
+    <template v-else-if="tab === 'datasets'">
+      <section class="relative isolate border-y border-gray-200/80 py-14 text-center">
+        <div class="bg-grid-fade-center absolute inset-0 -z-10" aria-hidden="true" />
+        <div
+          class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600"
         >
-          <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center shrink-0">
-            <span class="text-[11px] font-bold text-emerald-600">{{ (index as number) + 1 }}</span>
-          </div>
-          <div class="flex-1 min-w-0">
-            <div class="text-[13px] font-semibold text-gray-900">{{ dataset.title }}</div>
-            <div class="text-[10px] text-gray-400 font-mono mt-0.5">{{ dataset.doi }}</div>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="text-[16px] font-extrabold text-emerald-600">{{ dataset.s.toLocaleString() }}</div>
-            <div class="text-[9px] text-gray-400 font-medium">unique users</div>
-          </div>
-        </RouterLink>
-      </template>
-
-      <template v-else-if="tab === 'stewards'">
-        <div class="px-5 py-3 bg-amber-50/30 border-b border-amber-100/50">
-          <p class="text-[12px] text-gray-600 leading-relaxed">
-            <strong>Hidden stewards</strong> are researchers with high S-indices but modest traditional metrics.
-          </p>
+          <Construction class="h-7 w-7" aria-hidden="true" />
         </div>
-        <RouterLink
-          v-for="steward in filteredStewards"
-          :key="steward.name"
-          :to="{ name: 'author-openalex', params: { id: steward.id } }"
-          class="w-full px-5 py-3.5 hover:bg-amber-50/20 flex items-center gap-4 text-left border-b border-gray-100/70 last:border-0"
-        >
-          <Sparkles class="w-8 h-8 p-2 rounded-lg bg-amber-50 text-amber-600 shrink-0" />
-          <div class="flex-1 min-w-0">
-            <span class="text-[13px] font-semibold text-gray-900">{{ steward.name }}</span>
-            <div class="text-[11px] text-gray-400">{{ steward.note }}</div>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="text-[16px] font-extrabold text-amber-600">{{ steward.s.toLocaleString() }}</div>
-            <div class="text-[9px] text-gray-400 font-medium">h-index: {{ steward.h }}</div>
-          </div>
-        </RouterLink>
-      </template>
+        <p class="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-600">
+          Under construction
+        </p>
+        <h2 class="mt-2 text-xl font-bold text-gray-900">
+          The Top Datasets ranking is being built
+        </h2>
+        <p class="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-gray-500">
+          A verified dataset ranking is not available yet. In the meantime, explore a curated
+          cross-field set of datasets and research databases.
+        </p>
+      </section>
 
-      <template v-else-if="tab === 'risingSci'">
-        <RouterLink
-          v-for="researcher in filteredRisingResearchers"
-          :key="researcher.name"
-          :to="{ name: 'author-openalex', params: { id: researcher.id } }"
-          class="w-full px-5 py-3.5 hover:bg-amber-50/20 flex items-center gap-4 text-left border-b border-gray-100/70 last:border-0"
-        >
-          <TrendingUp class="w-8 h-8 p-2 rounded-lg bg-amber-50 text-amber-600 shrink-0" />
-          <div class="flex-1 min-w-0">
-            <span class="text-[13px] font-semibold text-gray-900">{{ researcher.name }}</span>
-            <div class="text-[11px] text-gray-400">{{ researcher.institution }} · {{ researcher.monthsActive }}mo active</div>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="text-[16px] font-extrabold text-amber-600">{{ researcher.s }}</div>
-            <div class="text-[10px] font-bold text-amber-500">{{ researcher.growth }}</div>
-          </div>
-        </RouterLink>
-      </template>
+      <section class="mt-10">
+        <p class="mb-4 text-center text-[10px] text-gray-400">Curated examples, not ranked</p>
 
-      <template v-else>
-        <RouterLink
-          v-for="dataset in filteredRisingDatasets"
-          :key="dataset.title"
-          :to="{ name: 'dataset-detail', params: { id: dataset.id } }"
-          class="w-full px-5 py-3.5 hover:bg-emerald-50/20 flex items-center gap-4 text-left border-b border-gray-100/70 last:border-0"
+        <div
+          class="divide-y divide-gray-100 overflow-hidden rounded-xl border border-gray-200/80 bg-white"
         >
-          <TrendingUp class="w-8 h-8 p-2 rounded-lg bg-emerald-50 text-emerald-600 shrink-0" />
-          <div class="flex-1 min-w-0">
-            <span class="text-[13px] font-semibold text-gray-900">{{ dataset.title }}</span>
-            <div class="text-[11px] text-gray-400">{{ dataset.doi }} · {{ dataset.monthsActive }}mo old</div>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="text-[16px] font-extrabold text-emerald-600">{{ dataset.s }}</div>
-            <div class="text-[10px] font-bold text-emerald-500">{{ dataset.growth }}</div>
-          </div>
-        </RouterLink>
-      </template>
-    </div>
+          <RouterLink
+            v-for="dataset in filteredFeaturedDatasets"
+            :key="dataset.openalexId"
+            :to="{ name: 'dataset-detail', params: { id: dataset.openalexId } }"
+            class="group flex items-start gap-4 px-5 py-4 transition-colors hover:bg-emerald-50/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-emerald-400"
+          >
+            <Database
+              class="mt-0.5 h-8 w-8 shrink-0 rounded-lg bg-emerald-50 p-2 text-emerald-600"
+              aria-hidden="true"
+            />
+            <span class="min-w-0 flex-1">
+              <span class="block text-[13px] font-semibold text-gray-900">{{ dataset.title }}</span>
+              <span
+                v-if="dataset.summary"
+                class="mt-1 block text-[11px] leading-relaxed text-gray-500"
+                >{{ dataset.summary }}</span
+              >
+              <span class="mt-1.5 block text-[10px] text-gray-400">
+                {{ dataset.domain }}<span v-if="dataset.doi"> · {{ displayDoi(dataset.doi) }}</span>
+              </span>
+            </span>
+            <span class="shrink-0 text-right">
+              <span class="block text-[9px] font-bold uppercase tracking-[0.1em] text-gray-400"
+                >S-index</span
+              >
+              <span class="mt-0.5 block text-[16px] font-extrabold tabular-nums text-emerald-600">
+                {{ dataset.sIndex.toLocaleString() }}
+              </span>
+            </span>
+            <ChevronRight
+              class="mt-2 h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-500"
+              aria-hidden="true"
+            />
+          </RouterLink>
+        </div>
+        <p class="mt-3 text-[10px] leading-relaxed text-gray-400">
+          Selected for recognizability and variety across fields, formats, and research uses.
+        </p>
+      </section>
+    </template>
 
-    <p class="mt-5 text-center text-[10px] text-gray-400">
-      This page visualizes potential future features and should not be interpreted as live global rankings.
-    </p>
+    <section v-else class="relative isolate border-y border-gray-200/80 py-16 text-center">
+      <div class="bg-grid-fade-center absolute inset-0 -z-10" aria-hidden="true" />
+      <div
+        class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-50 text-amber-600"
+      >
+        <Construction class="h-7 w-7" aria-hidden="true" />
+      </div>
+      <p class="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-amber-600">
+        Under construction
+      </p>
+      <h2 class="mt-2 text-xl font-bold text-gray-900">{{ constructionCopy.title }}</h2>
+      <p class="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-gray-500">
+        {{ constructionCopy.description }}
+      </p>
+    </section>
   </SearchPageLayout>
 </template>

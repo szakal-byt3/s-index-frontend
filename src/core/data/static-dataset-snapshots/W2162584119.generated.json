@@ -1,0 +1,1610 @@
+{
+  "workId": "W2162584119",
+  "generatedAt": "2026-07-17T04:15:28.406856+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2011,
+  "citedByCount": 2675,
+  "researchers": [
+    {
+      "openalex_id": "A5071787091",
+      "orcid": "0000-0002-5591-6206",
+      "display_name": "Bradley J. Cardinale",
+      "raw_author_name": "Bradley J. Cardinale",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000370285",
+      "orcid": "0000-0001-8595-6391",
+      "display_name": "J. Emmett Duffy",
+      "raw_author_name": "J. Emmett Duffy",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059590788",
+      "orcid": "0000-0001-6075-8081",
+      "display_name": "Andrew Gonzalez",
+      "raw_author_name": "Andrew Gonzalez",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091456239",
+      "orcid": "0000-0003-0919-086X",
+      "display_name": "David U. Hooper",
+      "raw_author_name": "David U. Hooper",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030508515",
+      "orcid": "0000-0002-4580-3697",
+      "display_name": "Charles Perrings",
+      "raw_author_name": "Charles Perrings",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010559976",
+      "orcid": "0000-0003-1126-280X",
+      "display_name": "Patrick Venail",
+      "raw_author_name": "Patrick Venail",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038755717",
+      "orcid": "0000-0003-4561-0163",
+      "display_name": "Anita Narwani",
+      "raw_author_name": "Anita Narwani",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018062208",
+      "orcid": "0000-0001-8965-5211",
+      "display_name": "Georgina M. Mace",
+      "raw_author_name": "Georgina M. Mace",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023335715",
+      "orcid": "0000-0001-6395-7676",
+      "display_name": "David Tilman",
+      "raw_author_name": "David Tilman",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038398105",
+      "orcid": "0000-0002-0476-7335",
+      "display_name": "David A. Wardle",
+      "raw_author_name": "David A. Wardle",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053948203",
+      "orcid": "0000-0001-7265-0289",
+      "display_name": "Ann P. Kinzig",
+      "raw_author_name": "Ann P. Kinzig",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009013374",
+      "orcid": "0000-0003-1443-1111",
+      "display_name": "Gretchen C. Daily",
+      "raw_author_name": "Gretchen C. Daily",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015141521",
+      "orcid": "0000-0002-0122-495X",
+      "display_name": "Michel Loreau",
+      "raw_author_name": "Michel Loreau",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002341330",
+      "orcid": "0000-0001-6374-4726",
+      "display_name": "James B. Grace",
+      "raw_author_name": "James B. Grace",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5040768541",
+      "orcid": null,
+      "display_name": "Anne Larigauderie",
+      "raw_author_name": "Anne Larigauderie",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044284826",
+      "orcid": "0000-0003-4541-5595",
+      "display_name": "Diane S. Srivastava",
+      "raw_author_name": "Diane S. Srivastava",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033867997",
+      "orcid": "0000-0002-6569-2648",
+      "display_name": "Shahid Naeem",
+      "raw_author_name": "Shahid Naeem",
+      "source_works": [
+        {
+          "id": "W2169286869",
+          "doi": "https://doi.org/10.1038/nature11148",
+          "title": "Biodiversity loss and its impact on humanity",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047278242",
+      "orcid": "0000-0001-7361-0051",
+      "display_name": "Tim Newbold",
+      "raw_author_name": "Tim Newbold",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045080063",
+      "orcid": "0000-0003-4072-7469",
+      "display_name": "Lawrence N. Hudson",
+      "raw_author_name": "Lawrence N. Hudson",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088241493",
+      "orcid": "0000-0003-0565-6554",
+      "display_name": "Samantha L. L. Hill",
+      "raw_author_name": "Samantha L. L. Hill",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056990283",
+      "orcid": null,
+      "display_name": "Sara Contu",
+      "raw_author_name": "Sara Contu",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066456181",
+      "orcid": "0000-0002-9961-9369",
+      "display_name": "Igor Lysenko",
+      "raw_author_name": "Igor Lysenko",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016366256",
+      "orcid": "0000-0002-8208-736X",
+      "display_name": "Rebecca A. Senior",
+      "raw_author_name": "Rebecca A. Senior",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077306226",
+      "orcid": "0000-0001-8763-5997",
+      "display_name": "Luca Börger",
+      "raw_author_name": "Luca Börger",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012912146",
+      "orcid": "0000-0003-2722-1359",
+      "display_name": "Dominic J. Bennett",
+      "raw_author_name": "Dominic J. Bennett",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058632727",
+      "orcid": "0000-0002-9849-1500",
+      "display_name": "Argyrios Choimes",
+      "raw_author_name": "Argyrios Choimes",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038950786",
+      "orcid": "0000-0003-2564-4243",
+      "display_name": "Ben Collen",
+      "raw_author_name": "Ben Collen",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035403844",
+      "orcid": "0000-0003-1035-2117",
+      "display_name": "Julie Day",
+      "raw_author_name": "Julie Day",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5049065962",
+      "orcid": "0000-0002-5345-4917",
+      "display_name": "Adriana De Palma",
+      "raw_author_name": "Adriana De Palma",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008623763",
+      "orcid": "0000-0003-0012-4612",
+      "display_name": "Sandra Dı́az",
+      "raw_author_name": "Sandra Díaz",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044382436",
+      "orcid": "0000-0002-0038-146X",
+      "display_name": "Susy Echeverría‐Londoño",
+      "raw_author_name": "Susy Echeverria-Londoño",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067452347",
+      "orcid": "0000-0003-1615-7937",
+      "display_name": "Melanie J. Edgar",
+      "raw_author_name": "Melanie J. Edgar",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052686572",
+      "orcid": "0000-0001-9579-9772",
+      "display_name": "Anat Feldman",
+      "raw_author_name": "Anat Feldman",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053265239",
+      "orcid": null,
+      "display_name": "Morgan Garon",
+      "raw_author_name": "Morgan Garon",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085075363",
+      "orcid": "0000-0003-4167-2375",
+      "display_name": "Michelle L. K. Harrison",
+      "raw_author_name": "Michelle L. K. Harrison",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074968085",
+      "orcid": null,
+      "display_name": "Tamera I Alhusseini",
+      "raw_author_name": "Tamera Alhusseini",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076778909",
+      "orcid": "0000-0001-5843-220X",
+      "display_name": "Daniel J. Ingram",
+      "raw_author_name": "Daniel J. Ingram",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053433292",
+      "orcid": "0000-0002-6301-7112",
+      "display_name": "Yuval Itescu",
+      "raw_author_name": "Yuval Itescu",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044084123",
+      "orcid": "0000-0003-3620-3478",
+      "display_name": "Victoria Kemp",
+      "raw_author_name": "Victoria Kemp",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073434731",
+      "orcid": "0000-0002-0161-2469",
+      "display_name": "Lucinda Kirkpatrick",
+      "raw_author_name": "Lucinda Kirkpatrick",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089062129",
+      "orcid": "0000-0003-2318-1572",
+      "display_name": "David Correia",
+      "raw_author_name": "David Laginha Pinto Correia",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066699865",
+      "orcid": "0000-0003-4831-4212",
+      "display_name": "Callum D. Martin",
+      "raw_author_name": "Callum D. Martin",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050695236",
+      "orcid": "0000-0003-3839-6330",
+      "display_name": "Shai Meiri",
+      "raw_author_name": "Shai Meiri",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071091519",
+      "orcid": "0000-0002-4034-3441",
+      "display_name": "Maria Novosolov",
+      "raw_author_name": "Maria Novosolov",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5025795584",
+      "orcid": "0000-0003-2729-6377",
+      "display_name": "Yuan Pan",
+      "raw_author_name": "Yuan Pan",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057629846",
+      "orcid": "0000-0002-7435-5934",
+      "display_name": "Helen R. P. Phillips",
+      "raw_author_name": "Helen R. P. Phillips",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033972167",
+      "orcid": null,
+      "display_name": "Drew W. Purves",
+      "raw_author_name": "Drew W. Purves",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085664090",
+      "orcid": null,
+      "display_name": "Alexandra Robinson",
+      "raw_author_name": "Alexandra Robinson",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002615796",
+      "orcid": "0000-0002-4912-6742",
+      "display_name": "Jake Simpson",
+      "raw_author_name": "Jake Simpson",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079197379",
+      "orcid": "0000-0002-1542-3589",
+      "display_name": "Sean L. Tuck",
+      "raw_author_name": "Sean L. Tuck",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078994680",
+      "orcid": "0000-0002-6793-8613",
+      "display_name": "Hannah J. White",
+      "raw_author_name": "Hannah J. White",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046865122",
+      "orcid": "0000-0002-9001-0610",
+      "display_name": "Robert M. Ewers",
+      "raw_author_name": "Robert M. Ewers",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005103183",
+      "orcid": "0000-0002-2834-6367",
+      "display_name": "Jörn P. W. Scharlemann",
+      "raw_author_name": "Jörn P. W. Scharlemann",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061956568",
+      "orcid": "0000-0002-8609-6204",
+      "display_name": "Andy Purvis",
+      "raw_author_name": "Andy Purvis",
+      "source_works": [
+        {
+          "id": "W2130811469",
+          "doi": "https://doi.org/10.1038/nature14324",
+          "title": "Global effects of land use on local terrestrial biodiversity",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4278
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084752860",
+      "orcid": "0000-0002-6138-4701",
+      "display_name": "Natalia Pérez Harguindeguy",
+      "raw_author_name": "N. Pérez-Harguindeguy",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031885313",
+      "orcid": "0000-0002-7392-5157",
+      "display_name": "Pedro Jaureguiberry",
+      "raw_author_name": "P. Jaureguiberry",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050147648",
+      "orcid": "0000-0001-5151-3947",
+      "display_name": "M. Syndonia Bret‐Harte",
+      "raw_author_name": "M. S. Bret-Harte",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5056794385",
+      "orcid": "0000-0002-9100-0991",
+      "display_name": "Diego E. Gurvich",
+      "raw_author_name": "D. E. Gurvich",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074632744",
+      "orcid": "0000-0001-5111-2457",
+      "display_name": "Carlos Urcelay",
+      "raw_author_name": "C. Urcelay",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021315401",
+      "orcid": "0000-0002-7030-4056",
+      "display_name": "Erik J. Veneklaas",
+      "raw_author_name": "E. J. Veneklaas",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083499677",
+      "orcid": "0000-0002-9418-9486",
+      "display_name": "Peter M. Ray",
+      "raw_author_name": "P. Ray",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046549341",
+      "orcid": "0000-0002-8932-0144",
+      "display_name": "Lucas Enrico",
+      "raw_author_name": "L. Enrico",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082948789",
+      "orcid": null,
+      "display_name": "Arjen C. de Vos",
+      "raw_author_name": "A. C. de Vos",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077323678",
+      "orcid": "0000-0003-0826-2980",
+      "display_name": "Nina Buchmann",
+      "raw_author_name": "N. Buchmann",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071917363",
+      "orcid": "0000-0002-0646-2367",
+      "display_name": "Guillermo Funes",
+      "raw_author_name": "G. Funes",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060679085",
+      "orcid": "0000-0002-3767-0353",
+      "display_name": "Fabien Quétier",
+      "raw_author_name": "F. Quétier",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030244109",
+      "orcid": "0000-0003-3021-802X",
+      "display_name": "John Hodgson",
+      "raw_author_name": "J. G. Hodgson",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107195677",
+      "orcid": null,
+      "display_name": "K. Thompson",
+      "raw_author_name": "K. Thompson",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057385473",
+      "orcid": null,
+      "display_name": "Huw D. Morgan",
+      "raw_author_name": "H. D. Morgan",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076480275",
+      "orcid": "0000-0002-8738-2659",
+      "display_name": "Hans ter Steege",
+      "raw_author_name": "H. ter Steege",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053031318",
+      "orcid": "0000-0001-7040-1924",
+      "display_name": "Marcel G. A. van der Heijden",
+      "raw_author_name": "M. G. A. van der Heijden",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5106424709",
+      "orcid": null,
+      "display_name": "B. Blonder",
+      "raw_author_name": "B. Blonder",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083154887",
+      "orcid": "0000-0003-4714-3183",
+      "display_name": "María V. Vaieretti",
+      "raw_author_name": "M. V. Vaieretti",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036259866",
+      "orcid": "0000-0002-5420-6843",
+      "display_name": "Georgina Conti",
+      "raw_author_name": "G. Conti",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018977438",
+      "orcid": "0000-0002-2384-675X",
+      "display_name": "A. Carla Staver",
+      "raw_author_name": "A. C. Staver",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045664263",
+      "orcid": null,
+      "display_name": "Sâmia Aquino",
+      "raw_author_name": "S. Aquino",
+      "source_works": [
+        {
+          "id": "W2101020813",
+          "doi": "https://doi.org/10.1071/bt12225",
+          "title": "New handbook for standardised measurement of plant functional traits worldwide",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 4173
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067441977",
+      "orcid": null,
+      "display_name": "Sandra Díaz",
+      "raw_author_name": "Sandra Díaz",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004631615",
+      "orcid": "0000-0002-2346-1585",
+      "display_name": "Johannes H. C. Cornelissen",
+      "raw_author_name": "Johannes H. C. Cornelissen",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090549112",
+      "orcid": "0000-0003-0153-1105",
+      "display_name": "Stéphane Dray",
+      "raw_author_name": "Stéphane Dray",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062175799",
+      "orcid": "0000-0002-8792-8113",
+      "display_name": "John Dickie",
+      "raw_author_name": "John Dickie",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041645147",
+      "orcid": "0000-0003-2781-1500",
+      "display_name": "Andrew N. Gillison",
+      "raw_author_name": "Andrew N. Gillison",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110917852",
+      "orcid": null,
+      "display_name": "Serge N. Sheremetev",
+      "raw_author_name": "Serge N. Sheremet’ev",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019437011",
+      "orcid": "0000-0002-8106-5310",
+      "display_name": "Hervé Jactel",
+      "raw_author_name": "Hervé Jactel",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060779360",
+      "orcid": "0000-0001-7322-8581",
+      "display_name": "Christopher Baraloto",
+      "raw_author_name": "Christopher Baraloto",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058908888",
+      "orcid": "0000-0002-3793-0733",
+      "display_name": "Bruno Enrico Leone Cerabolini",
+      "raw_author_name": "Bruno Cerabolini",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055253438",
+      "orcid": "0000-0003-1182-987X",
+      "display_name": "Simon Pierce",
+      "raw_author_name": "Simon Pierce",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035901430",
+      "orcid": "0000-0002-7786-1728",
+      "display_name": "Julia Joswig",
+      "raw_author_name": "Julia S. Joswig",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087797100",
+      "orcid": null,
+      "display_name": "Angela Günther",
+      "raw_author_name": "Angela Günther",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019859474",
+      "orcid": null,
+      "display_name": "Valeria Falczuk",
+      "raw_author_name": "Valeria Falczuk",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028283344",
+      "orcid": "0000-0003-2371-4172",
+      "display_name": "Nadja Rüger",
+      "raw_author_name": "Nadja Rüger",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058817731",
+      "orcid": "0000-0003-1940-1755",
+      "display_name": "Lucas D. Gorné",
+      "raw_author_name": "Lucas D. Gorné",
+      "source_works": [
+        {
+          "id": "W2218052335",
+          "doi": "https://doi.org/10.1038/nature16489",
+          "title": "The global spectrum of plant form and function",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 3347
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058371561",
+      "orcid": "0000-0002-2968-3023",
+      "display_name": "David M. Lawrence",
+      "raw_author_name": "David M. Lawrence",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008248483",
+      "orcid": "0000-0003-3260-9227",
+      "display_name": "Rosie A. Fisher",
+      "raw_author_name": "Rosie A. Fisher",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076394811",
+      "orcid": "0000-0002-3367-0065",
+      "display_name": "Charles D. Koven",
+      "raw_author_name": "Charles D. Koven",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084717570",
+      "orcid": "0000-0002-0057-9900",
+      "display_name": "Keith W. Oleson",
+      "raw_author_name": "Keith W. Oleson",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024091770",
+      "orcid": "0000-0002-2923-1203",
+      "display_name": "Sean Swenson",
+      "raw_author_name": "Sean C. Swenson",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113672411",
+      "orcid": "0000-0003-0830-6437",
+      "display_name": "Gordon B. Bonan",
+      "raw_author_name": "Gordon Bonan",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002534118",
+      "orcid": "0000-0002-7367-3981",
+      "display_name": "Nathan Collier",
+      "raw_author_name": "Nathan Collier",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050367858",
+      "orcid": null,
+      "display_name": "Bardan Ghimire",
+      "raw_author_name": "Bardan Ghimire",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033744242",
+      "orcid": "0000-0001-9047-5031",
+      "display_name": "Leo van Kampenhout",
+      "raw_author_name": "Leo van Kampenhout",
+      "source_works": [
+        {
+          "id": "W2981104727",
+          "doi": "https://doi.org/10.1029/2018ms001583",
+          "title": "The Community Land Model Version 5: Description of New Features, Benchmarking, and Impact of Forcing Uncertainty",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 2142
+        }
+      ]
+    }
+  ]
+}

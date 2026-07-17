@@ -1,0 +1,1610 @@
+{
+  "workId": "W2168909179",
+  "generatedAt": "2026-07-17T04:15:14.817924+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2001,
+  "citedByCount": 24646,
+  "researchers": [
+    {
+      "openalex_id": "A5029419214",
+      "orcid": "0000-0003-1182-629X",
+      "display_name": "Daehwan Kim",
+      "raw_author_name": "Daehwan Kim",
+      "source_works": [
+        {
+          "id": "W2964849163",
+          "doi": "https://doi.org/10.1038/s41587-019-0201-4",
+          "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 15931
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006480282",
+      "orcid": "0000-0003-0588-6595",
+      "display_name": "Joseph M. Paggi",
+      "raw_author_name": "Joseph M. Paggi",
+      "source_works": [
+        {
+          "id": "W2964849163",
+          "doi": "https://doi.org/10.1038/s41587-019-0201-4",
+          "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 15931
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091197585",
+      "orcid": "0000-0003-2262-8555",
+      "display_name": "Chanhee Park",
+      "raw_author_name": "Chanhee Park",
+      "source_works": [
+        {
+          "id": "W2964849163",
+          "doi": "https://doi.org/10.1038/s41587-019-0201-4",
+          "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 15931
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035846786",
+      "orcid": "0000-0003-3329-2567",
+      "display_name": "Christopher Bennett",
+      "raw_author_name": "Christopher Bennett",
+      "source_works": [
+        {
+          "id": "W2964849163",
+          "doi": "https://doi.org/10.1038/s41587-019-0201-4",
+          "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 15931
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010384159",
+      "orcid": "0000-0002-8859-7432",
+      "display_name": "Steven L. Salzberg",
+      "raw_author_name": "Steven L. Salzberg",
+      "source_works": [
+        {
+          "id": "W2964849163",
+          "doi": "https://doi.org/10.1038/s41587-019-0201-4",
+          "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 15931
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051548622",
+      "orcid": "0000-0003-0491-3790",
+      "display_name": "Benjamin P. Lewis",
+      "raw_author_name": "Benjamin P. Lewis",
+      "source_works": [
+        {
+          "id": "W2083381199",
+          "doi": "https://doi.org/10.1016/j.cell.2004.12.035",
+          "title": "Conserved Seed Pairing, Often Flanked by Adenosines, Indicates that Thousands of Human Genes are MicroRNA Targets",
+          "type": "article",
+          "publication_year": 2005,
+          "cited_by_count": 11979
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087589263",
+      "orcid": "0000-0002-3872-2856",
+      "display_name": "David P. Bartel",
+      "raw_author_name": "David P. Bartel",
+      "source_works": [
+        {
+          "id": "W2083381199",
+          "doi": "https://doi.org/10.1016/j.cell.2004.12.035",
+          "title": "Conserved Seed Pairing, Often Flanked by Adenosines, Indicates that Thousands of Human Genes are MicroRNA Targets",
+          "type": "article",
+          "publication_year": 2005,
+          "cited_by_count": 11979
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026680047",
+      "orcid": null,
+      "display_name": "Charles W. Sugnet",
+      "raw_author_name": "Charles W. Sugnet",
+      "source_works": [
+        {
+          "id": "W2128016314",
+          "doi": "https://doi.org/10.1101/gr.229102",
+          "title": "The Human Genome Browser at UCSC",
+          "type": "preprint",
+          "publication_year": 2002,
+          "cited_by_count": 10965
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031288407",
+      "orcid": "0000-0002-5864-5093",
+      "display_name": "Krishna M. Roskin",
+      "raw_author_name": "Krishna M. Roskin",
+      "source_works": [
+        {
+          "id": "W2128016314",
+          "doi": "https://doi.org/10.1101/gr.229102",
+          "title": "The Human Genome Browser at UCSC",
+          "type": "preprint",
+          "publication_year": 2002,
+          "cited_by_count": 10965
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030490173",
+      "orcid": null,
+      "display_name": "Tom H. Pringle",
+      "raw_author_name": "Tom H. Pringle",
+      "source_works": [
+        {
+          "id": "W2128016314",
+          "doi": "https://doi.org/10.1101/gr.229102",
+          "title": "The Human Genome Browser at UCSC",
+          "type": "preprint",
+          "publication_year": 2002,
+          "cited_by_count": 10965
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005777750",
+      "orcid": "0000-0003-0027-1647",
+      "display_name": "Alan M. Zahler",
+      "raw_author_name": "Alan M. Zahler",
+      "source_works": [
+        {
+          "id": "W2128016314",
+          "doi": "https://doi.org/10.1101/gr.229102",
+          "title": "The Human Genome Browser at UCSC",
+          "type": "preprint",
+          "publication_year": 2002,
+          "cited_by_count": 10965
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5066254315",
+      "orcid": null,
+      "display_name": "A Haussler",
+      "raw_author_name": "and David Haussler",
+      "source_works": [
+        {
+          "id": "W2128016314",
+          "doi": "https://doi.org/10.1101/gr.229102",
+          "title": "The Human Genome Browser at UCSC",
+          "type": "preprint",
+          "publication_year": 2002,
+          "cited_by_count": 10965
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001128672",
+      "orcid": "0000-0001-5350-3056",
+      "display_name": "Daniel R. Zerbino",
+      "raw_author_name": "Daniel R. Zerbino",
+      "source_works": [
+        {
+          "id": "W2160969485",
+          "doi": "https://doi.org/10.1101/gr.074492.107",
+          "title": "Velvet: Algorithms for de novo short read assembly using de Bruijn graphs",
+          "type": "preprint",
+          "publication_year": 2008,
+          "cited_by_count": 9742
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073342778",
+      "orcid": "0000-0002-5087-9151",
+      "display_name": "Gerard Manning",
+      "raw_author_name": "G. Manning",
+      "source_works": [
+        {
+          "id": "W2030205108",
+          "doi": "https://doi.org/10.1126/science.1075762",
+          "title": "The Protein Kinase Complement of the Human Genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 8161
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109605741",
+      "orcid": null,
+      "display_name": "D B Whyte",
+      "raw_author_name": "D. B. Whyte",
+      "source_works": [
+        {
+          "id": "W2030205108",
+          "doi": "https://doi.org/10.1126/science.1075762",
+          "title": "The Protein Kinase Complement of the Human Genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 8161
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029382289",
+      "orcid": null,
+      "display_name": "Robert A. Martinez",
+      "raw_author_name": "R. Martinez",
+      "source_works": [
+        {
+          "id": "W2030205108",
+          "doi": "https://doi.org/10.1126/science.1075762",
+          "title": "The Protein Kinase Complement of the Human Genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 8161
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010612497",
+      "orcid": "0000-0002-7691-6993",
+      "display_name": "Tony Hunter",
+      "raw_author_name": "T. Hunter",
+      "source_works": [
+        {
+          "id": "W2030205108",
+          "doi": "https://doi.org/10.1126/science.1075762",
+          "title": "The Protein Kinase Complement of the Human Genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 8161
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011611524",
+      "orcid": null,
+      "display_name": "Sucha Sudarsanam",
+      "raw_author_name": "S. Sudarsanam",
+      "source_works": [
+        {
+          "id": "W2030205108",
+          "doi": "https://doi.org/10.1126/science.1075762",
+          "title": "The Protein Kinase Complement of the Human Genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 8161
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007985109",
+      "orcid": "0000-0001-8338-0253",
+      "display_name": "Kerstin Lindblad‐Toh",
+      "raw_author_name": "Kimberly D. Delehaunty",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024668108",
+      "orcid": "0000-0001-7793-589X",
+      "display_name": "Josep F. Abril",
+      "raw_author_name": "Robert S. Fulton",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033246609",
+      "orcid": "0000-0002-4165-9990",
+      "display_name": "Pankaj Agarwal",
+      "raw_author_name": "Tina A. Graves",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110256031",
+      "orcid": null,
+      "display_name": "Rachel Ainscough",
+      "raw_author_name": "Elaine R. Mardis",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112368224",
+      "orcid": null,
+      "display_name": "Marina Alexandersson",
+      "raw_author_name": "John D. McPherson",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089253680",
+      "orcid": null,
+      "display_name": "Peter An",
+      "raw_author_name": "Tracie L. Miner",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085581810",
+      "orcid": "0000-0001-8907-5823",
+      "display_name": "Stylianos E. Antonarakis",
+      "raw_author_name": "William E. Nash",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077203499",
+      "orcid": "0000-0002-4733-2649",
+      "display_name": "Robert Baertsch",
+      "raw_author_name": "Michael N. Nhan",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032082400",
+      "orcid": null,
+      "display_name": "J. Bailey",
+      "raw_author_name": "Kymberlie H. Pepin",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108092264",
+      "orcid": null,
+      "display_name": "K. F. Barlow",
+      "raw_author_name": "Craig S. Pohl",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111991137",
+      "orcid": null,
+      "display_name": "E. Berry",
+      "raw_author_name": "Brian Schultz",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103978507",
+      "orcid": null,
+      "display_name": "Toby Bloom",
+      "raw_author_name": "Evanne Trevaskis",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076380993",
+      "orcid": null,
+      "display_name": "Marc Botcherby",
+      "raw_author_name": "Michael C. Wendl",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047221200",
+      "orcid": "0000-0002-4143-8194",
+      "display_name": "Nicolas Bray",
+      "raw_author_name": "Richard K. Wilson",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010345611",
+      "orcid": "0000-0002-8689-0299",
+      "display_name": "Michael R. Brent",
+      "raw_author_name": "Shiaw-Pyng Yang",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108427252",
+      "orcid": null,
+      "display_name": "S.D.M. Brown",
+      "raw_author_name": "Eric Berry",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028990206",
+      "orcid": "0000-0001-9433-210X",
+      "display_name": "Carol J. Bult",
+      "raw_author_name": "Bruce Birren",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072739848",
+      "orcid": "0000-0002-1323-8611",
+      "display_name": "Jonathan A. Butler",
+      "raw_author_name": "Daniel G. Brown",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111677252",
+      "orcid": null,
+      "display_name": "R. Duncan Campbell",
+      "raw_author_name": "Jonathan Butler",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5072131150",
+      "orcid": "0000-0001-7202-7243",
+      "display_name": "Piero Carninci",
+      "raw_author_name": "Mark Daly",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089163693",
+      "orcid": "0000-0001-5694-7947",
+      "display_name": "Simon Cawley",
+      "raw_author_name": "Robert David",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015561999",
+      "orcid": "0000-0001-5605-9886",
+      "display_name": "Francesca Chiaromonte",
+      "raw_author_name": "Justin Deri",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108111718",
+      "orcid": null,
+      "display_name": "Olivier Couronne",
+      "raw_author_name": "Cristyn Kells",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013280530",
+      "orcid": "0000-0003-0570-4106",
+      "display_name": "James Cuff",
+      "raw_author_name": "Andrew Kirby",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076850804",
+      "orcid": null,
+      "display_name": "Val Curwen",
+      "raw_author_name": "Edward J. Kulbokas III",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048527577",
+      "orcid": null,
+      "display_name": "Tim Cutts",
+      "raw_author_name": "Eric S. Lander",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104118863",
+      "orcid": null,
+      "display_name": "Mark Daly",
+      "raw_author_name": "Tom Landers",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113690831",
+      "orcid": null,
+      "display_name": "Robert David",
+      "raw_author_name": "J. P. Leger",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020900654",
+      "orcid": null,
+      "display_name": "J. Davies",
+      "raw_author_name": "Rosie Levine",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088861893",
+      "orcid": null,
+      "display_name": "Kimberly D. Delehaunty",
+      "raw_author_name": "Kerstin Lindblad-Toh",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077381150",
+      "orcid": null,
+      "display_name": "Justin Deri",
+      "raw_author_name": "Evan Mauceli",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084258150",
+      "orcid": "0000-0002-9302-6490",
+      "display_name": "Emmanouil T. Dermitzakis",
+      "raw_author_name": "John H. Mayer",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032698492",
+      "orcid": "0000-0003-1498-9254",
+      "display_name": "Colin N. Dewey",
+      "raw_author_name": "Megan McCarthy",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034222857",
+      "orcid": "0000-0003-0492-5855",
+      "display_name": "Nicholas J. Dickens",
+      "raw_author_name": "Jim Meldrim",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054009720",
+      "orcid": "0000-0002-0430-0989",
+      "display_name": "Mark Diekhans",
+      "raw_author_name": "Jill P. Mesirov",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109242593",
+      "orcid": null,
+      "display_name": "Sheila Dodge",
+      "raw_author_name": "Robert Nicol",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107834893",
+      "orcid": null,
+      "display_name": "Inna Dubchak",
+      "raw_author_name": "Chad Nusbaum",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109976433",
+      "orcid": null,
+      "display_name": "Diane M. Dunn",
+      "raw_author_name": "Steven Seaman",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081017740",
+      "orcid": "0000-0003-1065-019X",
+      "display_name": "Laura Elnitski",
+      "raw_author_name": "Andrew Sheridan",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081245556",
+      "orcid": "0000-0001-6855-5481",
+      "display_name": "Richard D. Emes",
+      "raw_author_name": "Jonathan B. Singer",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060061222",
+      "orcid": null,
+      "display_name": "Pallavi Eswara",
+      "raw_author_name": "Ralph Santos",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061877048",
+      "orcid": "0000-0003-0793-6218",
+      "display_name": "Eduardo Eyras",
+      "raw_author_name": "Brian Spencer",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111732313",
+      "orcid": null,
+      "display_name": "Ginger Fewell",
+      "raw_author_name": "Jade P. Vinson",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006816272",
+      "orcid": "0000-0002-3897-7955",
+      "display_name": "Paul Flicek",
+      "raw_author_name": "Claire M. Wade",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103570053",
+      "orcid": null,
+      "display_name": "Karen Foley",
+      "raw_author_name": "Jamey Wierzbowski",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068836840",
+      "orcid": "0000-0003-2241-5314",
+      "display_name": "Wayne N. Frankel",
+      "raw_author_name": "Dudley Wyman",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007279155",
+      "orcid": "0000-0001-8060-5955",
+      "display_name": "Gustavo Glusman",
+      "raw_author_name": "Alistair G. Rust",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021065126",
+      "orcid": null,
+      "display_name": "Sante Gnerre",
+      "raw_author_name": "Guy Slater",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5020967139",
+      "orcid": "0000-0001-8486-2211",
+      "display_name": "Nick Goldman",
+      "raw_author_name": "Arne Stabenau",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033212290",
+      "orcid": null,
+      "display_name": "Leo Goodstadt",
+      "raw_author_name": "Abel Ureta-Vidal",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111966261",
+      "orcid": null,
+      "display_name": "Tina Graves",
+      "raw_author_name": "Rachel Ainscough",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5107244756",
+      "orcid": "0000-0002-2974-3823",
+      "display_name": "Eric D. Green",
+      "raw_author_name": "John Attwood",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067701434",
+      "orcid": "0000-0002-5738-4477",
+      "display_name": "Roderic Guigó",
+      "raw_author_name": "Karen Barlow",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5014328256",
+      "orcid": "0000-0003-4084-7516",
+      "display_name": "Ross C. Hardison",
+      "raw_author_name": "John Burton",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032097008",
+      "orcid": "0000-0002-0561-2802",
+      "display_name": "Yoshihide Hayashizaki",
+      "raw_author_name": "Christopher Clee",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085660035",
+      "orcid": "0000-0001-8250-5675",
+      "display_name": "Wratko Hlavina",
+      "raw_author_name": "Val Curwen",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030157668",
+      "orcid": "0000-0002-4274-8741",
+      "display_name": "Timothy R. Holzer",
+      "raw_author_name": "Tim Cutts",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5109242594",
+      "orcid": null,
+      "display_name": "Fan Hsu",
+      "raw_author_name": "Joy Davies",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022293600",
+      "orcid": null,
+      "display_name": "Axin Hua",
+      "raw_author_name": "Eduardo Eyras",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070906741",
+      "orcid": "0000-0001-6526-0688",
+      "display_name": "Ian J. Jackson",
+      "raw_author_name": "Tim Hubbard",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018052682",
+      "orcid": "0000-0001-8739-568X",
+      "display_name": "David B. Jaffe",
+      "raw_author_name": "Adrienne Hunt",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111965987",
+      "orcid": null,
+      "display_name": "Ann Joy",
+      "raw_author_name": "Christine Lloyd",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112780768",
+      "orcid": null,
+      "display_name": "Michael Kamal",
+      "raw_author_name": "Lucy Matthews",
+      "source_works": [
+        {
+          "id": "W2151464048",
+          "doi": "https://doi.org/10.1038/nature01262",
+          "title": "Initial sequencing and comparative analysis of the mouse genome",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 7281
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104687419",
+      "orcid": null,
+      "display_name": "Nuala A. O’Leary",
+      "raw_author_name": "Nuala A. O'Leary",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030087313",
+      "orcid": "0000-0002-2650-2426",
+      "display_name": "Matt W. Wright",
+      "raw_author_name": "Mathew W. Wright",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033521210",
+      "orcid": "0000-0002-2249-975X",
+      "display_name": "J. Rodney Brister",
+      "raw_author_name": "J. Rodney Brister",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048363065",
+      "orcid": null,
+      "display_name": "Stacy Ciufo",
+      "raw_author_name": "Stacy Ciufo",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070767193",
+      "orcid": null,
+      "display_name": "Diana Haddad",
+      "raw_author_name": "Diana Haddad",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108538551",
+      "orcid": null,
+      "display_name": "Rich McVeigh",
+      "raw_author_name": "Rich McVeigh",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111730583",
+      "orcid": null,
+      "display_name": "Bhanu Rajput",
+      "raw_author_name": "Bhanu Rajput",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003319402",
+      "orcid": "0000-0002-0264-0955",
+      "display_name": "Barbara Robbertse",
+      "raw_author_name": "Barbara Robbertse",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089471435",
+      "orcid": null,
+      "display_name": "Brian Smith-White",
+      "raw_author_name": "Brian Smith-White",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063066850",
+      "orcid": null,
+      "display_name": "Danso Ako-adjei",
+      "raw_author_name": "Danso Ako-Adjei",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091293459",
+      "orcid": null,
+      "display_name": "Alexander Astashyn",
+      "raw_author_name": "Alexander Astashyn",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035982392",
+      "orcid": null,
+      "display_name": "Azat Badretdin",
+      "raw_author_name": "Azat Badretdin",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075882065",
+      "orcid": "0000-0002-9922-9723",
+      "display_name": "Yīmíng Bào",
+      "raw_author_name": "Yiming Bao",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026976726",
+      "orcid": null,
+      "display_name": "Olga Blinkova",
+      "raw_author_name": "Olga Blinkova",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021878924",
+      "orcid": "0000-0002-4980-7150",
+      "display_name": "Vyacheslav Brover",
+      "raw_author_name": "Vyacheslav Brover",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000089880",
+      "orcid": null,
+      "display_name": "Vyacheslav Chetvernin",
+      "raw_author_name": "Vyacheslav Chetvernin",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005572584",
+      "orcid": null,
+      "display_name": "Jinna Choi",
+      "raw_author_name": "Jinna Choi",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033523704",
+      "orcid": "0000-0001-7691-4835",
+      "display_name": "Eric Cox",
+      "raw_author_name": "Eric Cox",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082483529",
+      "orcid": null,
+      "display_name": "Olga Ermolaeva",
+      "raw_author_name": "Olga Ermolaeva",
+      "source_works": [
+        {
+          "id": "W2173732482",
+          "doi": "https://doi.org/10.1093/nar/gkv1189",
+          "title": "Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 7139
+        }
+      ]
+    }
+  ]
+}

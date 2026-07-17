@@ -1,0 +1,1610 @@
+{
+  "workId": "W1981213426",
+  "generatedAt": "2026-07-17T04:15:24.382404+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2013,
+  "citedByCount": 11685,
+  "researchers": [
+    {
+      "openalex_id": "A5083192483",
+      "orcid": "0000-0002-5548-2436",
+      "display_name": "Noel Gorelick",
+      "raw_author_name": "Noel Gorelick",
+      "source_works": [
+        {
+          "id": "W2725897987",
+          "doi": "https://doi.org/10.1016/j.rse.2017.06.031",
+          "title": "Google Earth Engine: Planetary-scale geospatial analysis for everyone",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14243
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012200510",
+      "orcid": null,
+      "display_name": "Mike Dixon",
+      "raw_author_name": "Mike Dixon",
+      "source_works": [
+        {
+          "id": "W2725897987",
+          "doi": "https://doi.org/10.1016/j.rse.2017.06.031",
+          "title": "Google Earth Engine: Planetary-scale geospatial analysis for everyone",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14243
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054452183",
+      "orcid": null,
+      "display_name": "Simon Ilyushchenko",
+      "raw_author_name": "Simon Ilyushchenko",
+      "source_works": [
+        {
+          "id": "W2725897987",
+          "doi": "https://doi.org/10.1016/j.rse.2017.06.031",
+          "title": "Google Earth Engine: Planetary-scale geospatial analysis for everyone",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14243
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076156560",
+      "orcid": "0000-0002-2527-7466",
+      "display_name": "Joseph Poore",
+      "raw_author_name": "J. Poore",
+      "source_works": [
+        {
+          "id": "W2806569362",
+          "doi": "https://doi.org/10.1126/science.aaq0216",
+          "title": "Reducing food’s environmental impacts through producers and consumers",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 5838
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019774066",
+      "orcid": "0000-0001-8249-1170",
+      "display_name": "Thomas Nemecek",
+      "raw_author_name": "T. Nemecek",
+      "source_works": [
+        {
+          "id": "W2806569362",
+          "doi": "https://doi.org/10.1126/science.aaq0216",
+          "title": "Reducing food’s environmental impacts through producers and consumers",
+          "type": "article",
+          "publication_year": 2018,
+          "cited_by_count": 5838
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071721504",
+      "orcid": "0000-0001-5736-1112",
+      "display_name": "Markus Reichstein",
+      "raw_author_name": "Markus Reichstein",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039052506",
+      "orcid": "0000-0003-1683-2138",
+      "display_name": "Gustau Camps‐Valls",
+      "raw_author_name": "Gustau Camps-Valls",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046873331",
+      "orcid": "0000-0003-3795-0475",
+      "display_name": "Björn Stevens",
+      "raw_author_name": "Bjorn Stevens",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088518218",
+      "orcid": "0000-0002-7588-1004",
+      "display_name": "Martin Jung",
+      "raw_author_name": "Martin Jung",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024934744",
+      "orcid": "0000-0002-3193-3300",
+      "display_name": "Joachim Denzler",
+      "raw_author_name": "Joachim Denzler",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048012435",
+      "orcid": "0000-0003-0465-1436",
+      "display_name": "Nuno Carvalhais",
+      "raw_author_name": "Nuno Carvalhais",
+      "source_works": [
+        {
+          "id": "W2913323966",
+          "doi": "https://doi.org/10.1038/s41586-019-0912-1",
+          "title": "Deep learning and process understanding for data-driven Earth system science",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5175
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079864508",
+      "orcid": "0000-0002-1591-9322",
+      "display_name": "Nick M. Haddad",
+      "raw_author_name": "Nick M. Haddad",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004745772",
+      "orcid": "0000-0002-3857-2165",
+      "display_name": "Lars A. Brudvig",
+      "raw_author_name": "Lars A. Brudvig",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052699478",
+      "orcid": "0000-0001-5238-4331",
+      "display_name": "Jean Clobert",
+      "raw_author_name": "Jean Clobert",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071979623",
+      "orcid": "0000-0001-7716-3359",
+      "display_name": "Kendi F. Davies",
+      "raw_author_name": "Kendi F. Davies",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059590788",
+      "orcid": "0000-0001-6075-8081",
+      "display_name": "Andrew Gonzalez",
+      "raw_author_name": "Andrew Gonzalez",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036099998",
+      "orcid": "0000-0002-6685-547X",
+      "display_name": "Robert D. Holt",
+      "raw_author_name": "Robert D. Holt",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009393780",
+      "orcid": "0000-0002-5771-8588",
+      "display_name": "Thomas Ε. Lovejoy",
+      "raw_author_name": "Thomas E. Lovejoy",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087069366",
+      "orcid": "0000-0003-4717-9637",
+      "display_name": "Joe Sexton",
+      "raw_author_name": "Joseph O. Sexton",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108460433",
+      "orcid": null,
+      "display_name": "Mike P. Austin",
+      "raw_author_name": "Mike P. Austin",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084650902",
+      "orcid": "0000-0002-7205-7247",
+      "display_name": "Cathy D. Collins",
+      "raw_author_name": "Cathy D. Collins",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015278233",
+      "orcid": null,
+      "display_name": "William M. Cook",
+      "raw_author_name": "William M. Cook",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035936428",
+      "orcid": "0000-0001-7435-0669",
+      "display_name": "Ellen I. Damschen",
+      "raw_author_name": "Ellen I. Damschen",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046865122",
+      "orcid": "0000-0002-9001-0610",
+      "display_name": "Robert M. Ewers",
+      "raw_author_name": "Robert M. Ewers",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044012688",
+      "orcid": "0000-0003-3514-0946",
+      "display_name": "Bryan L. Foster",
+      "raw_author_name": "Bryan L. Foster",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087890138",
+      "orcid": "0000-0003-2198-0637",
+      "display_name": "Clinton N. Jenkins",
+      "raw_author_name": "Clinton N. Jenkins",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068922252",
+      "orcid": "0000-0002-6870-9767",
+      "display_name": "Andrew J. King",
+      "raw_author_name": "Andrew J. King",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010968442",
+      "orcid": "0000-0003-4430-9408",
+      "display_name": "William F. Laurance",
+      "raw_author_name": "William F. Laurance",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060729265",
+      "orcid": "0000-0002-8929-5487",
+      "display_name": "Douglas J. Levey",
+      "raw_author_name": "Douglas J. Levey",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023114688",
+      "orcid": "0000-0001-9398-6988",
+      "display_name": "Chris Margules",
+      "raw_author_name": "Chris R. Margules",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102879646",
+      "orcid": "0000-0001-8488-9641",
+      "display_name": "Anthony Nicholls",
+      "raw_author_name": "A. O. Nicholls",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042606635",
+      "orcid": "0000-0003-0768-7389",
+      "display_name": "John L. Orrock",
+      "raw_author_name": "John L. Orrock",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086789440",
+      "orcid": "0000-0002-6475-7016",
+      "display_name": "Dan‐Xia Song",
+      "raw_author_name": "Dan-Xia Song",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5111747827",
+      "orcid": null,
+      "display_name": "John Townshend",
+      "raw_author_name": "John R. Townshend",
+      "source_works": [
+        {
+          "id": "W2127597920",
+          "doi": "https://doi.org/10.1126/sciadv.1500052",
+          "title": "Habitat fragmentation and its lasting impact on Earth’s ecosystems",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 4608
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011456288",
+      "orcid": "0000-0001-8947-6176",
+      "display_name": "Jie Yang",
+      "raw_author_name": "Jie Yang",
+      "source_works": [
+        {
+          "id": "W3188524028",
+          "doi": "https://doi.org/10.5194/essd-13-3907-2021",
+          "title": "The 30 m annual land cover dataset and its dynamics in China from 1990 to 2019",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 3320
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100705727",
+      "orcid": "0000-0001-8015-1295",
+      "display_name": "Xin Huang",
+      "raw_author_name": "Xin Huang",
+      "source_works": [
+        {
+          "id": "W3188524028",
+          "doi": "https://doi.org/10.5194/essd-13-3907-2021",
+          "title": "The 30 m annual land cover dataset and its dynamics in China from 1990 to 2019",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 3320
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5017261520",
+      "orcid": "0000-0001-9161-868X",
+      "display_name": "Sarah Whitmee",
+      "raw_author_name": "Sarah Whitmee",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080652975",
+      "orcid": "0000-0002-8053-4605",
+      "display_name": "Andy Haines",
+      "raw_author_name": "Andy Haines",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015210998",
+      "orcid": "0000-0003-0665-9124",
+      "display_name": "Chris Beyrer",
+      "raw_author_name": "Chris Beyrer",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079731020",
+      "orcid": "0000-0002-4225-248X",
+      "display_name": "Frederick Boltz",
+      "raw_author_name": "Frederick Boltz",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029854418",
+      "orcid": "0000-0003-0354-6810",
+      "display_name": "Anthony Capon",
+      "raw_author_name": "Anthony G Capon",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5104666891",
+      "orcid": "0000-0003-3102-1560",
+      "display_name": "Braulio Ferreira de Souza Dias",
+      "raw_author_name": "Braulio Ferreira de Souza Dias",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078245614",
+      "orcid": "0000-0002-1309-4697",
+      "display_name": "Alex Ezeh",
+      "raw_author_name": "Alex Ezeh",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5022831485",
+      "orcid": "0000-0001-7079-3534",
+      "display_name": "Howard Frumkin",
+      "raw_author_name": "Howard Frumkin",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059264917",
+      "orcid": "0000-0003-1513-3765",
+      "display_name": "Peng Gong",
+      "raw_author_name": "Peng Gong",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5108500547",
+      "orcid": null,
+      "display_name": "Peter Head",
+      "raw_author_name": "Peter Head",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082599575",
+      "orcid": "0000-0003-1792-5408",
+      "display_name": "Richard Horton",
+      "raw_author_name": "Richard Horton",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018062208",
+      "orcid": "0000-0001-8965-5211",
+      "display_name": "Georgina M. Mace",
+      "raw_author_name": "Georgina M Mace",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059195585",
+      "orcid": "0000-0002-2416-2309",
+      "display_name": "Robert Marten",
+      "raw_author_name": "Robert Marten",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031280274",
+      "orcid": "0000-0002-5808-2454",
+      "display_name": "Samuel S. Myers",
+      "raw_author_name": "Samuel S Myers",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051455916",
+      "orcid": null,
+      "display_name": "Sania Nishtar",
+      "raw_author_name": "Sania Nishtar",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112170397",
+      "orcid": null,
+      "display_name": "Steven A. Osofsky",
+      "raw_author_name": "Steven A Osofsky",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063396680",
+      "orcid": "0000-0003-2021-5511",
+      "display_name": "Subhrendu K. Pattanayak",
+      "raw_author_name": "Subhrendu K Pattanayak",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054773564",
+      "orcid": "0000-0003-0034-3241",
+      "display_name": "Montira J. Pongsiri",
+      "raw_author_name": "Montira J Pongsiri",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102745467",
+      "orcid": "0000-0001-9429-6946",
+      "display_name": "Cristina Romanelli",
+      "raw_author_name": "Cristina Romanelli",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029589901",
+      "orcid": "0000-0002-7779-8079",
+      "display_name": "Agnès Soucat",
+      "raw_author_name": "Agnes Soucat",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5113668879",
+      "orcid": null,
+      "display_name": "Jeanette Vega",
+      "raw_author_name": "Jeanette Vega",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041574919",
+      "orcid": "0000-0001-5667-6446",
+      "display_name": "Derek Yach",
+      "raw_author_name": "Derek Yach",
+      "source_works": [
+        {
+          "id": "W2175751433",
+          "doi": "https://doi.org/10.1016/s0140-6736(15)60901-1",
+          "title": "Safeguarding human health in the Anthropocene epoch: report of The Rockefeller Foundation–Lancet Commission on planetary health",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 2881
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061303696",
+      "orcid": "0000-0002-4767-5115",
+      "display_name": "Pasquale Borrelli",
+      "raw_author_name": "Pasquale Borrelli",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031423508",
+      "orcid": "0000-0001-7290-4867",
+      "display_name": "David A. Robinson",
+      "raw_author_name": "David A. Robinson",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001647396",
+      "orcid": null,
+      "display_name": "Larissa R. Fleischer",
+      "raw_author_name": "Larissa R. Fleischer",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030490595",
+      "orcid": "0000-0002-8947-352X",
+      "display_name": "Emanuele Lugato",
+      "raw_author_name": "Emanuele Lugato",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5087812681",
+      "orcid": "0000-0001-7452-9271",
+      "display_name": "Cristiano Ballabio",
+      "raw_author_name": "Cristiano Ballabio",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019454666",
+      "orcid": "0000-0001-9295-9806",
+      "display_name": "Christine Alewell",
+      "raw_author_name": "Christine Alewell",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011035686",
+      "orcid": "0000-0003-4623-6249",
+      "display_name": "Katrin Meusburger",
+      "raw_author_name": "Katrin Meusburger",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5082869677",
+      "orcid": null,
+      "display_name": "Sirio Modugno",
+      "raw_author_name": "Sirio Modugno",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015767080",
+      "orcid": "0000-0001-5644-9104",
+      "display_name": "Brigitta Schütt",
+      "raw_author_name": "Brigitta Schütt",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026828927",
+      "orcid": "0000-0003-3020-3119",
+      "display_name": "Vito Ferro",
+      "raw_author_name": "Vito Ferro",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004932812",
+      "orcid": "0000-0003-3575-549X",
+      "display_name": "Vincenzo Bagarello",
+      "raw_author_name": "Vincenzo Bagarello",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045899310",
+      "orcid": "0000-0002-4938-9438",
+      "display_name": "Kristof Van Oost",
+      "raw_author_name": "Kristof Van Oost",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083657465",
+      "orcid": "0000-0002-4176-3878",
+      "display_name": "Luca Montanarella",
+      "raw_author_name": "Luca Montanarella",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051845196",
+      "orcid": "0000-0003-1484-2738",
+      "display_name": "Panos Panagos",
+      "raw_author_name": "Panos Panagos",
+      "source_works": [
+        {
+          "id": "W2772366318",
+          "doi": "https://doi.org/10.1038/s41467-017-02142-7",
+          "title": "An assessment of the global impact of 21st century land use change on soil erosion",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 2693
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000012464",
+      "orcid": "0000-0001-5235-5194",
+      "display_name": "Zaichun Zhu",
+      "raw_author_name": "Zaichun Zhu",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000033522",
+      "orcid": "0000-0001-8057-2292",
+      "display_name": "Shilong Piao",
+      "raw_author_name": "Shilong Piao",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080879027",
+      "orcid": "0000-0002-0234-6393",
+      "display_name": "Ranga B. Myneni",
+      "raw_author_name": "Ranga B. Myneni",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079616465",
+      "orcid": "0000-0002-1092-1562",
+      "display_name": "Mengtian Huang",
+      "raw_author_name": "Mengtian Huang",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058603045",
+      "orcid": "0000-0001-6851-2756",
+      "display_name": "Zhenzhong Zeng",
+      "raw_author_name": "Zhenzhong Zeng",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070378593",
+      "orcid": "0000-0001-8560-4943",
+      "display_name": "Philippe Ciais",
+      "raw_author_name": "Philippe Ciais",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063621337",
+      "orcid": "0000-0003-1821-8561",
+      "display_name": "Stephen Sitch",
+      "raw_author_name": "Stephen Sitch",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006387896",
+      "orcid": "0000-0003-3309-4739",
+      "display_name": "Pierre Friedlingstein",
+      "raw_author_name": "Pierre Friedlingstein",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061518589",
+      "orcid": "0000-0001-6616-0822",
+      "display_name": "Almut Arneth",
+      "raw_author_name": "Almut Arneth",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112656951",
+      "orcid": "0000-0002-4007-1546",
+      "display_name": "Chunxiang Cao",
+      "raw_author_name": "Chunxiang Cao",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060624662",
+      "orcid": "0000-0002-5298-9573",
+      "display_name": "Lei Cheng",
+      "raw_author_name": "Lei Cheng",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088787051",
+      "orcid": "0000-0001-8814-804X",
+      "display_name": "Etsushi Kato",
+      "raw_author_name": "Etsushi Kato",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076394811",
+      "orcid": "0000-0002-3367-0065",
+      "display_name": "Charles D. Koven",
+      "raw_author_name": "Charles Koven",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100387855",
+      "orcid": "0000-0003-2997-6368",
+      "display_name": "Yue Li",
+      "raw_author_name": "Yue Li",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044401413",
+      "orcid": "0000-0002-1428-3529",
+      "display_name": "Xu Lian",
+      "raw_author_name": "Xu Lian",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007844563",
+      "orcid": "0000-0002-9664-303X",
+      "display_name": "Yongwen Liu",
+      "raw_author_name": "Yongwen Liu",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039227078",
+      "orcid": "0000-0003-2819-7178",
+      "display_name": "Ronggao Liu",
+      "raw_author_name": "Ronggao Liu",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053539657",
+      "orcid": "0000-0002-2050-7373",
+      "display_name": "Jiafu Mao",
+      "raw_author_name": "Jiafu Mao",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5078753250",
+      "orcid": "0000-0002-2307-2715",
+      "display_name": "Yaozhong Pan",
+      "raw_author_name": "Yaozhong Pan",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001436451",
+      "orcid": "0000-0001-5098-726X",
+      "display_name": "Shushi Peng",
+      "raw_author_name": "Shushi Peng",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016893899",
+      "orcid": "0000-0002-7215-0150",
+      "display_name": "Josep Peñuelas",
+      "raw_author_name": "Josep Peñuelas",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065467022",
+      "orcid": "0000-0002-9493-8600",
+      "display_name": "Benjamin Poulter",
+      "raw_author_name": "Benjamin Poulter",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5069912221",
+      "orcid": "0000-0002-6242-7371",
+      "display_name": "Thomas A. M. Pugh",
+      "raw_author_name": "Thomas A. M. Pugh",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052938731",
+      "orcid": "0000-0003-2697-9096",
+      "display_name": "Benjamin D. Stocker",
+      "raw_author_name": "Benjamin D. Stocker",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034519074",
+      "orcid": "0000-0002-9197-6417",
+      "display_name": "Nicolas Viovy",
+      "raw_author_name": "Nicolas Viovy",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100743067",
+      "orcid": "0000-0003-0818-9816",
+      "display_name": "Xuhui Wang",
+      "raw_author_name": "Xuhui Wang",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057492548",
+      "orcid": "0000-0002-4614-6203",
+      "display_name": "Ying‐Ping Wang",
+      "raw_author_name": "Yingping Wang",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063976189",
+      "orcid": "0000-0001-8245-6762",
+      "display_name": "Zhiqiang Xiao",
+      "raw_author_name": "Zhiqiang Xiao",
+      "source_works": [
+        {
+          "id": "W2336426693",
+          "doi": "https://doi.org/10.1038/nclimate3004",
+          "title": "Greening of the Earth and its drivers",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 2692
+        }
+      ]
+    }
+  ]
+}

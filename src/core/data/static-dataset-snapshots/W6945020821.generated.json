@@ -1,0 +1,1610 @@
+{
+  "workId": "W6945020821",
+  "generatedAt": "2026-07-17T04:15:19.096577+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 2018,
+  "citedByCount": 2417,
+  "researchers": [
+    {
+      "openalex_id": "A5049740980",
+      "orcid": "0000-0002-5997-290X",
+      "display_name": "Joaquín Muñoz‐Sabater",
+      "raw_author_name": "Joaquín Muñoz-Sabater",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5063509872",
+      "orcid": "0000-0002-0643-2643",
+      "display_name": "Emanuel Dutra",
+      "raw_author_name": "Emanuel Dutra",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007859855",
+      "orcid": "0000-0002-7495-7273",
+      "display_name": "Anna Agustí‐Panareda",
+      "raw_author_name": "Anna Agustí-Panareda",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5047193088",
+      "orcid": "0000-0003-1095-2702",
+      "display_name": "Clément Albergel",
+      "raw_author_name": "Clément Albergel",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029736802",
+      "orcid": "0000-0002-6564-1699",
+      "display_name": "Gabriele Arduini",
+      "raw_author_name": "Gabriele Arduini",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021304034",
+      "orcid": "0000-0002-1745-3634",
+      "display_name": "Gianpaolo Balsamo",
+      "raw_author_name": "Gianpaolo Balsamo",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034754862",
+      "orcid": "0000-0001-8646-8701",
+      "display_name": "Souhail Boussetta",
+      "raw_author_name": "Souhail Boussetta",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039170598",
+      "orcid": "0000-0003-4393-931X",
+      "display_name": "Margarita Choulga",
+      "raw_author_name": "Margarita Choulga",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043988411",
+      "orcid": "0000-0002-0992-3667",
+      "display_name": "Shaun Harrigan",
+      "raw_author_name": "Shaun Harrigan",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051170302",
+      "orcid": "0000-0001-5330-7071",
+      "display_name": "Hans Hersbach",
+      "raw_author_name": "Hans Hersbach",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5036096971",
+      "orcid": "0000-0002-7368-7953",
+      "display_name": "Brecht Martens",
+      "raw_author_name": "Brecht Martens",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030207043",
+      "orcid": "0000-0001-6186-5751",
+      "display_name": "Diego G. Miralles",
+      "raw_author_name": "Diego G. Miralles",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032528806",
+      "orcid": "0000-0002-1169-3098",
+      "display_name": "María Piles",
+      "raw_author_name": "María Piles",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086199758",
+      "orcid": "0000-0003-3796-149X",
+      "display_name": "Nemesio Rodríguez-Fernández",
+      "raw_author_name": "Nemesio J. Rodríguez-Fernández",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051347440",
+      "orcid": "0000-0002-7998-0130",
+      "display_name": "Ervin Zsótér",
+      "raw_author_name": "Ervin Zsoter",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012030036",
+      "orcid": "0000-0002-1874-5380",
+      "display_name": "Carlo Buontempo",
+      "raw_author_name": "Carlo Buontempo",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019775443",
+      "orcid": "0000-0003-3214-5266",
+      "display_name": "Jean‐Noël Thépaut",
+      "raw_author_name": "Jean-Noël Thépaut",
+      "source_works": [
+        {
+          "id": "W3136179920",
+          "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+          "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 4766
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5079880401",
+      "orcid": "0000-0002-3650-3019",
+      "display_name": "Rachel H. White",
+      "raw_author_name": "Rachel H. White",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033020866",
+      "orcid": "0000-0001-6757-6846",
+      "display_name": "Sam Anderson",
+      "raw_author_name": "Sam Anderson",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010021407",
+      "orcid": "0000-0001-8191-4936",
+      "display_name": "James F. Booth",
+      "raw_author_name": "James F. Booth",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004135759",
+      "orcid": null,
+      "display_name": "Ginni Braich",
+      "raw_author_name": "Ginni Braich",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061489036",
+      "orcid": "0000-0002-2182-2519",
+      "display_name": "Christina Draeger",
+      "raw_author_name": "Christina Draeger",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086665959",
+      "orcid": null,
+      "display_name": "Cuiyi Fei",
+      "raw_author_name": "Cuiyi Fei",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032113172",
+      "orcid": "0000-0003-4099-943X",
+      "display_name": "Christopher D. G. Harley",
+      "raw_author_name": "Christopher D. G. Harley",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5038407278",
+      "orcid": "0000-0002-3329-184X",
+      "display_name": "Sarah B. Henderson",
+      "raw_author_name": "Sarah B. Henderson",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065403140",
+      "orcid": "0000-0002-1691-7513",
+      "display_name": "Matthias Jakob",
+      "raw_author_name": "Matthias Jakob",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051538025",
+      "orcid": "0000-0003-2010-8804",
+      "display_name": "Carie‐Ann Lau",
+      "raw_author_name": "Carie-Ann Lau",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065193565",
+      "orcid": "0000-0002-0790-9001",
+      "display_name": "Lualawi Mareshet Admasu",
+      "raw_author_name": "Lualawi Mareshet Admasu",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5058115797",
+      "orcid": "0000-0003-3278-4906",
+      "display_name": "Veeshan Narinesingh",
+      "raw_author_name": "Veeshan Narinesingh",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075957375",
+      "orcid": "0000-0002-7509-7973",
+      "display_name": "Christopher Rodell",
+      "raw_author_name": "Christopher Rodell",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010795322",
+      "orcid": "0009-0007-5373-0137",
+      "display_name": "Eliott Roocroft",
+      "raw_author_name": "Eliott Roocroft",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035731100",
+      "orcid": "0000-0001-6001-0081",
+      "display_name": "Kate R. Weinberger",
+      "raw_author_name": "Kate R. Weinberger",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5080090029",
+      "orcid": "0000-0002-2469-8728",
+      "display_name": "Greg L. West",
+      "raw_author_name": "Greg West",
+      "source_works": [
+        {
+          "id": "W4319733471",
+          "doi": "https://doi.org/10.1038/s41467-023-36289-3",
+          "title": "The unprecedented Pacific Northwest heatwave of June 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 408
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001436451",
+      "orcid": "0000-0001-5098-726X",
+      "display_name": "Shushi Peng",
+      "raw_author_name": "Shushi Peng",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5044839074",
+      "orcid": "0000-0002-0605-6430",
+      "display_name": "Xin Lin",
+      "raw_author_name": "Xin Lin",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073845462",
+      "orcid": "0000-0001-9485-7176",
+      "display_name": "Rona L. Thompson",
+      "raw_author_name": "Rona L. Thompson",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039190988",
+      "orcid": "0000-0003-2654-4615",
+      "display_name": "Yi Xi",
+      "raw_author_name": "Yi Xi",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5026653232",
+      "orcid": "0000-0002-7613-1985",
+      "display_name": "Gang Liu",
+      "raw_author_name": "Gang Liu",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039584931",
+      "orcid": "0000-0002-4826-5118",
+      "display_name": "Didier Hauglustaine",
+      "raw_author_name": "Didier Hauglustaine",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068339434",
+      "orcid": "0000-0001-6327-6950",
+      "display_name": "Xin Lan",
+      "raw_author_name": "Xin Lan",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065467022",
+      "orcid": "0000-0002-9493-8600",
+      "display_name": "Benjamin Poulter",
+      "raw_author_name": "Benjamin Poulter",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010404199",
+      "orcid": "0000-0003-1157-1186",
+      "display_name": "Michel Ramonet",
+      "raw_author_name": "Michel Ramonet",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5028035645",
+      "orcid": "0000-0003-3983-2931",
+      "display_name": "Marielle Saunois",
+      "raw_author_name": "Marielle Saunois",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000212634",
+      "orcid": "0000-0003-4750-4997",
+      "display_name": "Yi Yin",
+      "raw_author_name": "Yi Yin",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100390189",
+      "orcid": "0000-0003-0899-1139",
+      "display_name": "Zhen Zhang",
+      "raw_author_name": "Zhen Zhang",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090656265",
+      "orcid": "0000-0001-8344-3445",
+      "display_name": "Bo Zheng",
+      "raw_author_name": "Bo Zheng",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070378593",
+      "orcid": "0000-0001-8560-4943",
+      "display_name": "Philippe Ciais",
+      "raw_author_name": "Philippe Ciais",
+      "source_works": [
+        {
+          "id": "W4311664742",
+          "doi": "https://doi.org/10.1038/s41586-022-05447-w",
+          "title": "Wetland emission and atmospheric sink changes explain methane growth in 2020",
+          "type": "article",
+          "publication_year": 2022,
+          "cited_by_count": 303
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059129945",
+      "orcid": "0000-0002-0471-4663",
+      "display_name": "Piyush Jain",
+      "raw_author_name": "Piyush Jain",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016236536",
+      "orcid": "0000-0003-0318-9446",
+      "display_name": "Quinn E. Barber",
+      "raw_author_name": "Quinn E. Barber",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061360209",
+      "orcid": "0000-0003-1633-3582",
+      "display_name": "Stephen Taylor",
+      "raw_author_name": "Stephen W. Taylor",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003731369",
+      "orcid": "0000-0002-4562-3645",
+      "display_name": "Ellen Whitman",
+      "raw_author_name": "Ellen Whitman",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000050193",
+      "orcid": null,
+      "display_name": "Dante Castellanos Acuna",
+      "raw_author_name": "Dante Castellanos Acuna",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060831880",
+      "orcid": "0000-0001-6181-8509",
+      "display_name": "Yan Boulanger",
+      "raw_author_name": "Yan Boulanger",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077744855",
+      "orcid": "0000-0002-4984-4023",
+      "display_name": "Raphaël D. Chavardès",
+      "raw_author_name": "Raphaël D. Chavardès",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5029367647",
+      "orcid": "0000-0002-3764-1149",
+      "display_name": "Jack Chen",
+      "raw_author_name": "Jack Chen",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067732241",
+      "orcid": null,
+      "display_name": "Peter Englefield",
+      "raw_author_name": "Peter Englefield",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5015643899",
+      "orcid": "0000-0002-9970-5363",
+      "display_name": "Mike Flannigan",
+      "raw_author_name": "Mike Flannigan",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046669769",
+      "orcid": "0000-0003-0436-7486",
+      "display_name": "Martin P. Girardin",
+      "raw_author_name": "Martin P. Girardin",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006263633",
+      "orcid": "0000-0002-7742-7120",
+      "display_name": "Chelene C. Hanes",
+      "raw_author_name": "Chelene C. Hanes",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000020864",
+      "orcid": null,
+      "display_name": "John M. Little",
+      "raw_author_name": "John Little",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5030655623",
+      "orcid": "0000-0001-5868-3519",
+      "display_name": "Kimberly Morrison",
+      "raw_author_name": "Kimberly Morrison",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081837071",
+      "orcid": "0000-0002-3559-3606",
+      "display_name": "Rob Skakun",
+      "raw_author_name": "Rob S. Skakun",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5062143936",
+      "orcid": "0000-0003-4937-8875",
+      "display_name": "Dan K. Thompson",
+      "raw_author_name": "Dan K. Thompson",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101738720",
+      "orcid": "0000-0001-9873-9767",
+      "display_name": "Xianli Wang",
+      "raw_author_name": "Xianli Wang",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077331100",
+      "orcid": "0000-0002-8158-7434",
+      "display_name": "Marc‐André Parisien",
+      "raw_author_name": "Marc-André Parisien",
+      "source_works": [
+        {
+          "id": "W4401728510",
+          "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+          "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+          "type": "article",
+          "publication_year": 2024,
+          "cited_by_count": 269
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5068433075",
+      "orcid": "0000-0001-6071-1857",
+      "display_name": "Luke Gregor",
+      "raw_author_name": "Luke Gregor",
+      "source_works": [
+        {
+          "id": "W3093725627",
+          "doi": "https://doi.org/10.5194/essd-13-777-2021",
+          "title": "OceanSODA-ETHZ: a global gridded data set of the surface ocean carbonate system for seasonal to decadal studies of ocean acidification",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 262
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033288125",
+      "orcid": "0000-0002-2085-2310",
+      "display_name": "Nicolas Gruber",
+      "raw_author_name": "Nicolas Gruber",
+      "source_works": [
+        {
+          "id": "W3093725627",
+          "doi": "https://doi.org/10.5194/essd-13-777-2021",
+          "title": "OceanSODA-ETHZ: a global gridded data set of the surface ocean carbonate system for seasonal to decadal studies of ocean acidification",
+          "type": "article",
+          "publication_year": 2021,
+          "cited_by_count": 262
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077053716",
+      "orcid": "0000-0001-9059-4292",
+      "display_name": "Jordis S. Tradowsky",
+      "raw_author_name": "Jordis S. Tradowsky",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041971680",
+      "orcid": "0000-0002-9414-3058",
+      "display_name": "Sjoukje Philip",
+      "raw_author_name": "Sjoukje Y. Philip",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055160504",
+      "orcid": "0000-0002-3289-3312",
+      "display_name": "Frank Kreienkamp",
+      "raw_author_name": "Frank Kreienkamp",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002692686",
+      "orcid": "0000-0002-0418-9520",
+      "display_name": "Sarah Kew",
+      "raw_author_name": "Sarah F. Kew",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077748334",
+      "orcid": "0000-0001-5479-4430",
+      "display_name": "Philip Lorenz",
+      "raw_author_name": "Philip Lorenz",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081432859",
+      "orcid": "0000-0003-4714-4514",
+      "display_name": "Julie Arrighi",
+      "raw_author_name": "Julie Arrighi",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5064590526",
+      "orcid": null,
+      "display_name": "Thomas Bettmann",
+      "raw_author_name": "Thomas Bettmann",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053735719",
+      "orcid": "0000-0001-7456-3891",
+      "display_name": "Steven Caluwaerts",
+      "raw_author_name": "Steven Caluwaerts",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091679736",
+      "orcid": "0000-0001-7695-3754",
+      "display_name": "Steven Chan",
+      "raw_author_name": "Steven C. Chan",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061768262",
+      "orcid": "0000-0003-4458-8953",
+      "display_name": "Lesley De Cruz",
+      "raw_author_name": "Lesley De Cruz",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5073835354",
+      "orcid": "0000-0002-6124-1102",
+      "display_name": "Hylke de Vries",
+      "raw_author_name": "Hylke de Vries",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5013683957",
+      "orcid": null,
+      "display_name": "Norbert Demuth",
+      "raw_author_name": "Norbert Demuth",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048103724",
+      "orcid": null,
+      "display_name": "Andrew Ferrone",
+      "raw_author_name": "Andrew Ferrone",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061699874",
+      "orcid": "0000-0003-1931-6737",
+      "display_name": "Erich Fischer",
+      "raw_author_name": "Erich M. Fischer",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5061602805",
+      "orcid": "0000-0001-8848-3606",
+      "display_name": "Hayley J. Fowler",
+      "raw_author_name": "Hayley J. Fowler",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042710189",
+      "orcid": "0000-0002-4208-3444",
+      "display_name": "Klaus Goergen",
+      "raw_author_name": "Klaus Goergen",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000914374",
+      "orcid": "0000-0002-8521-1522",
+      "display_name": "Dorothy Heinrich",
+      "raw_author_name": "Dorothy Heinrich",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5092371128",
+      "orcid": null,
+      "display_name": "Yvonne Henrichs",
+      "raw_author_name": "Yvonne Henrichs",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001163980",
+      "orcid": "0000-0001-8819-8450",
+      "display_name": "Frank Kaspar",
+      "raw_author_name": "Frank Kaspar",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053519797",
+      "orcid": "0000-0002-1572-4867",
+      "display_name": "Geert Lenderink",
+      "raw_author_name": "Geert Lenderink",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110825539",
+      "orcid": null,
+      "display_name": "Enno Nilson",
+      "raw_author_name": "Enno Nilson",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5024426315",
+      "orcid": "0000-0001-8166-5917",
+      "display_name": "Friederike E. L. Otto",
+      "raw_author_name": "Friederike E. L. Otto",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053414787",
+      "orcid": "0000-0002-2493-7020",
+      "display_name": "Francesco Ragone",
+      "raw_author_name": "Francesco Ragone",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011579041",
+      "orcid": "0000-0001-9528-2917",
+      "display_name": "Sonia I. Seneviratne",
+      "raw_author_name": "Sonia I. Seneviratne",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051679222",
+      "orcid": "0000-0002-6064-9675",
+      "display_name": "Roop Singh",
+      "raw_author_name": "Roop K. Singh",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054450872",
+      "orcid": "0000-0002-3333-6331",
+      "display_name": "Amalie Skålevåg",
+      "raw_author_name": "Amalie Skålevåg",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5035784273",
+      "orcid": "0000-0003-2095-0567",
+      "display_name": "Piet Termonia",
+      "raw_author_name": "Piet Termonia",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003572117",
+      "orcid": "0000-0002-3737-3586",
+      "display_name": "Lisa Thalheimer",
+      "raw_author_name": "Lisa Thalheimer",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086635741",
+      "orcid": "0000-0003-0319-5627",
+      "display_name": "Maarten van Aalst",
+      "raw_author_name": "Maarten van Aalst",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5059205577",
+      "orcid": "0000-0002-4873-0710",
+      "display_name": "Joris Van den Bergh",
+      "raw_author_name": "Joris Van den Bergh",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5085007646",
+      "orcid": "0000-0001-7142-4693",
+      "display_name": "Hans Van de Vyver",
+      "raw_author_name": "Hans Van de Vyver",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5065411100",
+      "orcid": "0000-0002-1734-1042",
+      "display_name": "Stéphane Vannitsem",
+      "raw_author_name": "Stéphane Vannitsem",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012960431",
+      "orcid": "0000-0002-6898-9535",
+      "display_name": "Geert Jan van Oldenborgh",
+      "raw_author_name": "Geert Jan van Oldenborgh",
+      "source_works": [
+        {
+          "id": "W4382727095",
+          "doi": "https://doi.org/10.1007/s10584-023-03502-7",
+          "title": "Attribution of the heavy rainfall events leading to severe flooding in Western Europe during July 2021",
+          "type": "article",
+          "publication_year": 2023,
+          "cited_by_count": 231
+        }
+      ]
+    }
+  ]
+}

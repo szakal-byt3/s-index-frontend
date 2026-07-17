@@ -1,0 +1,1610 @@
+{
+  "workId": "W2112796928",
+  "generatedAt": "2026-07-17T04:15:29.178302+00:00",
+  "calculatedOn": "July 16, 2026",
+  "selection": "First 100 unique qualifying researchers encountered in the 100 most-cited citing works",
+  "publicationYear": 1998,
+  "citedByCount": 58568,
+  "researchers": [
+    {
+      "openalex_id": "A5108093963",
+      "orcid": null,
+      "display_name": "Geoffrey E. Hinton",
+      "raw_author_name": "Geoffrey Hinton",
+      "source_works": [
+        {
+          "id": "W2919115771",
+          "doi": "https://doi.org/10.1038/nature14539",
+          "title": "Deep learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 82394
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008904142",
+      "orcid": null,
+      "display_name": "Volodymyr Mnih",
+      "raw_author_name": "Volodymyr Mnih",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5090341705",
+      "orcid": null,
+      "display_name": "Koray Kavukcuoglu",
+      "raw_author_name": "Koray Kavukcuoglu",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091771290",
+      "orcid": "0000-0002-5197-2892",
+      "display_name": "David Silver",
+      "raw_author_name": "David Silver",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101742327",
+      "orcid": "0000-0001-9395-8223",
+      "display_name": "Andrei A. Rusu",
+      "raw_author_name": "Andrei A. Rusu",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060709021",
+      "orcid": null,
+      "display_name": "Joel Veness",
+      "raw_author_name": "Joel Veness",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001087292",
+      "orcid": "0000-0002-6096-0105",
+      "display_name": "Marc G. Bellemare",
+      "raw_author_name": "Marc G. Bellemare",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043473089",
+      "orcid": null,
+      "display_name": "Alex Graves",
+      "raw_author_name": "Alex Graves",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5041323275",
+      "orcid": "0000-0002-8465-5690",
+      "display_name": "Martin Riedmiller",
+      "raw_author_name": "Martin Riedmiller",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032865587",
+      "orcid": "0009-0005-7769-6266",
+      "display_name": "Andreas Fidjeland",
+      "raw_author_name": "Andreas K. Fidjeland",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016618355",
+      "orcid": null,
+      "display_name": "Georg Ostrovski",
+      "raw_author_name": "Georg Ostrovski",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050109164",
+      "orcid": "0000-0002-5043-2325",
+      "display_name": "Stig Petersen",
+      "raw_author_name": "Stig Petersen",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018388854",
+      "orcid": "0000-0003-1840-054X",
+      "display_name": "Charles Beattie",
+      "raw_author_name": "Charles Beattie",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5012250683",
+      "orcid": null,
+      "display_name": "Amir Sadik",
+      "raw_author_name": "Amir Sadik",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5021217383",
+      "orcid": null,
+      "display_name": "Ioannis Antonoglou",
+      "raw_author_name": "Ioannis Antonoglou",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048371195",
+      "orcid": null,
+      "display_name": "Helen King",
+      "raw_author_name": "Helen King",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048551460",
+      "orcid": "0000-0001-5995-5264",
+      "display_name": "Dharshan Kumaran",
+      "raw_author_name": "Dharshan Kumaran",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5053990531",
+      "orcid": null,
+      "display_name": "Daan Wierstra",
+      "raw_author_name": "Daan Wierstra",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5008987732",
+      "orcid": null,
+      "display_name": "Shane Legg",
+      "raw_author_name": "Shane Legg",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005349213",
+      "orcid": "0000-0003-2812-9917",
+      "display_name": "Demis Hassabis",
+      "raw_author_name": "Demis Hassabis",
+      "source_works": [
+        {
+          "id": "W2145339207",
+          "doi": "https://doi.org/10.1038/nature14236",
+          "title": "Human-level control through deep reinforcement learning",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 30268
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5032800189",
+      "orcid": null,
+      "display_name": "Sergey Ioffe",
+      "raw_author_name": "Ioffe, Sergey",
+      "source_works": [
+        {
+          "id": "W1836465849",
+          "doi": "https://doi.org/10.48550/arxiv.1502.03167",
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "type": "preprint",
+          "publication_year": 2015,
+          "cited_by_count": 24393
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002183320",
+      "orcid": "0000-0003-4295-1851",
+      "display_name": "Christian Szegedy",
+      "raw_author_name": "Szegedy, Christian",
+      "source_works": [
+        {
+          "id": "W1836465849",
+          "doi": "https://doi.org/10.48550/arxiv.1502.03167",
+          "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "type": "preprint",
+          "publication_year": 2015,
+          "cited_by_count": 24393
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103273466",
+      "orcid": "0000-0001-8564-374X",
+      "display_name": "Liang-Chieh Chen",
+      "raw_author_name": "Liang-Chieh Chen",
+      "source_works": [
+        {
+          "id": "W2412782625",
+          "doi": "https://doi.org/10.1109/tpami.2017.2699184",
+          "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 22241
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034294456",
+      "orcid": "0000-0002-1468-2976",
+      "display_name": "George Papandreou",
+      "raw_author_name": "George Papandreou",
+      "source_works": [
+        {
+          "id": "W2412782625",
+          "doi": "https://doi.org/10.1109/tpami.2017.2699184",
+          "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 22241
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5077035803",
+      "orcid": "0000-0002-2606-6476",
+      "display_name": "Iasonas Kokkinos",
+      "raw_author_name": "Iasonas Kokkinos",
+      "source_works": [
+        {
+          "id": "W2412782625",
+          "doi": "https://doi.org/10.1109/tpami.2017.2699184",
+          "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 22241
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002713363",
+      "orcid": "0000-0001-5196-7236",
+      "display_name": "Kevin Murphy",
+      "raw_author_name": "Kevin Murphy",
+      "source_works": [
+        {
+          "id": "W2412782625",
+          "doi": "https://doi.org/10.1109/tpami.2017.2699184",
+          "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 22241
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5086706224",
+      "orcid": "0000-0001-5207-9249",
+      "display_name": "Alan Yuille",
+      "raw_author_name": "Alan L. Yuille",
+      "source_works": [
+        {
+          "id": "W2412782625",
+          "doi": "https://doi.org/10.1109/tpami.2017.2699184",
+          "title": "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 22241
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071172037",
+      "orcid": null,
+      "display_name": "Jürgen Schmidhuber",
+      "raw_author_name": "Jürgen Schmidhuber",
+      "source_works": [
+        {
+          "id": "W2076063813",
+          "doi": "https://doi.org/10.1016/j.neunet.2014.09.003",
+          "title": "Deep learning in neural networks: An overview",
+          "type": "article",
+          "publication_year": 2014,
+          "cited_by_count": 18091
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5052435039",
+      "orcid": null,
+      "display_name": "Simon Osindero",
+      "raw_author_name": "Simon Osindero",
+      "source_works": [
+        {
+          "id": "W2136922672",
+          "doi": "https://doi.org/10.1162/neco.2006.18.7.1527",
+          "title": "A Fast Learning Algorithm for Deep Belief Nets",
+          "type": "article",
+          "publication_year": 2006,
+          "cited_by_count": 16441
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003271205",
+      "orcid": null,
+      "display_name": "Yee‐Whye Teh",
+      "raw_author_name": "Yee-Whye Teh",
+      "source_works": [
+        {
+          "id": "W2136922672",
+          "doi": "https://doi.org/10.1162/neco.2006.18.7.1527",
+          "title": "A Fast Learning Algorithm for Deep Belief Nets",
+          "type": "article",
+          "publication_year": 2006,
+          "cited_by_count": 16441
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055697525",
+      "orcid": "0000-0003-1554-1291",
+      "display_name": "Geert Litjens",
+      "raw_author_name": "Geert Litjens",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057937692",
+      "orcid": "0000-0001-5565-5029",
+      "display_name": "Thijs Kooi",
+      "raw_author_name": "Thijs Kooi",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5055531734",
+      "orcid": "0000-0002-6258-5687",
+      "display_name": "Babak Ehteshami Bejnordi",
+      "raw_author_name": "Babak Ehteshami Bejnordi",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083631804",
+      "orcid": "0000-0002-5447-4434",
+      "display_name": "Arnaud A. A. Setio",
+      "raw_author_name": "Arnaud Arindra Adiyoso Setio",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5002905948",
+      "orcid": "0000-0001-8327-9606",
+      "display_name": "Francesco Ciompi",
+      "raw_author_name": "Francesco Ciompi",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083441393",
+      "orcid": null,
+      "display_name": "Mohsen Ghafoorian",
+      "raw_author_name": "Mohsen Ghafoorian",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081003438",
+      "orcid": "0000-0001-7982-0754",
+      "display_name": "Jeroen van der Laak",
+      "raw_author_name": "Jeroen A.W.M. van der Laak",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5042982766",
+      "orcid": "0000-0003-2028-8972",
+      "display_name": "Bram van Ginneken",
+      "raw_author_name": "Bram van Ginneken",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5081715147",
+      "orcid": "0000-0001-9787-8319",
+      "display_name": "Clara I. Sá‎nchez",
+      "raw_author_name": "Clara I. Sánchez",
+      "source_works": [
+        {
+          "id": "W2592929672",
+          "doi": "https://doi.org/10.1016/j.media.2017.07.005",
+          "title": "A survey on deep learning in medical image analysis",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 14572
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5006446297",
+      "orcid": null,
+      "display_name": "Ilya Sutskever",
+      "raw_author_name": "Sutskever, Ilya",
+      "source_works": [
+        {
+          "id": "W2130942839",
+          "doi": "https://doi.org/10.48550/arxiv.1409.3215",
+          "title": "Sequence to Sequence Learning with Neural Networks",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 13360
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5003562101",
+      "orcid": "0000-0001-7848-7283",
+      "display_name": "Oriol Vinyals",
+      "raw_author_name": "Vinyals, Oriol",
+      "source_works": [
+        {
+          "id": "W2130942839",
+          "doi": "https://doi.org/10.48550/arxiv.1409.3215",
+          "title": "Sequence to Sequence Learning with Neural Networks",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 13360
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5088551093",
+      "orcid": "0000-0002-1087-2844",
+      "display_name": "Quoc V. Le",
+      "raw_author_name": "Le, Quoc V.",
+      "source_works": [
+        {
+          "id": "W2130942839",
+          "doi": "https://doi.org/10.48550/arxiv.1409.3215",
+          "title": "Sequence to Sequence Learning with Neural Networks",
+          "type": "preprint",
+          "publication_year": 2014,
+          "cited_by_count": 13360
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5112608251",
+      "orcid": "0000-0001-6223-0301",
+      "display_name": "Aaron Courville",
+      "raw_author_name": "A. Courville",
+      "source_works": [
+        {
+          "id": "W2163922914",
+          "doi": "https://doi.org/10.1109/tpami.2013.50",
+          "title": "Representation Learning: A Review and New Perspectives",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 13077
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050254224",
+      "orcid": "0000-0002-7598-1363",
+      "display_name": "P. M. Durai Raj Vincent",
+      "raw_author_name": "P. Vincent",
+      "source_works": [
+        {
+          "id": "W2163922914",
+          "doi": "https://doi.org/10.1109/tpami.2013.50",
+          "title": "Representation Learning: A Review and New Perspectives",
+          "type": "article",
+          "publication_year": 2013,
+          "cited_by_count": 13077
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5067483843",
+      "orcid": "0000-0002-6729-2189",
+      "display_name": "Xavier Glorot",
+      "raw_author_name": "Xavier Glorot",
+      "source_works": [
+        {
+          "id": "W1533861849",
+          "doi": null,
+          "title": "Understanding the difficulty of training deep feedforward neural networks",
+          "type": "article",
+          "publication_year": 2010,
+          "cited_by_count": 12694
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5051577117",
+      "orcid": "0000-0001-6253-6861",
+      "display_name": "Connor Shorten",
+      "raw_author_name": "Connor Shorten",
+      "source_works": [
+        {
+          "id": "W2954996726",
+          "doi": "https://doi.org/10.1186/s40537-019-0197-0",
+          "title": "A survey on Image Data Augmentation for Deep Learning",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 12583
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5089170562",
+      "orcid": null,
+      "display_name": "Taghi M. Khoshgoftaar",
+      "raw_author_name": "Taghi M. Khoshgoftaar",
+      "source_works": [
+        {
+          "id": "W2954996726",
+          "doi": "https://doi.org/10.1186/s40537-019-0197-0",
+          "title": "A survey on Image Data Augmentation for Deep Learning",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 12583
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5023845728",
+      "orcid": "0000-0003-2260-8079",
+      "display_name": "Chao Dong",
+      "raw_author_name": "Chao Dong",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005626854",
+      "orcid": "0000-0001-5345-1591",
+      "display_name": "Chen Change Loy",
+      "raw_author_name": "Chen Change Loy",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100700361",
+      "orcid": "0000-0001-7318-9658",
+      "display_name": "Kaiming He",
+      "raw_author_name": "Kaiming He",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5110380387",
+      "orcid": null,
+      "display_name": "Xiaoou Tang",
+      "raw_author_name": "Xiaoou Tang",
+      "source_works": [
+        {
+          "id": "W1885185971",
+          "doi": "https://doi.org/10.1109/tpami.2015.2439281",
+          "title": "Image Super-Resolution Using Deep Convolutional Networks",
+          "type": "article",
+          "publication_year": 2015,
+          "cited_by_count": 9911
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057264590",
+      "orcid": null,
+      "display_name": "James Bergstra",
+      "raw_author_name": "James Bergstra",
+      "source_works": [
+        {
+          "id": "W2097998348",
+          "doi": null,
+          "title": "Random search for hyper-parameter optimization",
+          "type": "article",
+          "publication_year": 2012,
+          "cited_by_count": 7939
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011937456",
+      "orcid": null,
+      "display_name": "Yaroslav Ganin",
+      "raw_author_name": "Yaroslav Ganin",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5084873226",
+      "orcid": null,
+      "display_name": "Evgeniya Ustinova",
+      "raw_author_name": "Evgeniya Ustinova",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039870537",
+      "orcid": null,
+      "display_name": "Hana Ajakan",
+      "raw_author_name": "Hana Ajakan",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045522301",
+      "orcid": "0000-0003-3998-9533",
+      "display_name": "Pascal Germain",
+      "raw_author_name": "Pascal Germain",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019862529",
+      "orcid": null,
+      "display_name": "Hugo Larochelle",
+      "raw_author_name": "Hugo Larochelle",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5054812796",
+      "orcid": "0000-0002-1937-2512",
+      "display_name": "François Laviolette",
+      "raw_author_name": "François Laviolette",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5034069136",
+      "orcid": "0000-0002-7078-7393",
+      "display_name": "Mario Marchand",
+      "raw_author_name": "Mario Marchand",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5083458209",
+      "orcid": "0000-0003-4118-710X",
+      "display_name": "Victor Lempitsky",
+      "raw_author_name": "Victor Lempitsky",
+      "source_works": [
+        {
+          "id": "W1731081199",
+          "doi": "https://doi.org/10.1007/978-3-319-58347-1_10",
+          "title": "Domain-Adversarial Training of Neural Networks",
+          "type": "book-chapter",
+          "publication_year": 2017,
+          "cited_by_count": 7610
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5103070090",
+      "orcid": "0000-0002-3442-5352",
+      "display_name": "Nitish Srivastava",
+      "raw_author_name": "Srivastava, Nitish",
+      "source_works": [
+        {
+          "id": "W1904365287",
+          "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+          "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+          "type": "preprint",
+          "publication_year": 2012,
+          "cited_by_count": 6658
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5031152245",
+      "orcid": null,
+      "display_name": "Alex Krizhevsky",
+      "raw_author_name": "Krizhevsky, Alex",
+      "source_works": [
+        {
+          "id": "W1904365287",
+          "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+          "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+          "type": "preprint",
+          "publication_year": 2012,
+          "cited_by_count": 6658
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5071983998",
+      "orcid": "0000-0002-3752-2756",
+      "display_name": "Ruslan Salakhutdinov",
+      "raw_author_name": "Salakhutdinov, Ruslan R.",
+      "source_works": [
+        {
+          "id": "W1904365287",
+          "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+          "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+          "type": "preprint",
+          "publication_year": 2012,
+          "cited_by_count": 6658
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5018609918",
+      "orcid": "0000-0002-0388-5217",
+      "display_name": "Serge Belongie",
+      "raw_author_name": "S. Belongie",
+      "source_works": [
+        {
+          "id": "W2057175746",
+          "doi": "https://doi.org/10.1109/34.993558",
+          "title": "Shape matching and object recognition using shape contexts",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 6330
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5001594573",
+      "orcid": "0000-0003-3695-1580",
+      "display_name": "Jitendra Malik",
+      "raw_author_name": "J. Malik",
+      "source_works": [
+        {
+          "id": "W2057175746",
+          "doi": "https://doi.org/10.1109/34.993558",
+          "title": "Shape matching and object recognition using shape contexts",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 6330
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5004886296",
+      "orcid": null,
+      "display_name": "Jan Puzicha",
+      "raw_author_name": "J. Puzicha",
+      "source_works": [
+        {
+          "id": "W2057175746",
+          "doi": "https://doi.org/10.1109/34.993558",
+          "title": "Shape matching and object recognition using shape contexts",
+          "type": "article",
+          "publication_year": 2002,
+          "cited_by_count": 6330
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5005119482",
+      "orcid": "0000-0002-3437-5084",
+      "display_name": "Jiuxiang Gu",
+      "raw_author_name": "Jiuxiang Gu",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100395198",
+      "orcid": "0009-0009-2054-4308",
+      "display_name": "Zhenhua Wang",
+      "raw_author_name": "Zhenhua Wang",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5076366439",
+      "orcid": "0000-0001-5099-8145",
+      "display_name": "Jason Kuen",
+      "raw_author_name": "Jason Kuen",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102967971",
+      "orcid": "0009-0007-1116-0447",
+      "display_name": "Lianyang Ma",
+      "raw_author_name": "Lianyang Ma",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5007818713",
+      "orcid": "0000-0002-1045-6437",
+      "display_name": "Amir Shahroudy",
+      "raw_author_name": "Amir Shahroudy",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5048015379",
+      "orcid": "0000-0001-5811-9950",
+      "display_name": "Bing Shuai",
+      "raw_author_name": "Bing Shuai",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5057382261",
+      "orcid": "0000-0003-3458-6567",
+      "display_name": "Ting Liu",
+      "raw_author_name": "Ting Liu",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100673283",
+      "orcid": "0000-0003-4437-5229",
+      "display_name": "Xingxing Wang",
+      "raw_author_name": "Xingxing Wang",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100367353",
+      "orcid": "0000-0002-1816-1457",
+      "display_name": "Gang Wang",
+      "raw_author_name": "Gang Wang",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100635804",
+      "orcid": "0000-0002-9444-3763",
+      "display_name": "Jianfei Cai",
+      "raw_author_name": "Jianfei Cai",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5000454484",
+      "orcid": "0000-0003-3951-7931",
+      "display_name": "Tsuhan Chen",
+      "raw_author_name": "Tsuhan Chen",
+      "source_works": [
+        {
+          "id": "W2962949934",
+          "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+          "title": "Recent advances in convolutional neural networks",
+          "type": "article",
+          "publication_year": 2017,
+          "cited_by_count": 6286
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5075846365",
+      "orcid": null,
+      "display_name": "Kashif Rasul",
+      "raw_author_name": "Rasul, Kashif",
+      "source_works": [
+        {
+          "id": "W2750384547",
+          "doi": "https://doi.org/10.48550/arxiv.1708.07747",
+          "title": "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms",
+          "type": "preprint",
+          "publication_year": 2017,
+          "cited_by_count": 6097
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5011375551",
+      "orcid": "0000-0003-4658-0381",
+      "display_name": "Roland Vollgraf",
+      "raw_author_name": "Vollgraf, Roland",
+      "source_works": [
+        {
+          "id": "W2750384547",
+          "doi": "https://doi.org/10.48550/arxiv.1708.07747",
+          "title": "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms",
+          "type": "preprint",
+          "publication_year": 2017,
+          "cited_by_count": 6097
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5033135596",
+      "orcid": null,
+      "display_name": "Hado van Hasselt",
+      "raw_author_name": "van Hasselt, Hado",
+      "source_works": [
+        {
+          "id": "W2746553466",
+          "doi": "https://doi.org/10.1609/aaai.v30i1.10295",
+          "title": "Deep Reinforcement Learning with Double Q-Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 6087
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5009305837",
+      "orcid": null,
+      "display_name": "Arthur Guez",
+      "raw_author_name": "Guez, Arthur",
+      "source_works": [
+        {
+          "id": "W2746553466",
+          "doi": "https://doi.org/10.1609/aaai.v30i1.10295",
+          "title": "Deep Reinforcement Learning with Double Q-Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 6087
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5050226865",
+      "orcid": null,
+      "display_name": "Hoo-Chang Shin",
+      "raw_author_name": "Hoo-Chang Shin",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5043710204",
+      "orcid": "0000-0002-3662-8743",
+      "display_name": "Holger R. Roth",
+      "raw_author_name": "Holger R. Roth",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039291107",
+      "orcid": "0000-0002-5488-8514",
+      "display_name": "Mingchen Gao",
+      "raw_author_name": "Mingchen Gao",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5045227579",
+      "orcid": "0000-0002-6799-9416",
+      "display_name": "Le Lü",
+      "raw_author_name": "Le Lu",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5039608149",
+      "orcid": "0000-0002-5728-6869",
+      "display_name": "Ziyue Xu",
+      "raw_author_name": "Ziyue Xu",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5091436776",
+      "orcid": null,
+      "display_name": "Isabella Nogues",
+      "raw_author_name": "Isabella Nogues",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100695406",
+      "orcid": "0000-0001-9157-9596",
+      "display_name": "Jianhua Yao",
+      "raw_author_name": "Jianhua Yao",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5074275355",
+      "orcid": "0000-0002-4754-9581",
+      "display_name": "Daniel J. Mollura",
+      "raw_author_name": "Daniel Mollura",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5016047550",
+      "orcid": "0000-0001-8081-7376",
+      "display_name": "Ronald M. Summers",
+      "raw_author_name": "Ronald M. Summers",
+      "source_works": [
+        {
+          "id": "W2253429366",
+          "doi": "https://doi.org/10.1109/tmi.2016.2528162",
+          "title": "Deep Convolutional Neural Networks for Computer-Aided Detection: CNN Architectures, Dataset Characteristics and Transfer Learning",
+          "type": "article",
+          "publication_year": 2016,
+          "cited_by_count": 5813
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100620306",
+      "orcid": "0000-0001-7701-234X",
+      "display_name": "Jie Zhou",
+      "raw_author_name": "Jie Zhou",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5102542015",
+      "orcid": "0000-0001-6385-8547",
+      "display_name": "Ganqu Cui",
+      "raw_author_name": "Ganqu Cui",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5010557815",
+      "orcid": null,
+      "display_name": "Shengding Hu",
+      "raw_author_name": "Shengding Hu",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5101584823",
+      "orcid": "0000-0003-2988-0083",
+      "display_name": "Zhengyan Zhang",
+      "raw_author_name": "Zhengyan Zhang",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5060417049",
+      "orcid": "0000-0001-7821-0030",
+      "display_name": "Cheng Yang",
+      "raw_author_name": "Cheng Yang",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100320723",
+      "orcid": "0000-0002-7709-2543",
+      "display_name": "Zhiyuan Liu",
+      "raw_author_name": "Zhiyuan Liu",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5100399603",
+      "orcid": "0000-0001-5095-6842",
+      "display_name": "Lifeng Wang",
+      "raw_author_name": "Lifeng Wang",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5070644871",
+      "orcid": "0000-0001-7022-0947",
+      "display_name": "Changcheng Li",
+      "raw_author_name": "Changcheng Li",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5046448314",
+      "orcid": "0000-0002-6011-6115",
+      "display_name": "Maosong Sun",
+      "raw_author_name": "Maosong Sun",
+      "source_works": [
+        {
+          "id": "W3152893301",
+          "doi": "https://doi.org/10.1016/j.aiopen.2021.01.001",
+          "title": "Graph neural networks: A review of methods and applications",
+          "type": "article",
+          "publication_year": 2020,
+          "cited_by_count": 5605
+        }
+      ]
+    },
+    {
+      "openalex_id": "A5019421696",
+      "orcid": "0000-0001-7361-9371",
+      "display_name": "Yong Yu",
+      "raw_author_name": "Yong Yu",
+      "source_works": [
+        {
+          "id": "W2944851425",
+          "doi": "https://doi.org/10.1162/neco_a_01199",
+          "title": "A Review of Recurrent Neural Networks: LSTM Cells and Network Architectures",
+          "type": "article",
+          "publication_year": 2019,
+          "cited_by_count": 5472
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1298 @@
+{
+  "sourceRowCount": 13716,
+  "rankingSize": 25,
+  "buckets": {
+    "All Domains": [
+      {
+        "openalexId": "A5015017214",
+        "name": "Nicholas DeVito",
+        "sIndex": 2346,
+        "hIndex": 26,
+        "citedByCount": 3806,
+        "numDatasets": 200,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5008237351",
+        "name": "Marco Mazzorana",
+        "sIndex": 378,
+        "hIndex": 18,
+        "citedByCount": 1221,
+        "numDatasets": 164,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5075858737",
+        "name": "J. C. A. Miller‐Jones",
+        "sIndex": 245,
+        "hIndex": 60,
+        "citedByCount": 13984,
+        "numDatasets": 6,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5019605788",
+        "name": "LT Tostanoski",
+        "sIndex": 237,
+        "hIndex": 1,
+        "citedByCount": 19,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5007445677",
+        "name": "Arkaitz Usubiaga‐Liaño",
+        "sIndex": 204,
+        "hIndex": 17,
+        "citedByCount": 2151,
+        "numDatasets": 5,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5089809445",
+        "name": "Maurizio Maugeri",
+        "sIndex": 192,
+        "hIndex": 53,
+        "citedByCount": 17092,
+        "numDatasets": 369,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5059443648",
+        "name": "Fabien Paulot",
+        "sIndex": 183,
+        "hIndex": 54,
+        "citedByCount": 13173,
+        "numDatasets": 10,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5010930368",
+        "name": "Ofentswe Lebogo",
+        "sIndex": 165,
+        "hIndex": 2,
+        "citedByCount": 25,
+        "numDatasets": 10,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5101791812",
+        "name": "Changhai Liu",
+        "sIndex": 161,
+        "hIndex": 42,
+        "citedByCount": 8198,
+        "numDatasets": 2,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5035264632",
+        "name": "Christopher Danek",
+        "sIndex": 161,
+        "hIndex": 9,
+        "citedByCount": 420,
+        "numDatasets": 6,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5089839220",
+        "name": "Aijun Ding",
+        "sIndex": 153,
+        "hIndex": 92,
+        "citedByCount": 31177,
+        "numDatasets": 15,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5000890981",
+        "name": "Daniel Bisgaard Steen-Jensen",
+        "sIndex": 153,
+        "hIndex": 5,
+        "citedByCount": 343,
+        "numDatasets": 7,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5067784030",
+        "name": "Lifen Jiang",
+        "sIndex": 137,
+        "hIndex": 41,
+        "citedByCount": 9573,
+        "numDatasets": 16,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5041679091",
+        "name": "Anne de Vernal",
+        "sIndex": 118,
+        "hIndex": 72,
+        "citedByCount": 16620,
+        "numDatasets": 129,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5054113310",
+        "name": "Jiang Zhu",
+        "sIndex": 107,
+        "hIndex": 7,
+        "citedByCount": 361,
+        "numDatasets": 10,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5029012304",
+        "name": "Adriano Rutz",
+        "sIndex": 94,
+        "hIndex": 16,
+        "citedByCount": 1421,
+        "numDatasets": 62,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5012906740",
+        "name": "Carlo Giocoli",
+        "sIndex": 92,
+        "hIndex": 49,
+        "citedByCount": 8790,
+        "numDatasets": 25,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5016481779",
+        "name": "Tomas Malinauskas",
+        "sIndex": 92,
+        "hIndex": 37,
+        "citedByCount": 7243,
+        "numDatasets": 39,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5003106216",
+        "name": "Brian Samas",
+        "sIndex": 92,
+        "hIndex": 20,
+        "citedByCount": 1311,
+        "numDatasets": 39,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5090480102",
+        "name": "Pippa Norris",
+        "sIndex": 90,
+        "hIndex": 88,
+        "citedByCount": 49103,
+        "numDatasets": 55,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5020842770",
+        "name": "Carlotta Mazzoldi",
+        "sIndex": 83,
+        "hIndex": 31,
+        "citedByCount": 2702,
+        "numDatasets": 9,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5041269121",
+        "name": "Griffin Hosseinzadeh",
+        "sIndex": 82,
+        "hIndex": 48,
+        "citedByCount": 15398,
+        "numDatasets": 13,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5021161256",
+        "name": "Alina Gilmanova",
+        "sIndex": 76,
+        "hIndex": 6,
+        "citedByCount": 160,
+        "numDatasets": 7,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5107993777",
+        "name": "Laura Thomson",
+        "sIndex": 74,
+        "hIndex": 12,
+        "citedByCount": 1531,
+        "numDatasets": 3,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5102707042",
+        "name": "Richard G. Anderson",
+        "sIndex": 69,
+        "hIndex": 24,
+        "citedByCount": 2418,
+        "numDatasets": 11,
+        "domain": "Social Sciences"
+      }
+    ],
+    "Life Sciences": [
+      {
+        "openalexId": "A5000890981",
+        "name": "Daniel Bisgaard Steen-Jensen",
+        "sIndex": 153,
+        "hIndex": 5,
+        "citedByCount": 343,
+        "numDatasets": 7,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5067784030",
+        "name": "Lifen Jiang",
+        "sIndex": 137,
+        "hIndex": 41,
+        "citedByCount": 9573,
+        "numDatasets": 16,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5054113310",
+        "name": "Jiang Zhu",
+        "sIndex": 107,
+        "hIndex": 7,
+        "citedByCount": 361,
+        "numDatasets": 10,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5029012304",
+        "name": "Adriano Rutz",
+        "sIndex": 94,
+        "hIndex": 16,
+        "citedByCount": 1421,
+        "numDatasets": 62,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5110017491",
+        "name": "Sérgio Colle",
+        "sIndex": 59,
+        "hIndex": 21,
+        "citedByCount": 1974,
+        "numDatasets": 95,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5036792900",
+        "name": "Joyce Dória Rodrigues Soares",
+        "sIndex": 56,
+        "hIndex": 20,
+        "citedByCount": 1556,
+        "numDatasets": 10,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5023078719",
+        "name": "Jeroen Raes",
+        "sIndex": 55,
+        "hIndex": 128,
+        "citedByCount": 113858,
+        "numDatasets": 13,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5065497413",
+        "name": "Fabien Burki",
+        "sIndex": 53,
+        "hIndex": 47,
+        "citedByCount": 12547,
+        "numDatasets": 34,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5081693398",
+        "name": "Yizhen Wan",
+        "sIndex": 52,
+        "hIndex": 19,
+        "citedByCount": 1990,
+        "numDatasets": 1,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5006682890",
+        "name": "Rita Rebollo",
+        "sIndex": 46,
+        "hIndex": 17,
+        "citedByCount": 1744,
+        "numDatasets": 6,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5030004411",
+        "name": "Honggui Wu",
+        "sIndex": 43,
+        "hIndex": 10,
+        "citedByCount": 473,
+        "numDatasets": 2,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5033732433",
+        "name": "Jiaming Lu",
+        "sIndex": 41,
+        "hIndex": 20,
+        "citedByCount": 1325,
+        "numDatasets": 2,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5056926149",
+        "name": "Debashish Bhattacharya",
+        "sIndex": 39,
+        "hIndex": 88,
+        "citedByCount": 24058,
+        "numDatasets": 26,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5111210314",
+        "name": "Manar Bani Mfarrej",
+        "sIndex": 28,
+        "hIndex": 1,
+        "citedByCount": 3,
+        "numDatasets": 3,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5085996803",
+        "name": "Vassiliki Lila Koumandou",
+        "sIndex": 26,
+        "hIndex": 18,
+        "citedByCount": 1612,
+        "numDatasets": 1,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5026690559",
+        "name": "Sanganna Sajjanar",
+        "sIndex": 26,
+        "hIndex": 3,
+        "citedByCount": 21,
+        "numDatasets": 4,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5093473927",
+        "name": "Abril Armenta",
+        "sIndex": 24,
+        "hIndex": 2,
+        "citedByCount": 8,
+        "numDatasets": 1,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5040790142",
+        "name": "Maria Zimmermann‐Kogadeeva",
+        "sIndex": 19,
+        "hIndex": 17,
+        "citedByCount": 5447,
+        "numDatasets": 17,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5003384222",
+        "name": "Thomas Presterl",
+        "sIndex": 19,
+        "hIndex": 26,
+        "citedByCount": 2378,
+        "numDatasets": 3,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5048522092",
+        "name": "Wen-Ying Zhuang",
+        "sIndex": 18,
+        "hIndex": 28,
+        "citedByCount": 8507,
+        "numDatasets": 7,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5054144190",
+        "name": "Sanu Arora",
+        "sIndex": 18,
+        "hIndex": 14,
+        "citedByCount": 1775,
+        "numDatasets": 15,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5100353972",
+        "name": "Xin Li",
+        "sIndex": 18,
+        "hIndex": 20,
+        "citedByCount": 1676,
+        "numDatasets": 4,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5009761556",
+        "name": "Aditya Pratapa",
+        "sIndex": 18,
+        "hIndex": 10,
+        "citedByCount": 1352,
+        "numDatasets": 7,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5001290144",
+        "name": "Edna Johanna Molina Bacca",
+        "sIndex": 18,
+        "hIndex": 6,
+        "citedByCount": 222,
+        "numDatasets": 9,
+        "domain": "Life Sciences"
+      },
+      {
+        "openalexId": "A5028165745",
+        "name": "Wojciech Wietrzyñski",
+        "sIndex": 14,
+        "hIndex": 16,
+        "citedByCount": 1246,
+        "numDatasets": 6,
+        "domain": "Life Sciences"
+      }
+    ],
+    "Physical Sciences": [
+      {
+        "openalexId": "A5008237351",
+        "name": "Marco Mazzorana",
+        "sIndex": 378,
+        "hIndex": 18,
+        "citedByCount": 1221,
+        "numDatasets": 164,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5075858737",
+        "name": "J. C. A. Miller‐Jones",
+        "sIndex": 245,
+        "hIndex": 60,
+        "citedByCount": 13984,
+        "numDatasets": 6,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5007445677",
+        "name": "Arkaitz Usubiaga‐Liaño",
+        "sIndex": 204,
+        "hIndex": 17,
+        "citedByCount": 2151,
+        "numDatasets": 5,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5089809445",
+        "name": "Maurizio Maugeri",
+        "sIndex": 192,
+        "hIndex": 53,
+        "citedByCount": 17092,
+        "numDatasets": 369,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5059443648",
+        "name": "Fabien Paulot",
+        "sIndex": 183,
+        "hIndex": 54,
+        "citedByCount": 13173,
+        "numDatasets": 10,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5101791812",
+        "name": "Changhai Liu",
+        "sIndex": 161,
+        "hIndex": 42,
+        "citedByCount": 8198,
+        "numDatasets": 2,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5035264632",
+        "name": "Christopher Danek",
+        "sIndex": 161,
+        "hIndex": 9,
+        "citedByCount": 420,
+        "numDatasets": 6,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5089839220",
+        "name": "Aijun Ding",
+        "sIndex": 153,
+        "hIndex": 92,
+        "citedByCount": 31177,
+        "numDatasets": 15,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5041679091",
+        "name": "Anne de Vernal",
+        "sIndex": 118,
+        "hIndex": 72,
+        "citedByCount": 16620,
+        "numDatasets": 129,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5012906740",
+        "name": "Carlo Giocoli",
+        "sIndex": 92,
+        "hIndex": 49,
+        "citedByCount": 8790,
+        "numDatasets": 25,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5003106216",
+        "name": "Brian Samas",
+        "sIndex": 92,
+        "hIndex": 20,
+        "citedByCount": 1311,
+        "numDatasets": 39,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5020842770",
+        "name": "Carlotta Mazzoldi",
+        "sIndex": 83,
+        "hIndex": 31,
+        "citedByCount": 2702,
+        "numDatasets": 9,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5041269121",
+        "name": "Griffin Hosseinzadeh",
+        "sIndex": 82,
+        "hIndex": 48,
+        "citedByCount": 15398,
+        "numDatasets": 13,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5107993777",
+        "name": "Laura Thomson",
+        "sIndex": 74,
+        "hIndex": 12,
+        "citedByCount": 1531,
+        "numDatasets": 3,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5019964676",
+        "name": "Nicolas R Bates",
+        "sIndex": 69,
+        "hIndex": 4,
+        "citedByCount": 102,
+        "numDatasets": 27,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5068784452",
+        "name": "Katy Börner",
+        "sIndex": 67,
+        "hIndex": 48,
+        "citedByCount": 13773,
+        "numDatasets": 32,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5024562732",
+        "name": "Zoe Pierrat",
+        "sIndex": 67,
+        "hIndex": 11,
+        "citedByCount": 450,
+        "numDatasets": 14,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5053256357",
+        "name": "Rodolphe E. Gozlan",
+        "sIndex": 66,
+        "hIndex": 45,
+        "citedByCount": 10853,
+        "numDatasets": 5,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5074190835",
+        "name": "Valerie Hagger",
+        "sIndex": 64,
+        "hIndex": 15,
+        "citedByCount": 1567,
+        "numDatasets": 5,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5014140200",
+        "name": "Parmod Kumar",
+        "sIndex": 63,
+        "hIndex": 9,
+        "citedByCount": 368,
+        "numDatasets": 2,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5020990429",
+        "name": "Vasileios Gkinis",
+        "sIndex": 62,
+        "hIndex": 27,
+        "citedByCount": 5570,
+        "numDatasets": 35,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5095026998",
+        "name": "Phd. Mirela Tase",
+        "sIndex": 61,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 1,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5080634854",
+        "name": "Nanna B. Karlsson",
+        "sIndex": 59,
+        "hIndex": 28,
+        "citedByCount": 3501,
+        "numDatasets": 315,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5069473325",
+        "name": "Steven C. Wofsy",
+        "sIndex": 56,
+        "hIndex": 135,
+        "citedByCount": 67073,
+        "numDatasets": 84,
+        "domain": "Physical Sciences"
+      },
+      {
+        "openalexId": "A5014022885",
+        "name": "Douglas G. Martinson",
+        "sIndex": 55,
+        "hIndex": 51,
+        "citedByCount": 17756,
+        "numDatasets": 24,
+        "domain": "Physical Sciences"
+      }
+    ],
+    "Health Sciences": [
+      {
+        "openalexId": "A5015017214",
+        "name": "Nicholas DeVito",
+        "sIndex": 2346,
+        "hIndex": 26,
+        "citedByCount": 3806,
+        "numDatasets": 200,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5019605788",
+        "name": "LT Tostanoski",
+        "sIndex": 237,
+        "hIndex": 1,
+        "citedByCount": 19,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5010930368",
+        "name": "Ofentswe Lebogo",
+        "sIndex": 165,
+        "hIndex": 2,
+        "citedByCount": 25,
+        "numDatasets": 10,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5016481779",
+        "name": "Tomas Malinauskas",
+        "sIndex": 92,
+        "hIndex": 37,
+        "citedByCount": 7243,
+        "numDatasets": 39,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5018046736",
+        "name": "Tim Wilkinson",
+        "sIndex": 61,
+        "hIndex": 22,
+        "citedByCount": 2044,
+        "numDatasets": 4,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5006255538",
+        "name": "Ana Carolina Pastl Pontes",
+        "sIndex": 57,
+        "hIndex": 4,
+        "citedByCount": 59,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5023592104",
+        "name": "Jiabu Ye",
+        "sIndex": 52,
+        "hIndex": 11,
+        "citedByCount": 576,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5007796754",
+        "name": "Kyung Chul Yoon",
+        "sIndex": 47,
+        "hIndex": 2,
+        "citedByCount": 16,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5098784507",
+        "name": "BB REPOSITORY",
+        "sIndex": 47,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5033409338",
+        "name": "Alexander Schilling",
+        "sIndex": 44,
+        "hIndex": 13,
+        "citedByCount": 1054,
+        "numDatasets": 9,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5049611631",
+        "name": "Joseph Yracheta",
+        "sIndex": 39,
+        "hIndex": 28,
+        "citedByCount": 2974,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5020247422",
+        "name": "Khan Md. Murtaja Reza Linkon",
+        "sIndex": 36,
+        "hIndex": 6,
+        "citedByCount": 109,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5011859160",
+        "name": "Cristóbal Rodero",
+        "sIndex": 33,
+        "hIndex": 9,
+        "citedByCount": 1223,
+        "numDatasets": 6,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5085359641",
+        "name": "Felix Kluge",
+        "sIndex": 30,
+        "hIndex": 23,
+        "citedByCount": 1946,
+        "numDatasets": 10,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5071297673",
+        "name": "Sara Nuovo",
+        "sIndex": 29,
+        "hIndex": 15,
+        "citedByCount": 674,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5080672177",
+        "name": "Isabela Bispo Santos da Silva Costa",
+        "sIndex": 29,
+        "hIndex": 12,
+        "citedByCount": 673,
+        "numDatasets": 3,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5078709781",
+        "name": "Johanna W. Hoefnagels",
+        "sIndex": 27,
+        "hIndex": 7,
+        "citedByCount": 296,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5077117876",
+        "name": "Rizwana Habib Kant",
+        "sIndex": 26,
+        "hIndex": 4,
+        "citedByCount": 33,
+        "numDatasets": 3,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5084109783",
+        "name": "S Yegnasubramanian",
+        "sIndex": 26,
+        "hIndex": 1,
+        "citedByCount": 4,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5041692214",
+        "name": "Kátia Jakovljevic Pudla Wagner",
+        "sIndex": 23,
+        "hIndex": 11,
+        "citedByCount": 445,
+        "numDatasets": 5,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5079654939",
+        "name": "Mubeena",
+        "sIndex": 23,
+        "hIndex": 3,
+        "citedByCount": 38,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5108338124",
+        "name": "Donghui Li and Yixiang Mao",
+        "sIndex": 21,
+        "hIndex": 1,
+        "citedByCount": 4,
+        "numDatasets": 1,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5069730469",
+        "name": "António Coca",
+        "sIndex": 20,
+        "hIndex": 65,
+        "citedByCount": 124144,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5017501496",
+        "name": "Ralph S. Baric",
+        "sIndex": 19,
+        "hIndex": 148,
+        "citedByCount": 106161,
+        "numDatasets": 20,
+        "domain": "Health Sciences"
+      },
+      {
+        "openalexId": "A5094334693",
+        "name": "Beanato Elena",
+        "sIndex": 17,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 2,
+        "domain": "Health Sciences"
+      }
+    ],
+    "Social Sciences": [
+      {
+        "openalexId": "A5090480102",
+        "name": "Pippa Norris",
+        "sIndex": 90,
+        "hIndex": 88,
+        "citedByCount": 49103,
+        "numDatasets": 55,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5021161256",
+        "name": "Alina Gilmanova",
+        "sIndex": 76,
+        "hIndex": 6,
+        "citedByCount": 160,
+        "numDatasets": 7,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5102707042",
+        "name": "Richard G. Anderson",
+        "sIndex": 69,
+        "hIndex": 24,
+        "citedByCount": 2418,
+        "numDatasets": 11,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5094348393",
+        "name": "Sambuddha Chakrabarti Jesse D Jenkins",
+        "sIndex": 60,
+        "hIndex": 2,
+        "citedByCount": 7,
+        "numDatasets": 2,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5054495364",
+        "name": "Marcella Savioli Deliberador",
+        "sIndex": 51,
+        "hIndex": 4,
+        "citedByCount": 63,
+        "numDatasets": 3,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5011544775",
+        "name": "Soni Saksham",
+        "sIndex": 50,
+        "hIndex": 9,
+        "citedByCount": 871,
+        "numDatasets": 82,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5110908094",
+        "name": "Douglas Palmer",
+        "sIndex": 41,
+        "hIndex": 3,
+        "citedByCount": 192,
+        "numDatasets": 1,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5031892250",
+        "name": "Vern L. Bengtson",
+        "sIndex": 39,
+        "hIndex": 67,
+        "citedByCount": 20299,
+        "numDatasets": 17,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5080027277",
+        "name": "Joana Brás Varanda Marques",
+        "sIndex": 31,
+        "hIndex": 6,
+        "citedByCount": 301,
+        "numDatasets": 2,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5025232838",
+        "name": "Amaney Jamal",
+        "sIndex": 30,
+        "hIndex": 30,
+        "citedByCount": 3181,
+        "numDatasets": 24,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5050918601",
+        "name": "Ocktae Kim",
+        "sIndex": 29,
+        "hIndex": 2,
+        "citedByCount": 134,
+        "numDatasets": 3,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5050781986",
+        "name": "Verónica Cobano-Delgado Palma",
+        "sIndex": 27,
+        "hIndex": 8,
+        "citedByCount": 315,
+        "numDatasets": 1,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5110181235",
+        "name": "Jörg Rüpke",
+        "sIndex": 25,
+        "hIndex": 33,
+        "citedByCount": 4517,
+        "numDatasets": 5,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5113921500",
+        "name": "Cecil H. Brown",
+        "sIndex": 25,
+        "hIndex": 34,
+        "citedByCount": 3868,
+        "numDatasets": 15,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5016816721",
+        "name": "W van Beek",
+        "sIndex": 21,
+        "hIndex": 1,
+        "citedByCount": 5,
+        "numDatasets": 1,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5077789667",
+        "name": "Arantxa Vizcaino",
+        "sIndex": 19,
+        "hIndex": 1,
+        "citedByCount": 9,
+        "numDatasets": 19,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5035742399",
+        "name": "Hafid Aditya Pradesa",
+        "sIndex": 16,
+        "hIndex": 9,
+        "citedByCount": 209,
+        "numDatasets": 2,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5005288064",
+        "name": "F.A. Olorunfemi-Olabisi",
+        "sIndex": 16,
+        "hIndex": 2,
+        "citedByCount": 12,
+        "numDatasets": 1,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5021901602",
+        "name": "Eva Revitt",
+        "sIndex": 12,
+        "hIndex": 4,
+        "citedByCount": 46,
+        "numDatasets": 1,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5001341289",
+        "name": "Walter S. DeKeseredy",
+        "sIndex": 11,
+        "hIndex": 48,
+        "citedByCount": 6347,
+        "numDatasets": 6,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5073007459",
+        "name": "Michel Ferreira Cardia Haddad",
+        "sIndex": 11,
+        "hIndex": 4,
+        "citedByCount": 43,
+        "numDatasets": 2,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5111984127",
+        "name": "Alan E. Watson",
+        "sIndex": 10,
+        "hIndex": 28,
+        "citedByCount": 3948,
+        "numDatasets": 37,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5030222508",
+        "name": "Carla Alexandra da Silva Moita Minervino",
+        "sIndex": 10,
+        "hIndex": 7,
+        "citedByCount": 177,
+        "numDatasets": 4,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5011750267",
+        "name": "Kate L. Lindsey",
+        "sIndex": 10,
+        "hIndex": 4,
+        "citedByCount": 67,
+        "numDatasets": 8,
+        "domain": "Social Sciences"
+      },
+      {
+        "openalexId": "A5068958767",
+        "name": "Christian Gold",
+        "sIndex": 9,
+        "hIndex": 54,
+        "citedByCount": 12584,
+        "numDatasets": 2,
+        "domain": "Social Sciences"
+      }
+    ],
+    "Unclassified": [
+      {
+        "openalexId": "A5121584519",
+        "name": "Z. Yan",
+        "sIndex": 8,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 1,
+        "domain": "Unclassified"
+      },
+      {
+        "openalexId": "A5124111106",
+        "name": "Chenchen Lin",
+        "sIndex": 5,
+        "hIndex": 1,
+        "citedByCount": 3,
+        "numDatasets": 3,
+        "domain": "Unclassified"
+      },
+      {
+        "openalexId": "A5123434704",
+        "name": "Fereshteh Khorasanidarehdor",
+        "sIndex": 4,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 1,
+        "domain": "Unclassified"
+      },
+      {
+        "openalexId": "A5123529500",
+        "name": "Sabyasachi Mahapatra",
+        "sIndex": 3,
+        "hIndex": 1,
+        "citedByCount": 3,
+        "numDatasets": 3,
+        "domain": "Unclassified"
+      },
+      {
+        "openalexId": "A5123170527",
+        "name": "Jessica J. Du",
+        "sIndex": 2,
+        "hIndex": 1,
+        "citedByCount": 5,
+        "numDatasets": 5,
+        "domain": "Unclassified"
+      },
+      {
+        "openalexId": "A5038433836",
+        "name": "J. F. Bunnett",
+        "sIndex": 1,
+        "hIndex": 1,
+        "citedByCount": 1,
+        "numDatasets": 1,
+        "domain": "Unclassified"
+      }
+    ]
+  },
+  "hiddenStewards": [
+    {
+      "openalexId": "A5001290144",
+      "name": "Edna Johanna Molina Bacca",
+      "sIndex": 18,
+      "hIndex": 6,
+      "citedByCount": 222,
+      "numDatasets": 9,
+      "domain": "Life Sciences"
+    },
+    {
+      "openalexId": "A5057927661",
+      "name": "Karla Boxall",
+      "sIndex": 21,
+      "hIndex": 4,
+      "citedByCount": 83,
+      "numDatasets": 2,
+      "domain": "Physical Sciences"
+    },
+    {
+      "openalexId": "A5000890981",
+      "name": "Daniel Bisgaard Steen-Jensen",
+      "sIndex": 153,
+      "hIndex": 5,
+      "citedByCount": 343,
+      "numDatasets": 7,
+      "domain": "Life Sciences"
+    },
+    {
+      "openalexId": "A5010930368",
+      "name": "Ofentswe Lebogo",
+      "sIndex": 165,
+      "hIndex": 2,
+      "citedByCount": 25,
+      "numDatasets": 10,
+      "domain": "Health Sciences"
+    },
+    {
+      "openalexId": "A5011750267",
+      "name": "Kate L. Lindsey",
+      "sIndex": 10,
+      "hIndex": 4,
+      "citedByCount": 67,
+      "numDatasets": 8,
+      "domain": "Social Sciences"
+    },
+    {
+      "openalexId": "A5103535824",
+      "name": "Holger Winkler",
+      "sIndex": 33,
+      "hIndex": 4,
+      "citedByCount": 74,
+      "numDatasets": 1,
+      "domain": "Physical Sciences"
+    },
+    {
+      "openalexId": "A5104269129",
+      "name": "Joseph Boon Yeow Loh",
+      "sIndex": 35,
+      "hIndex": 2,
+      "citedByCount": 15,
+      "numDatasets": 2,
+      "domain": "Physical Sciences"
+    },
+    {
+      "openalexId": "A5014649294",
+      "name": "Laëtitia Farinacci",
+      "sIndex": 34,
+      "hIndex": 6,
+      "citedByCount": 305,
+      "numDatasets": 9,
+      "domain": "Physical Sciences"
+    },
+    {
+      "openalexId": "A5021161256",
+      "name": "Alina Gilmanova",
+      "sIndex": 76,
+      "hIndex": 6,
+      "citedByCount": 160,
+      "numDatasets": 7,
+      "domain": "Social Sciences"
+    },
+    {
+      "openalexId": "A5054495364",
+      "name": "Marcella Savioli Deliberador",
+      "sIndex": 51,
+      "hIndex": 4,
+      "citedByCount": 63,
+      "numDatasets": 3,
+      "domain": "Social Sciences"
+    },
+    {
+      "openalexId": "A5006255538",
+      "name": "Ana Carolina Pastl Pontes",
+      "sIndex": 57,
+      "hIndex": 4,
+      "citedByCount": 59,
+      "numDatasets": 2,
+      "domain": "Health Sciences"
+    }
+  ]
+}
