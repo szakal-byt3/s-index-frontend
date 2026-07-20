@@ -118,12 +118,18 @@ watch(
       <!--
         13,941 is correct and is NOT the snapshot's sourceRowCount (13,716) — do not "fix" it.
         The pilot study covered 13,941 researchers; cleaning later excluded 225 of them, leaving
-        the 13,716 rows the rankings are generated from. The stewards below were found in the
-        original pilot, so the pilot's size is the honest number to cite here.
+        the 13,716 rows the rankings are generated from. Both the researchers and the stewards
+        below came out of the original pilot, so the pilot's size is the honest number to cite here.
         See top_researcher_audit.md in the repo root for the exclusion list.
       -->
       <p
-        v-if="tab === 'stewards'"
+        v-if="tab === 'researchers'"
+        class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
+      >
+        Below is a curated selection of top researchers found in a 13,941-researcher pilot study.
+      </p>
+      <p
+        v-else-if="tab === 'stewards'"
         class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
       >
         Below is a curated selection of “hidden stewards” found in a 13,941-researcher pilot study.
