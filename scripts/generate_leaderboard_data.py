@@ -57,8 +57,8 @@ HIDDEN_STEWARD_IDS = (
     "A5104269129",
     "A5014649294",
     "A5021161256",
-    "A5054495364",
-    "A5006255538",
+    # A5054495364 and A5006255538 were removed in the 2026-07-25 third-pass audit:
+    # both scores came entirely from journal-ingested scielo.figshare.com article mirrors.
 )
 
 

@@ -4,26 +4,29 @@ const challengeWinners = [
   {
     name: 'Scholar Data',
     url: 'https://scholardata.io/',
+    theme: 'scholar-data',
     place: 'First place',
-    team: 'Bhavesh Patel and colleagues',
+    team: "Bhavesh Patel, Aaron Y. Lee, Sanjay Soundarajan, Cecilia S. Lee, James O'Neill, and Aydan Gasimova",
     summary:
-      'Builds a Google Scholar–style profile for datasets, combining FAIRness scores, formal citations, and alternative mentions into a single measure of dataset impact.',
+      'A D-index blends FAIRness, sustained citations, and wider mentions, while a researcher’s S-index sums those dataset scores.',
   },
   {
     name: 'SHARE Score',
     url: 'https://sharescore.org/',
+    theme: 'share-score',
     place: 'Second place',
-    team: 'Shuhan He and colleagues',
+    team: 'Shuhan He, Yijian He, Louise Corscadden, Lawrence Jiang, Boyu Peng, Bifei Hao, Santosh Adhikari, Allison Goff, Shivani Pimparkar, Pedram Safari, Joshua Goldstein, David M. Liebovitz, and Andrew Marshall',
     summary:
-      'Rates how well a dataset is shared against 25 open, community-governed evidence checks rooted in the FAIR principles, so datasets can be compared across repositories.',
+      'Twenty-five transparent evidence checks score datasets at deposit, then an h-index-like S-index rewards researchers who repeatedly share well-documented data.',
   },
   {
     name: 'Data Sharing Index',
     url: 'https://datasharingindex.org/',
+    theme: 'data-sharing',
     place: 'Third place',
-    team: 'Griffin Weber, Katy Börner, Amy Brand, and colleagues',
+    team: 'Griffin Weber, Katy Börner, Amy Brand, Kristi Holmes, Daniel Hook, John Inglis, Chonnettia Jones, Arjun Krishnan, and Steinn Sigurdsson',
     summary:
-      'A composite index that weighs dataset volume and metadata quality alongside citation impact, reuse, and translation to human health.',
+      'Each dataset’s direct and indirect citations are benchmarked against field-and-year peers, then those dataset scores are summed across a researcher’s portfolio.',
   },
 ];
 </script>
@@ -167,26 +170,28 @@ const challengeWinners = [
         <li
           v-for="winner in challengeWinners"
           :key="winner.url"
-          class="rounded-xl border border-gray-200/70 bg-gray-50/50 p-4 sm:p-5"
+          :class="['winner-card', `winner-card--${winner.theme}`]"
+          class="rounded-xl border p-4 sm:p-5"
         >
           <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
             <a
               :href="winner.url"
               target="_blank"
               rel="noopener noreferrer"
-              class="text-[15px] font-bold text-amber-600 hover:underline underline-offset-2"
+              class="winner-card__link text-[15px] font-bold hover:underline underline-offset-2"
               >{{ winner.name }}</a
             >
 
-            <span
-              class="rounded-full bg-amber-100/70 px-2 py-0.5 text-[11px] font-semibold text-amber-700"
-              >{{ winner.place }}</span
-            >
+            <span class="winner-card__place rounded-full px-2 py-0.5 text-[11px] font-semibold">{{
+              winner.place
+            }}</span>
           </div>
 
-          <p class="mt-1 text-[13px] text-gray-500">{{ winner.team }}</p>
+          <p class="winner-card__team mt-1 text-[13px]">{{ winner.team }}</p>
 
-          <p class="mt-2 text-[14px] text-gray-600 leading-relaxed">{{ winner.summary }}</p>
+          <p class="winner-card__summary mt-2 text-[14px] leading-relaxed">
+            {{ winner.summary }}
+          </p>
         </li>
       </ul>
 
@@ -236,3 +241,124 @@ const challengeWinners = [
     </section>
   </div>
 </template>
+
+<style scoped>
+.winner-card {
+  border-color: var(--winner-border);
+  background: var(--winner-surface);
+  box-shadow: 0 10px 30px -24px var(--winner-shadow);
+}
+
+.winner-card__link {
+  color: var(--winner-link);
+  transition: color 150ms ease;
+}
+
+.winner-card__link:hover {
+  color: var(--winner-link-hover);
+}
+
+.winner-card__place {
+  color: var(--winner-badge-text);
+  background: var(--winner-badge);
+}
+
+.winner-card__team {
+  color: var(--winner-team);
+}
+
+.winner-card__summary {
+  color: var(--winner-summary);
+}
+
+.winner-card--scholar-data {
+  --winner-border: #a7f3d0;
+  --winner-surface: linear-gradient(135deg, #ffffff, #f0fdf8);
+  --winner-shadow: rgb(0 188 125 / 26%);
+  --winner-link: #007a52;
+  --winner-link-hover: #005c3e;
+  --winner-badge: #d1fae5;
+  --winner-badge-text: #047857;
+  --winner-team: #79716b;
+  --winner-summary: #1c1917;
+}
+
+.winner-card--share-score {
+  --winner-border: #bfdbfe;
+  --winner-surface: linear-gradient(135deg, #ffffff, #eff7ff);
+  --winner-shadow: rgb(24 100 171 / 25%);
+  --winner-link: #1864ab;
+  --winner-link-hover: #0b4f86;
+  --winner-badge: #d0ebff;
+  --winner-badge-text: #0b4f86;
+  --winner-team: #4b647a;
+  --winner-summary: #17324d;
+}
+
+.winner-card--data-sharing {
+  --winner-border: #c7d2fe;
+  --winner-surface: linear-gradient(135deg, #f8faff, #f7f5ff);
+  --winner-shadow: rgb(59 130 246 / 22%);
+  --winner-link: #4f46e5;
+  --winner-link-hover: #3730a3;
+  --winner-link-gradient: linear-gradient(135deg, #2563eb, #7c3aed);
+  --winner-link-gradient-hover: linear-gradient(135deg, #1d4ed8, #6d28d9);
+  --winner-badge: linear-gradient(135deg, #2563eb, #7c3aed);
+  --winner-badge-text: #ffffff;
+  --winner-team: #64748b;
+  --winner-summary: #334155;
+}
+
+:global(.dark .winner-card--scholar-data) {
+  --winner-border: #14503c;
+  --winner-surface: linear-gradient(135deg, #101a17, #0d211a);
+  --winner-shadow: rgb(0 188 125 / 35%);
+  --winner-link: #00bc7d;
+  --winner-link-hover: #5fe3b3;
+  --winner-badge: #14503c;
+  --winner-badge-text: #a7f3d0;
+  --winner-team: #a8b6b0;
+  --winner-summary: #ecfdf5;
+}
+
+:global(.dark .winner-card--share-score) {
+  --winner-border: rgb(114 226 255 / 30%);
+  --winner-surface:
+    radial-gradient(circle at 84% 32%, rgb(19 136 218 / 22%), transparent 38%),
+    linear-gradient(122deg, #061b3a, #082852 46%, #031a36);
+  --winner-shadow: rgb(6 27 58 / 80%);
+  --winner-link: #72e2ff;
+  --winner-link-hover: #d0ebff;
+  --winner-badge: #72e2ff;
+  --winner-badge-text: #041629;
+  --winner-team: #b9daf3;
+  --winner-summary: #eaf6ff;
+}
+
+:global(.dark .winner-card--data-sharing) {
+  --winner-border: #374151;
+  --winner-surface:
+    radial-gradient(ellipse at 18% 45%, rgb(59 130 246 / 14%), transparent 52%),
+    radial-gradient(ellipse at 82% 45%, rgb(139 92 246 / 14%), transparent 52%), #162032;
+  --winner-shadow: rgb(10 15 26 / 85%);
+  --winner-link: #8ba8ff;
+  --winner-link-hover: #c4b5fd;
+  --winner-link-gradient: linear-gradient(135deg, #60a5fa, #a78bfa);
+  --winner-link-gradient-hover: linear-gradient(135deg, #93c5fd, #c4b5fd);
+  --winner-badge: linear-gradient(135deg, #2563eb, #7c3aed);
+  --winner-badge-text: #ffffff;
+  --winner-team: #aeb7c7;
+  --winner-summary: #e5e7eb;
+}
+
+.winner-card--data-sharing .winner-card__link {
+  color: transparent;
+  background-image: var(--winner-link-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.winner-card--data-sharing .winner-card__link:hover {
+  background-image: var(--winner-link-gradient-hover);
+}
+</style>

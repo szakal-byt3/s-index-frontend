@@ -45,6 +45,32 @@ const tabs = [
   { id: 'risingDs' as const, label: 'Rising Datasets', icon: TrendingUp, accent: 'emerald' },
 ];
 
+const constructionCopyByTab: Record<TabId, { title: string; description: string }> = {
+  researchers: {
+    title: 'The Top Researchers leaderboard is under construction',
+    description:
+      'Accurate leaderboards require hosting full snapshots of metadata, which can get expensive. Without funding there is no fun, so until we secure funding, please enjoy this static leaderboard made up of a curated selection of scientists from our 13,941-researcher pilot.',
+  },
+  datasets: {
+    title: 'The Top Datasets leaderboard is under construction',
+    description:
+      'Accurate leaderboards require hosting full snapshots of metadata, which can get expensive. Without funding there is no fun, so until we secure funding, please enjoy this static leaderboard made up of a curated cross-field selection of datasets and research databases.',
+  },
+  stewards: {
+    title: 'The Hidden Stewards leaderboard is under construction',
+    description:
+      'Accurate leaderboards require hosting full snapshots of metadata, which can get expensive. Without funding there is no fun, so until we secure funding, please enjoy this static leaderboard made up of a curated selection of hidden stewards from our 13,941-researcher pilot.',
+  },
+  risingSci: {
+    title: 'The Rising Scientists leaderboard is under construction',
+    description: 'This leaderboard requires historical snapshots. Coming “soon.”',
+  },
+  risingDs: {
+    title: 'The Rising Datasets leaderboard is under construction',
+    description: 'This leaderboard requires historical snapshots of dataset use. Coming “soon.”',
+  },
+};
+
 const activeResearchers = computed(() => {
   if (tab.value === 'researchers') return researcherLeaderboardSnapshot.buckets[domain.value];
   if (tab.value === 'stewards') return hiddenStewards;
@@ -62,19 +88,8 @@ const showDomainFilter = computed(() => {
   return false;
 });
 
-const constructionCopy = computed(() =>
-  tab.value === 'risingDs'
-    ? {
-        title: 'The Rising Datasets ranking is under construction',
-        description:
-          'This ranking requires historical snapshots before changes in dataset use can be measured responsibly.',
-      }
-    : {
-        title: 'The Rising Scientists ranking is under construction',
-        description:
-          'This ranking requires historical snapshots before changes in researcher impact can be measured responsibly.',
-      },
-);
+const constructionCopy = computed(() => constructionCopyByTab[tab.value]);
+const isDatasetLeaderboard = computed(() => tab.value === 'datasets' || tab.value === 'risingDs');
 
 function activeTabClass(id: TabId, accent: string) {
   if (tab.value !== id) return 'text-gray-400 hover:bg-gray-50 hover:text-gray-600';
@@ -115,25 +130,6 @@ watch(
         Static demo leaderboards
       </div>
       <h1 class="text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">Leaderboards</h1>
-      <!--
-        13,941 is correct and is NOT the snapshot's sourceRowCount (13,716) — do not "fix" it.
-        The pilot study covered 13,941 researchers; cleaning later excluded 225 of them, leaving
-        the 13,716 rows the rankings are generated from. Both the researchers and the stewards
-        below came out of the original pilot, so the pilot's size is the honest number to cite here.
-        See top_researcher_audit.md in the repo root for the exclusion list.
-      -->
-      <p
-        v-if="tab === 'researchers'"
-        class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
-      >
-        Below is a curated selection of top researchers found in a 13,941-researcher pilot study.
-      </p>
-      <p
-        v-else-if="tab === 'stewards'"
-        class="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-gray-500"
-      >
-        Below is a curated selection of “hidden stewards” found in a 13,941-researcher pilot study.
-      </p>
     </header>
 
     <div
@@ -156,6 +152,28 @@ watch(
       </button>
     </div>
 
+    <section class="relative isolate mb-6 border-y border-gray-200/80 py-12 text-center">
+      <div class="bg-grid-fade-center absolute inset-0 -z-10" aria-hidden="true" />
+      <div
+        class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl"
+        :class="
+          isDatasetLeaderboard ? 'bg-emerald-50 text-emerald-600' : 'bg-amber-50 text-amber-600'
+        "
+      >
+        <Construction class="h-7 w-7" aria-hidden="true" />
+      </div>
+      <p
+        class="mt-5 text-[10px] font-bold uppercase tracking-[0.16em]"
+        :class="isDatasetLeaderboard ? 'text-emerald-600' : 'text-amber-600'"
+      >
+        Under construction
+      </p>
+      <h2 class="mt-2 text-xl font-bold text-gray-900">{{ constructionCopy.title }}</h2>
+      <p class="mx-auto mt-2 max-w-lg text-[13px] leading-relaxed text-gray-500">
+        {{ constructionCopy.description }}
+      </p>
+    </section>
+
     <div v-if="showDomainFilter" class="mb-5 flex justify-center">
       <label class="sr-only" for="leaderboard-domain">Research domain</label>
       <select
@@ -174,26 +192,7 @@ watch(
     />
 
     <template v-else-if="tab === 'datasets'">
-      <section class="relative isolate border-y border-gray-200/80 py-14 text-center">
-        <div class="bg-grid-fade-center absolute inset-0 -z-10" aria-hidden="true" />
-        <div
-          class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600"
-        >
-          <Construction class="h-7 w-7" aria-hidden="true" />
-        </div>
-        <p class="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-600">
-          Under construction
-        </p>
-        <h2 class="mt-2 text-xl font-bold text-gray-900">
-          The Top Datasets ranking is being built
-        </h2>
-        <p class="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-gray-500">
-          A verified dataset ranking is not available yet. In the meantime, explore a curated
-          cross-field set of datasets and research databases.
-        </p>
-      </section>
-
-      <section class="mt-10">
+      <section>
         <p class="mb-4 text-center text-[10px] text-gray-400">Curated examples, not ranked</p>
 
         <div
@@ -239,21 +238,5 @@ watch(
         </p>
       </section>
     </template>
-
-    <section v-else class="relative isolate border-y border-gray-200/80 py-16 text-center">
-      <div class="bg-grid-fade-center absolute inset-0 -z-10" aria-hidden="true" />
-      <div
-        class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-50 text-amber-600"
-      >
-        <Construction class="h-7 w-7" aria-hidden="true" />
-      </div>
-      <p class="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-amber-600">
-        Under construction
-      </p>
-      <h2 class="mt-2 text-xl font-bold text-gray-900">{{ constructionCopy.title }}</h2>
-      <p class="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-gray-500">
-        {{ constructionCopy.description }}
-      </p>
-    </section>
   </SearchPageLayout>
 </template>
