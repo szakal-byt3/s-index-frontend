@@ -1,3 +1,33 @@
+<script setup lang="ts">
+/** The three prize-winning metrics from the NIH Data Sharing Index (S-index) Challenge. */
+const challengeWinners = [
+  {
+    name: 'Scholar Data',
+    url: 'https://scholardata.io/',
+    place: 'First place',
+    team: 'Bhavesh Patel and colleagues',
+    summary:
+      'Builds a Google Scholar–style profile for datasets, combining FAIRness scores, formal citations, and alternative mentions into a single measure of dataset impact.',
+  },
+  {
+    name: 'SHARE Score',
+    url: 'https://sharescore.org/',
+    place: 'Second place',
+    team: 'Shuhan He and colleagues',
+    summary:
+      'Rates how well a dataset is shared against 25 open, community-governed evidence checks rooted in the FAIR principles, so datasets can be compared across repositories.',
+  },
+  {
+    name: 'Data Sharing Index',
+    url: 'https://datasharingindex.org/',
+    place: 'Third place',
+    team: 'Griffin Weber, Katy Börner, Amy Brand, and colleagues',
+    summary:
+      'A composite index that weighs dataset volume and metadata quality alongside citation impact, reuse, and translation to human health.',
+  },
+];
+</script>
+
 <template>
   <div class="max-w-2xl mx-auto px-4 py-8 sm:px-6 sm:py-12">
     <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight mb-6">About the S-index</h1>
@@ -121,6 +151,48 @@
           >release status</RouterLink
         >
         for details.
+      </p>
+
+      <h2 id="challenge-winners" class="text-xl font-bold text-gray-900 pt-4 scroll-mt-20">
+        The Other Challenge Metrics
+      </h2>
+
+      <p>
+        Our metric aims to be as simple as possible while maximizing useful information to assist
+        human judgement. But sometimes you need more nuance or complexity. The three winning teams
+        are wonderful examples of this in action.
+      </p>
+
+      <ul class="space-y-4">
+        <li
+          v-for="winner in challengeWinners"
+          :key="winner.url"
+          class="rounded-xl border border-gray-200/70 bg-gray-50/50 p-4 sm:p-5"
+        >
+          <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+            <a
+              :href="winner.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[15px] font-bold text-amber-600 hover:underline underline-offset-2"
+              >{{ winner.name }}</a
+            >
+
+            <span
+              class="rounded-full bg-amber-100/70 px-2 py-0.5 text-[11px] font-semibold text-amber-700"
+              >{{ winner.place }}</span
+            >
+          </div>
+
+          <p class="mt-1 text-[13px] text-gray-500">{{ winner.team }}</p>
+
+          <p class="mt-2 text-[14px] text-gray-600 leading-relaxed">{{ winner.summary }}</p>
+        </li>
+      </ul>
+
+      <p class="text-[13px] italic text-gray-500 leading-relaxed">
+        Note: as the S-index challenge generated multiple S-indices, we may be renaming ours to
+        avoid name collision issues. We will be discussing this with the other winners.
       </p>
 
       <div class="border-t border-gray-200 pt-6 mt-8">

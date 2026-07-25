@@ -38,12 +38,39 @@ function titleForRoute(route: RouteLocationNormalized): string {
   }
 }
 
+const HASH_WAIT_MS = 500;
+const HASH_POLL_MS = 25;
+
+/**
+ * Route views are lazily loaded, so a hash target is often still unrendered when
+ * scrollBehavior runs — Vue Router would then warn and skip the scroll. Poll for the
+ * element for a short while first. Uses timers rather than animation frames so the
+ * wait still terminates in a backgrounded tab, where rAF never fires.
+ */
+function waitForHash(hash: string): Promise<{ el: string; behavior: ScrollBehavior } | false> {
+  return new Promise((resolve) => {
+    const deadline = Date.now() + HASH_WAIT_MS;
+
+    function check() {
+      if (document.querySelector(hash)) {
+        resolve({ el: hash, behavior: 'smooth' });
+      } else if (Date.now() < deadline) {
+        setTimeout(check, HASH_POLL_MS);
+      } else {
+        resolve(false);
+      }
+    }
+
+    check();
+  });
+}
+
 const router = createRouter({
   history: createWebHistory(),
 
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition;
-    if (to.hash) return { el: to.hash, behavior: 'smooth' };
+    if (to.hash) return waitForHash(to.hash);
     return { top: 0 };
   },
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
-import { Database, Dice5, Sparkles, Trophy } from '@lucide/vue';
+import { Award, Database, Dice5, Sparkles, Trophy } from '@lucide/vue';
 
 import SearchBar from '@/core/components/SearchBar.vue';
 import ApiRateLimitNotice from '@/core/components/ApiRateLimitNotice.vue';
@@ -132,6 +132,18 @@ async function openRandomDataset() {
       </p>
     </div>
 
+    <div class="flex justify-center px-4 sm:px-6">
+      <a
+        href="https://www.linkedin.com/posts/chiangmf_can-we-develop-the-best-metrics-to-measure-activity-7485466949792116736-HEpY/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 rounded-full border border-amber-200/70 bg-amber-50/70 px-3 py-1 text-[11px] font-semibold text-amber-700 transition-colors hover:border-amber-300/80 hover:bg-amber-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-4 sm:text-[12px]"
+      >
+        <Award class="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+        NIH S-index Challenge · Honorable Mention
+      </a>
+    </div>
+
     <section class="max-w-xl mx-auto px-4 pt-8 pb-8 sm:px-6 sm:pt-10">
       <div class="text-center">
         <h2 class="text-lg font-bold text-gray-900 mb-4">Why the S-index?</h2>
@@ -151,15 +163,21 @@ async function openRandomDataset() {
             class="underline decoration-gray-300 underline-offset-2 hover:text-amber-700"
           >
             NIH Data Sharing Index Challenge</a
-          >, where the metric was selected as a
+          >, where the metric was selected as the
           <a
-            href="https://www.nei.nih.gov/about/news-and-events/news/nih-challenge-aimed-incentivizing-data-sharing-recognizes-phase-1-winners"
+            href="https://www.linkedin.com/posts/chiangmf_can-we-develop-the-best-metrics-to-measure-activity-7485466949792116736-HEpY/"
             target="_blank"
             rel="noopener noreferrer"
             class="underline decoration-gray-300 underline-offset-2 hover:text-amber-700"
           >
-            Phase 1 finalist</a
-          >.
+            Honorable Mention</a
+          >. Each of the winning metrics in the challenge took a unique and complementary approach.
+          Please check them out
+          <RouterLink
+            :to="{ name: 'about', hash: '#challenge-winners' }"
+            class="underline decoration-gray-300 underline-offset-2 hover:text-amber-700"
+            >here</RouterLink
+          >!
         </p>
 
         <p
