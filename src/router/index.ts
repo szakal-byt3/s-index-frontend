@@ -40,6 +40,7 @@ function titleForRoute(route: RouteLocationNormalized): string {
 
 const HASH_WAIT_MS = 500;
 const HASH_POLL_MS = 25;
+const HASH_SCROLL_OFFSET_PX = 80;
 
 /**
  * Route views are lazily loaded, so a hash target is often still unrendered when
@@ -47,13 +48,15 @@ const HASH_POLL_MS = 25;
  * element for a short while first. Uses timers rather than animation frames so the
  * wait still terminates in a backgrounded tab, where rAF never fires.
  */
-function waitForHash(hash: string): Promise<{ el: string; behavior: ScrollBehavior } | false> {
+function waitForHash(
+  hash: string,
+): Promise<{ el: string; top: number; behavior: ScrollBehavior } | false> {
   return new Promise((resolve) => {
     const deadline = Date.now() + HASH_WAIT_MS;
 
     function check() {
       if (document.querySelector(hash)) {
-        resolve({ el: hash, behavior: 'smooth' });
+        resolve({ el: hash, top: HASH_SCROLL_OFFSET_PX, behavior: 'smooth' });
       } else if (Date.now() < deadline) {
         setTimeout(check, HASH_POLL_MS);
       } else {
