@@ -5,6 +5,7 @@ import { Award, Database, Dice5, Sparkles, Trophy } from '@lucide/vue';
 
 import SearchBar from '@/core/components/SearchBar.vue';
 import ApiRateLimitNotice from '@/core/components/ApiRateLimitNotice.vue';
+import ExplainerVideo from '@/core/components/ExplainerVideo.vue';
 import SIndexIcon from '@/core/components/icons/SIndexIcon.vue';
 import {
   formatApiError,
@@ -216,5 +217,7 @@ async function openRandomDataset() {
         </div>
       </div>
     </section>
+
+    <ExplainerVideo />
   </div>
 </template>
