@@ -105,9 +105,6 @@ import MathBlock from '@/core/components/MathBlock.vue';
       </div>
     </div>
 
-    <ExplainerVideo
-      heading="The definition, in motion"
-      blurb="The same rules the formula states, played out on one growing citation network: coauthors excluded on data they helped create, each researcher counted once, and a dataset split that leaves S unchanged."
-    />
+    <ExplainerVideo />
   </div>
 </template>
